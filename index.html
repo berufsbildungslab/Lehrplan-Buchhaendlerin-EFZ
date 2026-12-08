@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lehrplan BfS Buchhändlerin/Buchhändler EFZ – Inhaltslandkarte</title>
+<style>
+:root{color-scheme:light;
+  --ink:#1f2328; --muted:#5f6368; --soft:#8a8f96; --paper:#faf8f4; --card:#ffffff; --line:#e4ddd2; --line2:#d3cabb;
+  --a:#ffc000; --a-l:#fff2cc; --b:#70ad47; --b-l:#e2efd9; --c:#ed7d31; --c-l:#fbe4d5; --d:#5b9bd5; --d-l:#deeaf6;
+  --uek:#7e6a9e; --uek-l:#d7cde1; --accent:#6b5a48; --bet:#8f6a6a; --bet-l:#cdb9b9; --bfs:#3f9e93; --bfs-l:#dcefec; --lp:#c2e1dc; --lt:#dcefec; --lm:#eef8f6; --lm-d:#cfe6e2;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15.5px;line-height:1.55}
+a{color:inherit}
+header.top{position:sticky;top:0;z-index:50;background:rgba(250,248,244,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top-inner{max-width:1280px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.brand{font-family:var(--serif);font-size:18px;line-height:1.2;text-decoration:none}
+.brand small{display:block;font-family:var(--sans);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+nav.main{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav.main a{text-decoration:none;padding:7px 12px;border-radius:999px;font-size:14px;color:var(--muted)}
+nav.main a:hover{background:#efe9df;color:var(--ink)}
+nav.main a.on{background:var(--ink);color:#fff}
+main{max-width:1280px;margin:0 auto;padding:28px 24px 80px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2}
+h1{font-size:34px;margin:6px 0 10px}
+h2{font-size:24px;margin:44px 0 6px}
+h3{font-size:18px;margin:22px 0 8px}
+.lead{font-size:17px;color:#3a3f45;max-width:820px}
+.kicker{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sub{color:var(--muted);max-width:860px;margin:0 0 16px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:900px){.grid2,.grid3{grid-template-columns:1fr}}
+/* key figures */
+.figs{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:22px 0 6px}
+@media (max-width:900px){.figs{grid-template-columns:repeat(3,1fr)}}
+.fig{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 14px 12px}
+.fig b{display:block;font-family:var(--serif);font-size:30px;font-weight:600;line-height:1}
+.fig span{font-size:13px;color:var(--muted)}
+/* flow */
+.flow{display:grid;grid-template-columns:1fr 34px 1.25fr 34px 1fr 34px 1fr;align-items:stretch;gap:0;margin-top:10px}
+.flow .arrow{display:flex;align-items:center;justify-content:center;color:var(--soft);font-size:22px}
+.fbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.fbox h4{margin:0 0 6px;font-size:14.5px}
+.fbox p{margin:0;font-size:13.5px;color:var(--muted)}
+.fbox.hl{border:2px solid var(--ink)}
+.fbox .split{display:grid;gap:8px;margin-top:8px}
+.fbox .split div{border:1px dashed var(--line2);border-radius:8px;padding:7px 9px;font-size:13px}
+.fbox .split div.it{font-style:italic;color:var(--muted)}
+@media (max-width:900px){.flow{grid-template-columns:1fr}.flow .arrow{transform:rotate(90deg);height:26px}}
+/* HKB columns */
+.hkbcols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media (max-width:900px){.hkbcols{grid-template-columns:1fr 1fr}}
+.hkbcol{border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.hkbcol .hd{color:var(--ink);padding:10px 12px;font-weight:600;font-size:14px;line-height:1.3}
+.hkbcol .hd b{font-family:var(--serif);font-size:20px;margin-right:6px}
+.hkbcol ul{list-style:none;margin:0;padding:6px 12px 12px}
+.hkbcol li{font-size:13.2px;padding:6px 0;border-bottom:1px solid #f0ebe3;display:flex;gap:8px}
+.hkbcol li:last-child{border-bottom:0}
+.hkbcol li code{font-family:var(--sans);font-weight:700;min-width:22px}
+.fsmark{font-size:10.5px;font-weight:600;border:1px solid var(--soft);color:var(--muted);border-radius:4px;padding:0 4px;margin-left:auto;height:fit-content;font-style:italic}
+/* chips */
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 10px;font-size:13px;border:1px solid var(--line2);background:#fff;text-decoration:none;margin:3px 4px 3px 0;line-height:1.35}
+a.chip:hover{border-color:var(--ink)}
+.chip .dot{width:9px;height:9px;border-radius:50%}
+.chip.it{font-style:italic}
+.sbadge{font-size:11px;font-weight:700;border-radius:4px;padding:0 5px;background:#efe9df;color:#4a4a4a;font-style:normal}
+.kb{display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:1px 6px;background:var(--ink);color:#fff}
+/* legend */
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);align-items:center;margin:8px 0 14px}
+.legend .sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+.legend .ln{display:inline-block;width:28px;height:0;border-top:2px solid;vertical-align:4px;margin-right:6px}
+.note{font-size:13px;color:var(--muted);border-left:3px solid var(--line2);padding:6px 0 6px 12px;margin:12px 0;max-width:900px}
+.note.strong{border-left-color:var(--accent);color:#4a3b33;background:#fbf2ea;padding:10px 14px;border-radius:0 8px 8px 0}
+/* board (Übersicht / Bezüge) */
+.toolbar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:6px 0 12px;font-size:14px}
+.toolbar label{display:inline-flex;gap:6px;align-items:center;cursor:pointer;user-select:none}
+.scrollx{overflow-x:auto;padding-bottom:8px}
+.board{position:relative;min-width:1080px}
+.board .yearhead,.board .semhead{display:grid;grid-template-columns:150px repeat(6,1fr);gap:0}
+.yearhead div{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);text-align:center;padding:4px 0;border-bottom:1px solid var(--line2)}
+.yearhead div.y{grid-column:span 2}
+.semhead div{font-family:var(--serif);font-weight:600;text-align:center;padding:8px 0 6px;font-size:15px}
+.semhead div small{display:block;font-family:var(--sans);font-weight:400;font-size:11.5px;color:var(--muted)}
+.lane{display:grid;grid-template-columns:150px 1fr;border-top:1px solid var(--line);position:relative}
+.lane .lh{padding:12px 10px 12px 0;font-size:12.5px;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere;line-height:1.3;display:flex;gap:8px;align-items:flex-start}
+.lane .lh b{font-family:var(--serif);font-size:22px;line-height:1;color:var(--ink);border-radius:8px;min-width:32px;height:32px;display:flex;align-items:center;justify-content:center}
+.lane .cells{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-flow:row dense;gap:8px;padding:10px 0;position:relative}
+.lane .cells::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(100%/6 - 1px),var(--line) calc(100%/6 - 1px),var(--line) calc(100%/6));pointer-events:none;opacity:.6}
+.card{position:relative;z-index:2;margin:0 4px;background:#fff;border:1px solid var(--line2);border-left:5px solid var(--hc);border-radius:9px;padding:8px 9px 7px;text-decoration:none;display:block;transition:opacity .15s,box-shadow .15s,transform .15s;cursor:pointer}
+.card:hover{box-shadow:0 3px 12px rgba(0,0,0,.09);transform:translateY(-1px)}
+.card .ct{font-size:13.2px;line-height:1.28;font-weight:600}
+.card .cm{display:flex;gap:6px;align-items:center;margin-top:5px;font-size:11.5px;color:var(--muted);flex-wrap:wrap}
+.card .cm .hkt{font-weight:700;color:var(--hd)}
+.card.k{font-style:italic;background:repeating-linear-gradient(135deg,#fff 0,#fff 6px,var(--hl) 6px,var(--hl) 7px);border-style:dashed;border-left-style:solid}
+.card.k .ct{font-weight:500}
+.tag{font-style:normal;font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;border-radius:4px;padding:0 5px;background:#f1ede6;color:#5a5249}
+.card.dim{opacity:.18}
+.card.sel{box-shadow:0 0 0 3px var(--hc);}
+.card.uekc{border-left-color:var(--uek);background:var(--uek-l)}
+.hideK .card.k{display:none}
+.mutedK .card.k{opacity:.45}
+.board svg.links{position:absolute;left:0;top:0;pointer-events:none;z-index:1;overflow:visible}
+.board svg.links path{fill:none;transition:opacity .15s,stroke-width .15s}
+.totals{display:grid;grid-template-columns:150px repeat(6,1fr);border-top:2px solid var(--ink);font-size:13px;padding:6px 0;color:var(--muted)}
+.totals div{text-align:center}
+.totals div:first-child{text-align:left;font-weight:600;color:var(--ink)}
+/* side info (Bezüge) */
+.bzlayout{display:block}
+.statrow{display:flex;flex-wrap:wrap;gap:8px 22px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 14px;font-size:13.5px}
+.statrow b{font-family:var(--serif);font-size:18px;margin-right:4px}
+.info{position:fixed;right:22px;bottom:22px;width:330px;max-height:72vh;overflow:auto;z-index:60;box-shadow:0 10px 30px rgba(0,0,0,.15);display:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;font-size:14px}
+.info h4{margin:0 0 4px;font-family:var(--serif);font-size:17px}
+.info .empty{color:var(--muted)}
+.info ul{margin:6px 0 10px;padding-left:18px}
+.info li{margin:2px 0}
+.stat{display:flex;justify-content:space-between;border-bottom:1px solid #f0ebe3;padding:5px 0;font-size:13.5px}
+.stat b{font-variant-numeric:tabular-nums}
+.barrow{display:flex;height:10px;border-radius:6px;overflow:hidden;margin:6px 0 2px}
+/* Lernorte */
+.timeline{position:relative;min-width:1000px}
+.tl-axis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));column-gap:10px;border-bottom:2px solid var(--ink)}
+.tl-axis div{text-align:center;font-family:var(--serif);font-weight:600;padding:6px 0}
+.tl-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;padding-top:12px}
+.uek{background:#fff;border:1px solid var(--line2);border-top:4px solid var(--uek);border-radius:10px;padding:10px;font-size:13px}
+.uek h5{margin:0 0 2px;font-size:13.5px}
+.uek .meta{font-size:12px;color:var(--muted);margin-bottom:6px}
+.uek .rel{display:flex;flex-direction:column;gap:4px}
+.uek .rel a{display:flex;flex-wrap:wrap;gap:6px;align-items:center;text-decoration:none;font-size:12.5px;border-radius:6px;padding:3px 6px;border:1px solid #eee5d8}
+.uek .rel a:hover{border-color:var(--ink)}
+.uek .rel a.it{font-style:italic}
+.rel .when{margin-left:14px;flex-basis:100%;width:fit-content;flex-basis:auto;font-size:10.5px;font-weight:700;border-radius:4px;padding:0 4px;white-space:nowrap}
+.when.vor{background:#e3efe0;color:#2c5d24}.when.gleich{background:#e9e5f5;color:#3f3576}.when.nach{background:#f7e3d6;color:#8a3b12}
+table.mx{border-collapse:separate;border-spacing:0;width:100%;min-width:900px;font-size:13px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table.mx th,table.mx td{padding:6px 8px;border-bottom:1px solid #f0ebe3;text-align:center}
+table.mx th{background:#f4efe7;font-weight:600;font-size:12.5px}
+table.mx td.t{text-align:left;white-space:nowrap;max-width:340px;overflow:hidden;text-overflow:ellipsis}
+table.mx td.t a{text-decoration:none}
+table.mx td.t a:hover{text-decoration:underline}
+table.mx tr.k td.t{font-style:italic;color:var(--muted)}
+table.mx td.cur{box-shadow:inset 0 0 0 2px var(--ink);border-radius:6px}
+.cnt{display:inline-flex;min-width:22px;height:22px;border-radius:50%;align-items:center;justify-content:center;font-weight:700;font-size:12px;color:var(--ink)}
+.ldb{display:inline-block;font-size:10px;font-weight:700;border:1.5px solid var(--accent);color:var(--accent);border-radius:4px;padding:0 3px;margin-left:3px}
+table.mx tr.grp td{background:#faf7f2;text-align:left;font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+/* Detail */
+.dhead{border-radius:16px;padding:22px 24px;color:var(--ink);position:relative;overflow:hidden}
+.dhead .crumb{font-size:12.5px;opacity:.9;letter-spacing:.04em}
+.dhead h1{color:var(--ink);margin:6px 0 10px;font-size:32px}
+.dhead.k{color:var(--ink);background:repeating-linear-gradient(135deg,#fff 0,#fff 9px,var(--hl) 9px,var(--hl) 10px)!important;border:2px dashed var(--hc)}
+.dhead.k h1{color:var(--ink);font-style:italic}
+.dmeta{display:flex;flex-wrap:wrap;gap:8px}
+.dmeta span{background:rgba(255,255,255,.6);border:1px solid rgba(0,0,0,.12);border-radius:999px;padding:3px 11px;font-size:13px}
+.dhead.k .dmeta span{background:#fff;border-color:var(--line2)}
+.excl{margin-top:12px;font-size:13.5px;font-style:italic}
+.sem-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:18px 0 4px}
+.sem-strip div{border-radius:8px;border:1px solid var(--line2);padding:6px 8px;font-size:12px;color:var(--muted);background:#fff;min-height:54px}
+.sem-strip div.cur{border:2px solid var(--hc);color:var(--ink)}
+.sem-strip div b{display:block;font-size:11px;color:var(--soft);letter-spacing:.05em;text-transform:uppercase}
+.sem-strip i{display:inline-block;width:8px;height:8px;border-radius:50%;margin:2px 3px 0 0}
+.situation{font-family:var(--serif);font-size:19px;line-height:1.5;border-left:4px solid var(--hc);padding:4px 0 4px 18px;margin:10px 0 0}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+@media (max-width:900px){.dgrid{grid-template-columns:1fr}}
+.dsec h3{margin:0 0 10px;font-size:16px;font-family:var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+ul.bet{list-style:none;padding:0;margin:0}
+ul.bet li{display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #f2ede5;font-size:14px}
+ul.bet li .sbadge{flex:none;height:fit-content;margin-top:2px}
+ul.bet li .sbadge.vor{background:#e3efe0;color:#2c5d24}
+ul.bet li .sbadge.gleich{background:#e9e5f5;color:#3f3576}
+ul.bet li .sbadge.nach{background:#f7e3d6;color:#8a3b12}
+.ld{margin-top:10px;background:#fbf2ea;border-radius:8px;padding:8px 12px;font-size:13.5px}
+.ld b{color:var(--accent)}
+table.lz{width:100%;border-collapse:collapse;margin-top:6px}
+table.lz td{vertical-align:top;padding:12px 10px;border-top:1px solid var(--line)}
+table.lz td.c1{width:38%;font-size:13.8px}
+table.lz .lzi{margin-bottom:8px}
+table.lz .lzi code{font-weight:700;font-family:var(--sans);color:var(--hd);margin-right:4px}
+table.lz .k{font-size:10.5px;font-weight:700;background:#efe9df;border-radius:4px;padding:0 4px;margin-left:4px;white-space:nowrap}
+table.lz ul{margin:0;padding-left:18px}
+table.lz li{margin:2px 0;font-size:14px}
+table.lz th{text-align:left;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding:6px 10px}
+.foot3{display:grid;grid-template-columns:1.4fr 1.4fr .8fr;gap:14px;margin-top:20px}
+@media (max-width:900px){.foot3{grid-template-columns:1fr}}
+.foot3 .panel h3{margin:0 0 8px;font-size:13px;font-family:var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.big{font-family:var(--serif);font-size:38px;line-height:1}
+.pager{display:flex;justify-content:space-between;margin-top:28px;gap:12px}
+.pager a{text-decoration:none;border:1px solid var(--line2);border-radius:10px;padding:10px 14px;background:#fff;font-size:14px;max-width:48%}
+.pager a:hover{border-color:var(--ink)}
+.pager small{display:block;color:var(--muted);font-size:11.5px}
+/* chart */
+.chartwrap svg text{font-family:var(--sans)}
+.qv{display:grid;gap:10px}
+.qvrow{display:grid;grid-template-columns:200px 60px 1fr;align-items:center;gap:10px;font-size:13.5px}
+.qvbar{display:flex;height:24px;border-radius:6px;overflow:hidden;font-size:11.5px;color:var(--ink);gap:2px}
+.qvbar span{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.aufbau{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+@media (max-width:900px){.aufbau{grid-template-columns:1fr 1fr}}
+.aufbau div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px}
+.aufbau div b{display:block;font-family:var(--serif);font-size:22px;color:var(--accent)}
+table.map{width:100%;border-collapse:collapse;font-size:14px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table.map th,table.map td{padding:10px 12px;border-bottom:1px solid #f0ebe3;text-align:left;vertical-align:top}
+table.map th{background:#f4efe7;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+table.map td a{font-weight:600}
+.lo3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.lo3 div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:13.5px}
+.lo3 h4{margin:0 0 4px;font-size:15px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;padding:18px 24px;max-width:1280px;margin:0 auto}
+@media print{header.top,.toolbar,.pager{display:none}main{padding:0}}
+
+.info.open{display:block}.info .x{float:right;border:0;background:none;font-size:20px;cursor:pointer;color:var(--muted)}
+
+table.tafel{border-collapse:collapse;width:100%;min-width:760px;font-size:14px;background:#fff}
+table.tafel th,table.tafel td{border:1px solid #d9d2c6;padding:8px 10px;text-align:center}
+table.tafel thead th{background:#f1ece4;font-size:12.5px}
+table.tafel td.hk{text-align:left;font-weight:600}
+table.tafel td.hk b{display:inline-block;width:22px}
+table.tafel td.v{font-variant-numeric:tabular-nums;font-weight:700}
+table.tafel td.v i{font-weight:400;color:#4a4a4a}
+table.tafel tr.tot td{font-weight:700;background:#f1ece4}
+.docs{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.docs a{display:block;text-decoration:none;border:1px solid var(--line2);border-radius:8px;padding:7px 10px;font-size:13px;background:#faf8f4}
+.docs a:hover{border-color:var(--ink)}
+.docs a b{display:block;font-size:13.5px}
+
+/* Hinterlegungen */
+.fbox{background:#f1ede6;border-color:#e2dbcf}
+.fbox.hl{background:#fff}
+.fbox .split div{background:#fff}
+.fbox .split div.it{background:repeating-linear-gradient(135deg,#fff 0,#fff 6px,#eee9e1 6px,#eee9e1 7px)}
+.lo3 div{background:#f6f3ee}
+.lo3 div.uekbox{background:var(--uek-l);border-color:#b9a9cc}
+.panel.tone{background:#f1ede6;border-color:#e2dbcf}
+.panel.hatch{background:repeating-linear-gradient(135deg,#fff 0,#fff 9px,#efeae2 9px,#efeae2 10px)}
+.card:not(.k):not(.uekc){background:var(--hl)}
+.card.uekc{background:var(--uek-l);border-color:#b9a9cc;border-left-color:var(--uek)}
+.uek{background:var(--uek-l);border-color:#b9a9cc}
+.uek h5{color:#3d2f73}
+.uek .rel a{background:var(--hl);border-color:transparent;border-left:4px solid var(--hc)}
+.uek .rel a.it{background:repeating-linear-gradient(135deg,#fff 0,#fff 6px,var(--hl) 6px,var(--hl) 7px);border:1px dashed var(--hc);border-left:4px solid var(--hc)}
+a.chip.lt{background:var(--hl);border-color:transparent}
+a.chip.lt.it{background:#fff;border:1px dashed var(--hc)}
+a.chip.uk{background:var(--uek-l);border-color:#b9a9cc}
+.sbadge.uk{background:var(--uek-l);color:#3d2f73}
+
+/* Lernorte & Einbettung */
+.fbox.vo{background:#ececec;border-color:#dcdcdc}
+.fbox.lp{background:var(--lp);border:2px solid #3f9e93}
+.fbox.lt{background:var(--lt);border-color:#b9dad4}
+.fbox.lm{background:var(--lm);border-color:#d5ebe7}
+.fbox.lp p,.fbox.lt p,.fbox.lm p,.fbox.vo p{color:#4b4540}
+.fbox .split div{background:rgba(255,255,255,.75)}
+.lo3 div.betbox,.panel.betbox{background:var(--bet-l);border-color:#b89f9f}
+.lo3 div.bfsbox{background:var(--bfs-l);border-color:#b9dad4}
+.panel.uekbox{background:var(--uek-l);border-color:#b9a9cc}
+.lostack{display:flex;flex-direction:column;gap:12px}
+.lostack .panel h3{margin:0 0 10px;font-size:16px;font-family:var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.panel.betbox ul.bet li{border-bottom-color:#b89f9f}
+.panel.hatch{background:repeating-linear-gradient(135deg,var(--lm) 0,var(--lm) 9px,var(--lm-d) 9px,var(--lm-d) 10px);border-color:#d5ebe7}
+.aufbau div{background:var(--lm);border-color:#d5ebe7}
+.note.kh{border-left:3px solid #8a8178;color:#3f3a35;background:repeating-linear-gradient(135deg,#f3f2f0 0,#f3f2f0 8px,#e4e2de 8px,#e4e2de 9px);padding:10px 14px;border-radius:0 8px 8px 0}
+.ld{background:#fff}
+.ld b{color:var(--bet)}
+.ldb{border-color:var(--bet);color:var(--bet)}
+
+</style>
+</head>
+<body>
+<header class="top"><div class="top-inner">
+ <a class="brand" href="#kontext"><small>Fachwissenschaftliche Analyse · CAS Lehrmittel</small>Lehrplan BfS Buchhändlerin / Buchhändler EFZ</a>
+ <nav class="main"><a href="#kontext" data-r="kontext">Kontext</a><a href="#lernthemen" data-r="lernthemen">Lernthemen</a><a href="#bezuege" data-r="bezuege">Bezüge</a><a href="#lernorte" data-r="lernorte">Lernorte</a></nav>
+</div></header>
+<main></main>
+<footer>Grundlage: Lehrplan Berufsfachschule Buchhändlerin / Buchhändler EFZ, Teil 1 Berufskunde (Stand 03.12.2026) und Teil 2 Fremdsprachen (bereinigte Fassung); Bildungsplan Buchhändlerin / Buchhändler EFZ. Zugunsten der Lesbarkeit wird wie im Lehrplan die weibliche Form verwendet; sie gilt für alle Geschlechter.</footer>
+<script>
+const LZ = {
+"a1.1":["Sie beschreiben die Faktoren, welche den ersten Eindruck bestimmen.",2],
+"a1.2":["Sie unterscheiden mögliche Kundentypologien und leiten daraus das eigene Verhalten im Kontakt mit Kundinnen ab.",5],
+"a1.3":["Sie beschreiben die verschiedenen Phasen eines Beratungsgesprächs.",2],
+"a1.4":["Sie unterscheiden verschiedene Kommunikationsformen und Fragetechniken, um Bedürfnissen von Kundinnen über unterschiedliche Kommunikationskanäle zu ermitteln.",4],
+"a1.5a":["Sie unterscheiden verschiedene Stilmittel, Textsorten sowie Literaturgattungen und beschreiben deren Merkmale.",4],
+"a1.5b":["Sie beschreiben den zeitlichen Ablauf der verschiedenen Literatur- und Kulturepochen und benennen ihre Hauptexponenten und deren Hauptwerke.",2],
+"a1.5c":["Sie nennen die wichtigen zeitgenössischen Autorinnen der Schweiz und dem Ausland mit ihren Hauptwerken.",1],
+"a1.5d":["Sie lesen ausgewählte Werke verschiedener literarischer Epochen, fassen diese zusammen und erläutern Motive, Themen und Aussagen.",5],
+"a1.5e":["Sie unterscheiden non-fiktionale und fiktionale Bücher und beschreiben deren Merkmale.",4],
+"a1.6a":["Sie beschreiben mit eigenen Worten Schreibstil, Merkmale und Inhalte von Büchern.",3],
+"a1.6b":["Sie setzen ihr Literatur- und Kulturwissen in ausgewählten Beratungssituationen ein.",5],
+"a1.7":["Sie nennen Labels, welche nachhaltige Produktionsprozesse und faire Arbeitsbedingungen nachweisen.",1],
+"a1.8":["Sie unterscheiden die unterschiedlichen Argumentationstechniken.",4],
+"a1.9a":["Sie analysieren verschiedene Situationen im Hinblick auf Kommunikationsformen, Frage- und Argumentationstechniken und zeigen ggf. Optimierungsmöglichkeiten auf.",5],
+"a1.9b":["Sie erläutern die Preisgestaltung der Buchhandelsartikel und zeigen die Auswirkungen auf die Dienstleistungen auf.",4],
+"a1.10":["Sie beschreiben verschiedene Techniken, um Kaufentscheide herbeizuführen.",2],
+"a1.11a":["Sie beschreiben die Regeln der Mehrfachbedienung.",2],
+"a1.11b":["Sie beschreiben die wichtigsten Techniken zur Stressminderung und Stärkung der Resilienz in besonderen Situationen.",2],
+"a1.12":["Sie drücken sich differenziert, präzis und situationsgerecht aus.",3],
+"a1.13a":["Sie wenden verschiedene Fragetechniken zur Ermittlung von Bedürfnissen von Kundinnen in einer weiteren Landessprache und in Englisch an.",3],
+"a1.13b":["Sie beherrschen unterschiedliche Argumentationstechniken in einer weiteren Landessprache und in Englisch.",3],
+"a1.13c":["Sie setzen ihr Literatur- und Kulturwissen in exemplarischen Beratungssituationen in einer weiteren Landessprache und in Englisch ein.",5],
+"a2.1":["Sie beschreiben unterschiedliche Dienstleistungs- und Kundenbindungsangebote.",2],
+"a2.2":["Sie analysieren verschiedene Praxisbeispiele im Hinblick auf die Technik des Zusatzverkaufes und zeigen den Kundennutzen auf.",5],
+"a2.7":["Sie wenden die wesentlichen Punkte der Begrüssung und Verabschiedung von Kundinnen in einer weiteren Landessprache und in Englisch an.",3],
+"a3.1":["Sie beschreiben Techniken und Vorgehensweisen zur erfolgreichen Bewältigung von Reklamationen.",2],
+"a3.2":["Sie erläutern die rechtlichen Grundlagen bei Reklamationen.",2],
+"a3.4":["Sie analysieren Reklamationssituationen und formulieren passende Vorgehensweisen und Lösungsansätze.",5],
+"a3.6":["Sie beschreiben Massnahmen zur Bewältigung von Konfliktsituationen bzw. schwierigen Situationen.",2],
+"a3.7":["Sie wenden Techniken und Vorgehensweisen in Praxisbeispielen (Reklamationen) in einer weiteren Landessprache und in Englisch.",3],
+"b1.1a":["Sie verstehen bibliografische Angaben sowie buchhandelsspezifische Fachbegriffe und wenden diese an.",3],
+"b1.1b":["Sie unterscheiden die verschiedenen buchhandelsspezifischen Datenbanken, Kataloge und Bibliografien sowie weitere Informationsquellen.",4],
+"b1.2":["Sie beherrschen die Grund- und Zusatzfunktionen von ausgewählten buchhandelsspezifischen Datenbanken, Katalogen und Bibliografien sowie weiteren Informationsquellen.",3],
+"b1.3a":["Sie führen exemplarisch Recherchen in ausgewählten buchhandelsspezifischen Datenbanken, Katalogen und Bibliografien sowie weiteren Informationsquellen durch und filtern die Ergebnisse im Hinblick auf deren Relevanz.",5],
+"b1.3b":["Sie verfolgen die Entwicklungen bezüglich Digitalisierung und künstliche Intelligenz und prüfen deren Einsatz in Bezug auf die Durchführung von Recherchen kritisch. Dabei sind sie sich des hohen Energieaufwands von KI-Anwendungen bewusst und setzten diese gezielt ein.",6],
+"b1.3c":["Sie programmieren einfache automatisierte Meldedienste in Datenbanken oder Bibliografien zu Buchhandelsartikeln.",3],
+"b2.1a":["Sie erklären die Kriterien zur Beurteilung der Zuverlässigkeit von Quellen und Rechercheergebnissen.",1],
+"b2.1b":["Sie vergleichen Informationen und Ergebnisse der Recherche aus verschiedenen Quellen.",4],
+"b2.1c":["Sie beurteilen in Praxisbeispielen die Gültigkeit und Glaubwürdigkeit der Quellen und Rechercheergebnisse anhand der Kriterien.",6],
+"b2.3":["Sie erläutern den Zusammenhang zwischen Meldenummern und Lieferbarkeit von Buchhandelsartikeln.",2],
+"b2.5a":["Sie sortieren anhand von Praxisbeispielen Rechercheergebnisse und erstellen Listen von Buchhandelsartikeln im gewünschten Format.",5],
+"b2.5b":["Sie analysieren anhand von Praxisbeispielen die Ergebnislisten und begründen ihre Erkenntnisse.",6],
+"b3.1a":["Sie unterscheiden die wichtigsten nationalen und internationalen Lieferanten zur Bestellung von Buchhandelsartikeln.",4],
+"b3.1b":["Sie erläutern die Konditionen für die Bestellung von Buchhandelsartikeln.",2],
+"b3.2":["Sie erläutern die Bestimmungen des Datenschutzes in Bezug auf Daten von Kundinnen.",2],
+"c1.1a":["Sie beschreiben die Prinzipien für die Einordnung von Buchhandelsartikeln.",2],
+"c1.1b":["Sie erläutern die Prinzipien der Ladengestaltung und deren Einfluss auf den Verkaufserfolg.",2],
+"c1.2a":["Sie analysieren die verschiedenen Zielgruppen der Buchhandlungen.",4],
+"c1.2b":["Sie nutzen unterschiedliche Quellen und Methoden zur Identifikation geeigneter Themen für die Gestaltung von Präsentationsflächen für bestimmte Zielgruppen.",3],
+"c1.3":["Sie analysieren Präsentationsflächen und entwickeln daraus eigene Gestaltungsideen.",5],
+"c1.4":["Sie beschreiben die unterschiedlichen Präsentationsarten und deren Vorteile für die Gestaltung von Präsentationsflächen.",2],
+"c1.6":["Sie beschreiben die wirtschaftlichen und rechtlichen Folgen von Diebstählen sowie bauliche Massnahmen zu deren Vermeidung.",2],
+"c2.2":["Sie unterscheiden die Merkmale der unterschiedlichen Medien, Kommunikationskanäle und Zielgruppen für die Erstellung von Buchempfehlungen.",4],
+"c2.3a":["Sie formulieren Buchempfehlungen und fassen dabei Schreibstile, Merkmale und Inhalte adäquat zusammen.",5],
+"c2.3b":["Sie experimentieren mit verschiedenen sprachlichen Stilmitteln und wenden Grammatik, Orthografie und Interpunktion korrekt an.",3],
+"c2.3c":["Sie erstellen digitale Inhalte in verschiedenen Formaten.",3],
+"c2.3d":["Sie nutzen unterschiedliche Medien und Kommunikationskanäle, um Buchempfehlungen zu teilen.",3],
+"c2.3e":["Sie erstellen mittels geeigneter Strategien Buchempfehlungen zu nicht selbst gelesenen Büchern unterschiedlicher Warengruppen.",5],
+"c2.3f":["Sie nutzen geeignete KI-Instrumente zur Erstellung von Buchempfehlungen und beurteilen deren Ergebnisse kritisch.",6],
+"c2.4":["Sie unterscheiden die Vorgaben des Immaterialgüterrechts und berücksichtigen diese bei der Formulierung und Gestaltung von Buchempfehlungen.",3],
+"c3.1a":["Sie beschreiben die Grundsätze und Elemente des Marketings in Bezug auf die Buchhandlung sowie Buchhandelsartikel.",2],
+"c3.1b":["Sie beschreiben Instrumente der Marktforschung und der Verkaufsförderung und zeigen deren Möglichkeiten und Grenzen anhand von Beispielen im Buchhandel auf.",2],
+"c3.2":["Sie entwickeln ein einfaches Marketingkonzept und begründen dieses.",6],
+"c3.3":["Sie nutzen geeignete KI-Instrumente zur Kreation von Werbemitteln und Werbeträgern und beurteilen deren Ergebnisse kritisch.",6],
+"c3.5":["Sie beschreiben Instrumente und Methoden zur Evaluation von Marketingmassnahmen und beurteilen Ergebnisse anhand von Praxisbeispielen.",6],
+"c4.1a":["Sie beschreiben unterschiedliche Formen von Lesungen und buchhandlungsrelevanten Veranstaltungen und deren Zielsetzungen und Anforderungen.",2],
+"c4.1b":["Sie erstellen anhand eines Praxisbeispiels eine Planung für eine Lesung oder eine buchhandlungsrelevante Veranstaltung.",3],
+"c4.1c":["Sie erstellen anhand eines Praxisbeispiels ein Budget für eine Lesung oder eine buchhandlungsrelevante Veranstaltung.",3],
+"c4.4a":["Sie erläutern die wichtigsten organisatorischen Punkte für eine erfolgreiche Durchführung von Lesungen oder buchhandlungsrelevanten Veranstaltungen.",2],
+"c4.4b":["Sie wenden Grundregeln der Präsentations- und Moderationstechnik im Rahmen von Praxisbeispielen an.",3],
+"c4.4c":["Sie planen und realisieren Kurzpräsentationen und Diskussionen zu exemplarischen Themen.",3],
+"c4.5":["Sie beschreiben geeignete Methoden zur Evaluation von Lesungen oder buchhandlungsrelevanten Veranstaltungen.",2],
+"d1.1":["Sie unterscheiden verschiedene Informationskanäle und beschaffen sich gezielt Informationen zu Neuerscheinungen.",4],
+"d1.2":["Sie beschaffen sich gezielt Informationen zu Neuerscheinungen in der weiteren Landessprache und in Englisch.",4],
+"d1.3a":["Sie erläutern die Rolle und Aufgaben der Verlagsvertreterinnen beim Einkauf von Neuerscheinungen.",2],
+"d1.3b":["Sie erläutern den Ablauf eines Gesprächs mit Verlagsvertreterinnen.",2],
+"d1.4":["Sie analysieren ausgewählte Neuheitenservice der Verlage und des Zwischenbuchhandels und leiten Kriterien für den Einkauf von Neuerscheinung ab.",5],
+"d2.1a":["Sie beschreiben wichtige Ereignisse der Buchhandelsgeschichte und zeigen die Folgen für die Entwicklung der Branche auf.",2],
+"d2.1b":["Sie beschreiben die zentralen Akteure der Buchbranche.",2],
+"d2.1c":["Sie unterscheiden relevante Kanäle zur Verfolgung von regionalen, nationalen und internationalen Entwicklungen und Ereignissen in der Buchbranche.",4],
+"d2.2":["Sie unterscheiden relevante Kanäle zur Verfolgung von globalen Entwicklungen und Ereignissen.",4],
+"d2.3":["Sie analysieren nationale Unterschiede und Entwicklungen in der Buchbranche und erläutern die Auswirkungen auf die regionalen Buchhandlungen.",4],
+"d2.4":["Sie analysieren globale Entwicklungen und Ereignisse und erläutern die Auswirkungen auf die regionalen Buchhandlungen.",4],
+"d2.5":["Sie nutzen Informationsquellen in der weiteren Landessprache und in Englisch zur Beschaffung von Informationen über globale Entwicklungen und Ereignisse zur Gestaltung des Buchhandlungssortiments.",5],
+"d2.6":["Sie nutzen Informationsquellen in der weiteren Landessprache und in Englisch zur Beschaffung von Informationen über Entwicklungen und Ereignisse in der Buchbranche zur Gestaltung des Buchhandlungssortiments.",5],
+"d3.1a":["Sie unterscheiden verschiedene Verlagstypen.",4],
+"d3.1b":["Sie unterscheiden die verschiedenen Buchtypen und beschreiben deren Herstellung im Verlaufe der Zeit.",4],
+"d3.1c":["Sie analysieren verschiedene Verlagsprofile und ziehen anhand von Übungsbeispielen Schlussfolgerungen für die Sortimentsgestaltung.",4],
+"d3.1d":["Sie zeigen den Handlungsspielraum in Bezug auf die Nachhaltigkeit beim Einkauf von Buchhandelsartikeln auf.",5],
+"d3.2":["Sie analysieren ausgewählte Verlagsprofile in der weiteren Landessprache und in Englisch.",4],
+"d3.4":["Sie identifizieren das Potenzial von Non-Book-Artikeln für die Buchhandlungen und berücksichtigen dabei die Kriterien der Nachhaltigkeit.",5],
+"d3.6":["Sie analysieren anhand von Fallbeispielen relevante Kennzahlen der Verkaufsstatistiken und ziehen Schlussfolgerungen für die Sortimentsgestaltung und Lagerhaltung.",5],
+"d3.11":["Sie stellen Bestellprozesse grafisch dar und erläutern diese.",3],
+"d3.12":["Sie kommunizieren schriftlich in der weiteren Landessprache und in Englisch mit Lieferanten.",3],
+"d4.1":["Sie erläutern die gesetzlichen Grundlagen und Methoden zur Durchführung der Inventur.",2],
+"d4.2a":["Sie stellen Prozesse aus dem Kreislauf der Warenwirtschaft grafisch dar und erläutern diese.",3],
+"d4.2b":["Sie führen eine einfache doppelte Buchhaltung.",3],
+"d4.2c":["Sie berechnen exemplarisch relevante Kennzahlen und Rentabilität.",3],
+"d4.3a":["Sie analysieren Bilanz und Erfolgsrechnung und leiten Massnahmen für Anpassungen ab.",5],
+"d4.3b":["Sie analysieren relevante Kennzahlen sowie Rentabilität und schlagen exemplarisch Massnahmen für die Anpassung des Warenbestandes oder für die Buchhandlung vor.",5],
+"d4.4a":["Sie erläutern den Remittendenprozess, die Remittendenarten und die Regeln der gängigen Lieferanten.",2],
+"d4.4b":["Sie beschreiben die Entwicklung und Auswirkung der Remittierungsmöglichkeit auf die Buchbranche und die Nachhaltigkeit.",2],
+"d5.1a":["Sie beschreiben die gesetzlichen Grundlagen und Bestandteile von Lieferscheinen und Rechnungen.",2],
+"d5.1b":["Sie unterscheiden die unterschiedlichen Prozesse für den Eingang der Buchhandelsartikel.",4],
+"d5.3":["Sie lesen und kontrollieren anhand von Praxisbeispielen Lieferscheine und Rechnungen in der weiteren Landessprache und in Englisch.",4],
+"d5.5a":["Sie erklären das System der schweizerischen Mehrwertsteuer.",2],
+"d5.5b":["Sie erläutern die Auswirkungen der Mehrwertsteuer bei Lieferungen aus dem Ausland auf die Preiskalkulation.",2],
+"d5.5c":["Sie erläutern die Grundlagen der Preiskalkulation und berechnen anhand von Fallbeispielen Verkaufspreise.",3],
+"d5.7":["Sie erklären die unterschiedlichen Bestellarten im Buchhandel.",2]
+};
+
+const UEK = {
+1:{t:"Kundenberatung",hk:"a1–a3",s:1,d:"1 Tag"},
+2:{t:"Gestaltung von Präsentationsflächen",hk:"c1",s:2,d:"1 Tag"},
+3:{t:"Zwischenbuchhandel als Handelspartner",hk:"b3",s:2,d:"1 Tag"},
+4:{t:"Nationale und internationale Buchproduktion",hk:"d1–d3",s:3,d:"3 Tage"},
+5:{t:"Verlage als Handelspartner",hk:"d3",s:4,d:"1 Tag"},
+6:{t:"Qualitätsmerkmale von Buchhandelsartikeln",hk:"d3",s:4,d:"1 Tag"},
+7:{t:"Geschäftskonzept Buchhandlung",hk:"c3, d2–d4",s:5,d:"2 Tage"}
+};
+
+const HKB = {
+a:{t:"Beraten von Kundinnen und Kunden",hk:{a1:"Kundinnen und Kunden bei der Auswahl von Buchhandelsartikeln beraten",a2:"Buchhandelsartikel verkaufen und Dienstleistungen der Buchhandlung anbieten",a3:"Reklamationen von Kundinnen und Kunden zu Buchhandelsartikeln bearbeiten"}},
+b:{t:"Durchführen von Recherchen zu Buchhandelsartikeln",hk:{b1:"Bibliografische Angaben und Informationen zu Buchhandelsartikeln recherchieren",b2:"Rechercheergebnisse zu Buchhandelsartikeln beurteilen und dokumentieren",b3:"Buchhandelsartikel für Kundinnen und Kunden bestellen"}},
+c:{t:"Bewerben des Buchhandlungssortiments und der Buchhandlung",hk:{c1:"Buchhandelsartikel kundenorientiert und verkaufsfördernd präsentieren",c2:"Buchempfehlungen formulieren",c3:"Buchhandelsartikel und Buchhandlung über unterschiedliche Medien bewerben",c4:"Lesungen oder andere buchhandlungsrelevante Veranstaltungen organisieren"}},
+d:{t:"Betreuen des Buchhandlungssortiments",hk:{d1:"Neuerscheinungen für das Buchhandlungssortiment auswählen",d2:"Entwicklungen auf globaler Ebene und im Buchmarkt verfolgen und das Buchhandlungssortiment entsprechend weiterentwickeln",d3:"Buchhandelsartikel für das Buchhandlungssortiment einkaufen",d4:"Warenbestand der Buchhandlung bewirtschaften",d5:"Lieferungen von Buchhandelsartikeln bearbeiten und Preise festlegen"}}
+};
+
+const LT = [
+// ---------- Semester 1 ----------
+{id:"kundenkontakt",s:1,h:"a",t:"Kundenkontakt und Beratungsgespräch",hk:["a1"],L:40,
+sit:"Sie begrüssen eine Stammkundin, die Ihre Buchhandlung betritt. Die Kundin kommt eilig auf Sie zu. Sie sucht ein Geschenk für ihre Mutter.",
+bet:["Kundschaft vor Ort und am Telefon begrüssen (S1)","Bedürfnisse vor Ort mit gezielten Fragen ermitteln (S1)","bei einfachen Anliegen passende Buchhandelsartikel zeigen und die Auswahl erläutern (S1)","auf Dienstleistungen und Kundenbindungsangebote hinweisen (S1)","Kundschaft höflich verabschieden (S1)"],
+ld:["Dienstleistungen der eigenen Buchhandlung beschreiben und mit einer anderen Buchhandlung vergleichen (HK a2) (S1)"],
+uek:[1],rel:["argumentation","reklamationen","sortiment"],
+inh:[
+[["a1.1"],"In Bezug auf Sie selbst und die Kundschaft: Körperpflege, Kleidung; Auftreten (Mimik, Gestik, Bewegung/Gang, Ausstrahlung, Freundlichkeit, Blickkontakt); Körperhaltung (zugewandt, aufrecht etc.); Präsenz (Aufmerksamkeit)\nFaktoren auf Sie selbst bezogen: Pünktlichkeit, Zuverlässigkeit, Ehrlichkeit, Diskretion"],
+[["a1.2"],"Kundentypen erkennen: entschlossen – unentschlossen – arrogant – mitteilungsbedürftig – wortkarg/schüchtern – anzüglich – nörglerisch/schlecht gelaunt – gestresst/eilig\nStrategien im Umgang mit den verschiedenen Kundentypen entwickeln"],
+[["a1.3"],"Phasen des Beratungsgesprächs: Kontaktphase, Angebotsphase, Abschlussphase"],
+[["a1.4"],"Kommunikationsformen: verbal, nonverbal, paraverbal\nKommunikationsmodell Schulz von Thun und Shannon-Weaver-Modell\nFragetechniken: offene und geschlossene Fragen, Alternativfragen (entweder – oder), hypothetische Fragen (falls), Suggestivfragen, Gegenfragen, spiegelnde Fragen (Habe ich richtig verstanden, dass …)\nKommunikationskanäle: direkte Kommunikation (vor Ort), indirekte Kommunikation (Telefon, schriftlich/E-Mail, online, Chatbot)"],
+[["a1.9a"],"Praxisnahe Beispiele erarbeiten und analysieren: Kundentypen, Kommunikationsformen, Fragetechniken, Kommunikationskanäle"],
+[["a1.12"],"Stilebenen (kundentypengerechte Sprache)\nFachsprache adressatengerecht einsetzen (differenzieren nach Kundschaft, Lieferanten, Team)\nWortschatzerweiterung\nVerständlichkeit, Klarheit (KISS-Methode: keep it short and simple)"]],
+gp:"Rollenspiele, Videoaufnahmen, Peerfeedback",fs:["fs-begruessung","fs-beratungen","fs-telefon"],kn:3},
+
+{id:"gattungen",s:1,h:"a",t:"Einführung Gattungen, Epochenübersicht",hk:["a1"],L:40,cat:"lit",
+sit:"Eine Kundin sucht einen zeitgenössischen Roman einer Schweizer Autorin, von dem sie in einer Rezension gelesen hat.",
+bet:["Kundschaft zur richtigen Warengruppe führen (S1)","auf Nachfrage innerhalb der Warengruppe eine geeignete Vorauswahl treffen (S2)","der Kundschaft die Auswahl erläutern, z. B. Inhalt, Unterschiede (S2)"],
+uek:[1],rel:["argumentation","litgeschichte","genres","stilanalyse","neuersch-stil","litvertiefung","sortiment"],
+inh:[
+[["a1.5e"],"Einführung Sortimentskenntnisse\nDifferenz fiktionale und non-fiktionale Texte: Literatur (Belletristik) vs. Sachtexte\nTypische Merkmale und Bausteine von fiktionalen Texten"],
+[["a1.5a"],"Literarische Hauptgattungen und ihre Merkmale: Epik, Lyrik, Dramatik\nGenres der Gegenwartsliteratur (D-CH ab 1989 / F-CH ab 1970): Wenderomane, Autofiktionalität, interkulturelles Schreiben, Fantasy, Krimis, New Adult (Merkmale, Autorinnen, Verlage)"],
+[["a1.5b"],"Erste Übersicht über Epochen der Literaturgeschichte\nEpochen-Begriff\nZusammenhang Literaturgeschichte/Kulturgeschichte/allgemeine Geschichte\nBehandlung einer ersten Epoche (vgl. Anmerkung Literaturgeschichte)"],
+[["a1.5d"],"Kurzgeschichten, Erzählungen, Novellen, Märchen, Fabeln … aus unterschiedlichen Epochen\nEin erstes längeres Werk (Roman, Drama) aus der Literaturgeschichte"]],
+note:"Anmerkung Literaturgeschichte: Im Laufe der sechs Semester sind zwingend vertieft zu bearbeiten: Aufklärung, Weimarer Klassik, Romantik, Realismus, Moderne (Naturalismus, Expressionismus), Neue Sachlichkeit, Nachkriegsliteratur, Gegenwartsliteratur – zudem die Besonderheiten der deutschsprachigen Schweizer Literaturgeschichte. Die Reihenfolge ist der Lehrperson überlassen; weitere Epochen (Mittelalter, Humanismus und Reformation, Barock, Sturm und Drang, Biedermeier, Vormärz und Junges Deutschland, Impressionismus) sind fakultativ. Ergänzend: Überblick über die französisch- und englischsprachige Literaturgeschichte.",
+gp:"Gruppenarbeit zu Genres",fs:[],kn:3},
+
+{id:"bibliografie",s:1,h:"b",t:"Bibliografische Fachbegriffe",hk:["b1","b2"],L:40,
+sit:"Eine Kundin möchte wissen, welche Taschenbuchausgaben es von einem bestimmten Autor gibt.",
+bet:["geeignete betriebsspezifische Datenbanken, Kataloge und Bibliografien auswählen (S1)","Grundfunktionen der Datenbanken für die Buchsuche anwenden (S1)","einfache Recherchen durchführen und relevante Ergebnisse auswählen (S1)","Lieferbarkeit anhand von Meldenummern prüfen (S2)"],
+uek:[],rel:["datenbanken","nationalbib","ki","komplex","automatisiert"],
+inh:[
+[["b1.1a","b1.1b","b1.2","b1.3a","b1.3b"],"Grundarten des Bibliografierens: Titelsuche (vollständige bibliografische Angaben zu einem bestimmten Titel), Informationssuche (z. B. Website, KI, Suchmaschinen), Literatursuche (Zusammenstellung von verschiedenen Titeln zu bestimmten Themen), Literaturkontrolle (aktive Suche nach Neuerscheinungen)\nBibliografische Angaben: Aufgaben Bibliografie/Verzeichnis, Katalog; Unterschied Bibliografie/Verzeichnis und Katalog; Struktur von Bibliografien/Verzeichnissen und Katalogen\nBibliografische Daten: bibliografische Angaben (Titel, Autorin, Format, Verlag, Preis, Erscheinungstermin, Auflage – gem. Lehrmittel); ISBN (ISBN-Agentur: SBVV, AFNIL), ISSN, EAN (= Identifikationsnummern); Fachbegriffe und Abkürzungen; F-CH: MARC, ISBD\nEinführung in die Recherche mit verschiedenen Verzeichnissen der jeweiligen Sprachregionen: D-CH: VLB (inkl. ONIX-Daten), antiquarische Suchkataloge; F-CH: Electre, ORB, BnF und deren verschiedene Suchfunktionen (boolesche Suche, erweiterte Suche usw.)\nVerschiedene Ausgaben: Erstausgabe, Originaltitel; Unterschied Ausgabe und Auflage; Unterschied Stichwortsuche/Schlagwortsuche; Transkription/Transliteration\nEinführung in Recherche mit KI: Kennenlernen verschiedener Anbieter (Unterschiede, Informationsherkunft, Umgang mit Urheberrecht, Quellen), erstes Prompten"],
+[["b2.3"],"Wichtigste Meldenummern in verschiedenen Verzeichnissen und deren Bedeutung (z. B. vergriffen, fehlt vorübergehend, erscheint am …, Neuauflage)"],
+[["b2.5a"],"Aktives Bibliografieren/Literatursuche: Erstellung von Literaturlisten mit Titeln zu einem bestimmten Thema (z. B. Gastland Buchmesse Frankfurt/Paris, Büchertisch Frühling)"]],
+gp:"Praktische Bibliografier-Aufträge mit Beispielen",fs:[],kn:3},
+
+{id:"bestellungen",s:1,h:"d",t:"Bestellungen & Akteure der Buchbranche",hk:["d2","d3","d5"],L:40,
+sit:"Sie bestellen einen Titel für Ihr Sortiment, der in einer regionalen Zeitung besprochen wurde. In den nationalen Nachrichten werden buchpolitische Themen besprochen. Dabei kommen unterschiedliche Akteure der Buchbranche zu Wort. Ein Kunde spricht Sie darauf an.",
+bet:["Kunden- und Sortimentsbestellungen mit den Lieferpapieren abgleichen (S1)","Bestellungen nach betriebsspezifischen Vorgaben aufnehmen und erfassen (S2)","Fachzeitschriften und Newsletter, z. B. von Verlagen und SBVV/LivreSuisse, lesen (S3)","Bestellungen bei Lieferanten oder Verlagen auslösen (S5)"],
+uek:[],rel:["neuerscheinungen"],
+inh:[
+[["d2.1b"],"Akteure der Buchbranche: Arbeitgeberverbände: SBVV (inkl. Weiterbildungs- und Unterstützungsangebot), LivreSuisse, Alesi; Gewerkschaft: Syndicom; weitere Verbände der Buchbranche: ProLitteris, Pro Helvetia, Autor:innen der Schweiz (AdS), Swiss Independent Publishers (SWIPS)\nBranchenübersicht: Handelskette horizontal: Sortimentsbuchhandel, branchenfremder Detailhandel, Mediendetailhandel; Handelskette vertikal: herstellender Buchhandel (Verlage, Verlagsvertretung), Zwischenbuchhandel (D: Verlagsauslieferung, Barsortiment; F: Diffuseurs, Distributeurs), verbreitender Buchhandel, Endkundin\nSortimentsbuchhandel im Detail: allgemeines Sortiment, Fachbuchhandlung, Spezialbuchhandlung, Bahnhofsbuchhandlung (Hochfrequenzfiliale), Filialisten, unabhängige Buchhandlungen, Einkaufs- und Marketinggenossenschaften, Franchise-System"],
+[["d2.1c","d2.2","d2.3","d2.4"],"Entwicklungen und Ereignisse: buchhandelsspezifische aktuelle Themen (z. B. technische und digitale Entwicklungen, E-Plattformen, E-Books, KI); branchenpolitische aktuelle Themen (z. B. Regulierungen, Preispolitik); politische Entwicklungen (z. B. Wahlen, Inflation); gesellschaftliche Entwicklungen (z. B. demografische Entwicklung, technologischer Wandel); kulturelle Entwicklungen (z. B. ökologisches Verhalten, Ethik, Leseverhalten, Kaufverhalten)\nRelevante Kanäle regional: Regionalzeitung, Regionalfernsehen, Regionalradio, Gewerkschaftszeitschrift\nRelevante Kanäle national & international: brancheninterne Zeitschriften, Newsletter und Podcasts (D: SBVV und Börsenverein; F: publications spécialisées, LivreSuisse); Newsletter der Verlage; Schweizer & internationale Buchmessen; Schweizer Fernsehen & Radio; nationale & internationale Zeitungen; soziale Netzwerke"],
+[["d3.1d"],"D: Bevorzugung regionaler Lieferanten (F: nicht möglich)\nNachhaltigkeitslabels\nBedeutung von nachhaltigem Einkaufen\nÜberlegter Einkauf (Vermeidung Remittenden)\nBündelung von Bestellungen (keine Einzelbestellungen)"],
+[["d3.11"],"Bestellprozess: Bibliografieren; Bestellaufnahme (Disposition, Kundenbestellung)\nZwischenbuchhandel: AVA, Balmer, OLF, Servidis, Prodest, Casagrande, Kaktus, Dargaud, BZ, Kolibri360\nLieferantenwahl: Überprüfung der Lieferkonditionen (Lieferbarkeit, Einkaufspreis, Rabatt, Remittierbarkeit, Lieferzeiten, Lieferantenpriorität)\nD-CH: Bezugsbedingungen (Remissionsrecht, in Kommission, Festbezug, Standing Order, Fortsetzung, Rackjobbing); F-CH: Vertriebspartner in der Romandie, Basissystem für den Fonds, ausländische Exporteure, Einkaufszentrale\nBestellung übermitteln; Bestellung überwachen (Reklamieren, Stornieren, Vormerkungen / Meldenummern)"],
+[["d5.7"],"Novitäten (inkl. Aktionen), Backlist, Kundenbesorgungen, Abonnements und Fortsetzungen"]],
+gp:"Bestellprozess als Flussdiagramm",fs:["fs-recherche","fs-email","fs-messe","fs-verlage"],kn:3},
+
+{id:"buchtypen",s:1,h:"d",t:"Die Buchtypen",hk:["d3"],L:20,
+sit:"Eine Kundin fragt Sie, ob es eine Neuerscheinung bereits im Taschenbuchformat gibt. Die Kundin möchte auch wissen, ob das Buch bereits als E-Book erhältlich ist. Ein Kunde kommt frustriert zu Ihnen in die Buchhandlung, weil die gekaufte Leselampe bereits nach zwei Tagen defekt ist.",
+bet:["Kundschaft über Herstellungsarten von Büchern informieren, z. B. gebundenes Buch, Taschenbuch (S4)","festlegen, ob und welche Non-Book-Artikel im Sortiment geführt werden (S5)"],
+uek:[6,5],rel:["herstellung","verlagswesen"],
+inh:[
+[["d3.1b"],"Merkmale des Buches – Buchbestandteile: Stehkanten, Vorsatz, Kleberand, Kapitalbändchen, Buchdecke, Buchdeckel, Buchrücken, Buchblock, Schutzumschlag, Einschlag, Innenkante, Schnitt, Falz, Kopf/Fuss, Gelenk, Rückenschild\nTitelei: Schmutztitel, Schmutztitelrückseite (Frontispiz oder Vakatseite), Haupttitel, Impressum (Urheberrechte, Herstellungsort etc.)\nBuchtypen: Hardcover/gebundenes Buch/Deckenband; Broschurarten/Softcover: Klappenbroschur, Steifbroschur, Standardbroschur, englische Broschur; Taschenbuch"],
+[["d3.4"],"Offene E-Book-Formate: PDF, EPUB (inkl. Entwicklungen)\nGeschlossene E-Book-Formate: AZW (altes Kindle-Format – Amazon), KFX (neues Kindle-Format – Amazon), i-Books (Apple)\nAspekte der Nachhaltigkeit E-Book (Energie, Transport, Wasserverbrauch)\nE-Reader-Technologien: E-Ink (schwarz-weiss, farbig), LCD\nKopierschutzarten für E-Books: DRM, Wasserzeichen\nNon-Books: Unterscheidung buchaffin, nicht buchaffin; Papeterie-, Büro- und Schreibwaren; Kalender / Agenden; Landkarten und Globen; Geschenkartikel; Merchandise-Artikel; Spiele\nUnternehmensphilosophie in Bezug auf Non-Books und Potenzial von Non-Books in der Buchhandlung\nAspekte der Nachhaltigkeit beim Einkauf von Non-Books"]],
+gp:"",fs:["fs-beratungen"],kn:2},
+
+// ---------- Semester 2 ----------
+{id:"argumentation",s:2,h:"a",t:"Argumentationstechniken und aktives Verkaufen",hk:["a1","a2"],L:40,
+sit:"Angesichts eines unentschlossenen Kunden präsentieren Sie verschiedene Artikel, helfen ihm bei der Auswahl und bieten einen zusätzlichen Artikel an.",
+bet:["Bedürfnisse auch am Telefon ermitteln (S2)","innerhalb der Warengruppe eine Vorauswahl treffen und erläutern, inkl. Preisgestaltung (S2)","unentschlossener Kundschaft aktiv zum Kaufentscheid verhelfen (S2)","Artikel in Absprache mit Kolleginnen umtauschen (S2)","passende Zusatzverkäufe vorschlagen (S3)","auf Einwände eingehen und andere Buchhandelsartikel vorschlagen (S4)"],
+uek:[1],rel:["kundenkontakt","reklamationen","sortiment"],
+inh:[
+[["a1.5e"],"Einführung in Warengruppenindex (Hauptwarengruppen)\nMerkmale / Kriterien zur Beurteilung von non-fiktionalen Büchern\nWichtige Verlage und deren Schwerpunkte, Reihen: Sachbuch, Ratgeber, Fachbuch"],
+[["a1.7","a1.8"],"Arten von Argumenten: sachliche Argumente im Zusammenhang mit dem Artikel (Beschaffenheit des Buches, Bekanntheit der Autorin, nachhaltig hergestellt etc.); persönliche Argumente (dem Kundenwunsch angepasst); produktspezifische Argumente je nach Zielgruppe (z. B. Grossdruck, Pappbilderbuch etc.)\nLabels des Buchhandels: FSC, Blauer Engel, branchenspezifische Labels, F-CH: imprim vert"],
+[["a1.9a","a1.9b"],"Praktische Beispiele eines Beratungsgespräches: Bedeutung der Gesprächsstruktur; Auswirkungen verschiedener Fragetechniken; Präsentation und Hervorhebung der empfohlenen Buchhandelsartikel; Umgang mit Einwänden der Kundin\nPreisgestaltung in der Buchhandlung: Argumente für die Preisgestaltung: min. Herstellung, Auflagenhöhe, Papierqualität"],
+[["a1.10"],"Techniken: Kaufsignale der Kundin bestärken; Sie-Botschaft (Kundenwunsch wiederholen); Dopplung (Kundin darf beide kaufen); Gelegenheitstechnik (einmalige Gelegenheit); Alternativtechnik (nicht ob, sondern welches); Vorwegtechnik (positive Zukunft aufzeigen)"],
+[["a2.2"],"Ausarbeitung und Analyse von Praxisbeispielen: aktives Verkaufen; Definition Zusatzverkauf\nWichtige Regeln für den Zusatzverkauf: nicht überreden, Nutzen aufzeigen, geschlossene Fragen stellen, passendes Produkt zeigen, selber davon überzeugt sein\nGeeignete Produkte für verschiedene Warengruppen\nVorteile für die Kundin; Vorteile für das Unternehmen"]],
+gp:"Rollenspiele, Video, Peerfeedback",fs:["fs-beratungen"],kn:3},
+
+{id:"litgeschichte",s:2,h:"a",t:"Literaturgeschichte, Vertiefung Hauptgattungen",hk:["a1"],L:40,cat:"lit",
+sit:"Eine Kundin liest gerne Klassiker und möchte von Ihnen eine Empfehlung.",
+bet:["auf Nachfrage innerhalb der Warengruppe eine geeignete Vorauswahl treffen (S2)","der Kundschaft die Auswahl erläutern, z. B. Inhalt, Unterschiede (S2)","die Auswahl der Buchhandelsartikel begründen (S3)"],
+uek:[],rel:["argumentation","gattungen","genres","sortiment","stilanalyse","neuersch-stil","litvertiefung"],
+inh:[
+[["a1.5a"],"Vertiefende Auseinandersetzung mit den drei Hauptgattungen der Literatur\nEpik: erzählende Gattungen (Epos, Novelle, Märchen, Erzählung, Roman), Erzählsituationen, Erzählperspektiven\nDramatik: Arten (Tragödie, Komödie, Tragikomödie) und Geschichte des Dramas, Aufbau von Dramen, Figurenrede und Nebentext, Differenz Drama und Theater\nLyrik: Formen und Themen der Lyrik, Metrik"],
+[["a1.5b"],"Epochen der Literaturgeschichte\nBesonderheiten der Schweizer Literaturgeschichte\nWichtige Einflüsse aus fremdsprachigen Literaturen (antike Tragödien, Shakespeare)\nBezüge zur allgemeinen Kulturgeschichte (Philosophie, Malerei, Bildhauerei, Architektur, Musik, Tanz)"],
+[["a1.5c"],"Aktuelle Literatur der Schweiz und ihre Autorinnen\nRelevante Neuerscheinungen von deutschsprachigen Autorinnen und Übersetzungen\nNeue Formen und Verbreitungsmöglichkeiten der Gegenwartsliteratur, z. B. Poetry Slam, Blogs, BookTok"],
+[["a1.5d"],"Typische Werke der Literaturgeschichte: Romane, Lyrik, Dramen"],
+[["a1.6a"],"Wortschatz zur Beschreibung von Sprache/Stil von literarischen Texten\nWortschatz zur Beurteilung von literarischen Texten (Qualität)\nZusammenhang zwischen Form und Inhalt"]],
+gp:"",fs:[],kn:3},
+
+{id:"datenbanken",s:2,h:"b",t:"Recherche in verschiedenen Datenbanken",hk:["b1","b2","b3"],L:40,
+sit:"Eine Lehrperson möchte zwei preiswerte und in der Schweiz vorrätige Ausgaben eines bestimmten Textes / Titels zur Ansicht bestellen. Eine Kundin möchte alle nominierten Titel für den diesjährigen Booker Prize for Fiction in Englisch lesen.",
+bet:["Rechercheergebnisse nach Verwendungszweck filtern und priorisieren (S2)","Lieferbarkeit anhand von Meldenummern prüfen (S2)","Buchhandelsartikel gemäss Kundenauftrag auswählen und bestellen (S2)","Bestellfristen berücksichtigen und Bestellungen im System erfassen (S2)","Kundschaft Lieferkonditionen erklären (S2)","Wahl von Buchhandelsartikel und Lieferant begründen (S3)"],
+ld:["Beratung zu einem bestimmten Titel: unterschiedliche Ausgaben recherchieren, Ausgaben beschreiben, Vor-/Nachteile der unterschiedlichen Ausgaben dokumentieren (HK a1, b1, b2) (S2)"],
+uek:[3],rel:["bibliografie","nationalbib","ki","komplex","automatisiert"],
+inh:[
+[["b1.1b","b1.3a","b1.2","b1.3b","b3.1a","b3.1b"],"Recherche in Katalogen/Verzeichnissen des Zwischenbuchhandels (inkl. fremdsprachiger Literatur bei den entsprechenden Lieferanten) und deren Konditionen: AVA, Balmer, Dargaud, OLF, SBZ, Servidis, Casagrande\nSuche auf Websites von Verlagen, auch auf Websites von fremdsprachigen Verlagen\nD-CH: Kolibri360, Libri, Umbreit; F-CH: französische Verlagsgruppen, Websites von Vertriebsgesellschaften (Heidiffusion, Zoé), DNM, Maison du dictionnaire\nBestellentscheid bei einer Kundenbestellung (Verkaufspreis, Lieferfrist, Bestellung mit Kaufpflicht oder zur Ansicht)\nEinsatz von KI in der Recherche: Vertiefung Prompten, Quellenüberprüfung und Abgleich mit Bibliografie-/Verzeichnis- und Katalogdaten"],
+[["b2.1a","b2.1c"],"Einsatz von Suchmaschinen wie z. B. Google, DuckDuckGo, Ecosia, Swisscows; Einsatz von Wikipedia\nSuchstrategien für verschiedene Suchmaschinen: Umformulierung von Kundensprache zu Fachsprache; Filter (Aktualität, Datum, Sprachen)\nArten von Webinhalten (dokumentarisches Web, Informationsweb und soziales Web)\nQuellenbeurteilung: Bewertung einer Webquelle anhand von Zuverlässigkeitskriterien: Anbieter, Aktualität, anonyme oder identifizierte Autorin, Nutzerfreundlichkeit, URL\nEthik, Datenschutz und ökologische Auswirkungen einer Suchanfrage (z. B. Google, Microsoft, KI)"]],
+gp:"",fs:[],kn:3},
+
+{id:"gestaltung",s:2,h:"c",t:"Die Gestaltung der Buchhandlung",hk:["c1"],L:20,
+sit:"Ihre Buchhandlung platziert die Warengruppen aufgrund steigender Verkaufszahlen neu. Sie planen und gestalten ein Schaufenster zum Thema Sommer.",
+bet:["Buchhandelsartikel gemäss Warengruppensystematik einordnen (S1)","bei der Gestaltung von Büchertischen oder Schaufenstern mithelfen (S1)","bei auffälligem Verhalten und Diebstählen gemäss betrieblichen Vorgaben reagieren (S1, S2)","in Notfallsituationen gemäss betrieblichen Vorgaben reagieren (S2)","Büchertisch oder Schaufenster nach Vorgabe selbstständig gestalten und Feedback einholen (S3)","Büchertisch oder Schaufenster von A bis Z gestalten und Verkaufszahlen auswerten (S5)"],
+ld:["Präsentationsfläche / Schaufenster von A bis Z gestalten, dokumentieren und auswerten (HK c1) (S3)","Gestaltung der Buchhandlung analysieren: Kundenleitung, Regalanordnung, Ladentheke, Büchertische usw. aufnehmen (z. B. Fotos, Skizzen) und Verbesserungsvorschläge unterbreiten (HK c1) (S5)"],
+uek:[2],rel:["marketing","buchempfehlungen"],
+inh:[
+[["c1.1a","c1.1b"],"Ordnungsprinzipien (Grösse, Alter, Alphabet, Länder, Sprachen, Thema)\nKundenleitweg\nPlatzierung der Warengruppen (Kann-Kauf und Muss-Kauf)\nLadenzonen (Aussenbereich, Eingangsbereich, Kassenbereich, Ladenbereiche)\nRegalzonen\nLadengestaltung (Arenaprinzip)\nBeschriftung der Warengruppen"],
+[["c1.2a"],"Marktunspezifische Merkmale – soziodemografische Merkmale: Alter, Geschlecht, Familienstand, Wohnort, Bildungsstand, Beruf und Einkommen/Kaufkraft, Nationalität/ethnische Herkunft, Sprache; psychografische Merkmale: Lebensstil, Werte, Einstellungen (inkl. politischer Einstellung), Interesse/Freizeitverhalten\nMarktspezifische Merkmale: Kaufverhalten; Informationsverhalten: Mediennutzung\nGenerationszugehörigkeit: Merkmale der unterschiedlichen Generationen"],
+[["c1.3","c1.2b"],"AIDA-Prinzip\nDynamik (Farbgestaltung, Augenführung, Tiefe)\nStruktur (Kohärenz, Ordnung, Verständlichkeit für die Kundschaft, Preisdurchmischung)\nOriginalität (gewöhnlich, bewährt, innovativ, kreativ)\nRationale und emotionale Funktion\nThemenwahl (Aktualität, Saisonalität, Bezug zur Buchhandlung, Jubiläen, Aktionen, Jahrestage, Ereignisse, Geschmack/Wunsch Buchhändlerin)\nQuellen (Medien, Verlagsinformationen, Social Media, Kulturveranstalter)"],
+[["c1.4"],"Präsentationsarten (frontal, Rücken an Rücken, Stapel)\nPräsentationsmöglichkeiten (Schaufenster, Tisch, Wand, Display, Drehständer)\nVorteile/Möglichkeiten und Nachteile/Einschränkungen von Präsentationsarten und Präsentationsmöglichkeiten"],
+[["c1.6"],"Umsatzverlust, Abbuchungen\nLadenverbot\nSicherheit: Verhalten bei Diebstählen oder Raubüberfällen, Eigenschutz, rechtliche Aspekte gem. Strafgesetzbuch\nVorbeugende Massnahmen: Kameras (rechtliche Aspekte), tote Winkel, Prävention"]],
+gp:"Einzelarbeit: Gestaltung Schaufenster",fs:["fs-buechertisch"],kn:2},
+
+{id:"wareneingang",s:2,h:"d",t:"Wareneingang",hk:["d5"],L:20,
+sit:"Sie erhalten die Lieferung eines Lieferanten und bearbeiten diese.",
+bet:["Buchhandelsartikel auspacken, mit Lieferpapieren abgleichen und sortieren (S1)","fehlerhafte Lieferungen reklamieren und bearbeiten (S2)","Lieferschein oder Rechnung erstellen und Versand veranlassen (S2)","eingetroffene Buchhandelsartikel im Warenwirtschaftssystem erfassen bzw. neu anlegen (S3)","Lieferungen und Kundenbestellungen überwachen (S3)"],
+uek:[],rel:["remittenden","preiskalkulation"],
+inh:[
+[["d5.1a"],"Kaufvertrag (gemäss OR Art. 184 ff.)\nKommissionslieferschein\nBestandteile Lieferschein und Rechnungen: Adressen des Lieferanten und der Buchhandlung, Datum, Lieferschein- oder Rechnungsnummer, Verkaufspreis, Einkaufspreis, Marge, MWST, Umrechnungskurs, Porto"],
+[["d5.1b"],"Prozesse: manueller Wareneingang, elektronische Lieferscheine, schrankfertige Lieferung\nVergleich der Prozesse in Bezug auf Ablauf, Personalbedarf und Wirtschaftlichkeit\nWareneingangskontrolle: Falschlieferung, Doppellieferung, Fehllieferung, Irrläufer, defekte Lieferung\nBearbeiten und Beheben von Fehlern der Lieferung"],
+[["d5.5a"],"Besteuerung nach vereinnahmten Entgelten, Pauschalbesteuerung oder Saldobesteuerung\nVorsteuer, Umsatzsteuer\nAktuelle Steuersätze\nUmgang mit Mischprodukten\nMehrwertsteuerpflicht\nWichtigkeit der MWST für den Staat"],
+[["d5.5b"],"Einfuhrsteuer (Nachweis über Warenwert)\nAbzug der ausländischen MWST und Einbezug der inländischen MWST\nZollbestimmungen"]],
+gp:"",fs:["fs-email"],kn:2},
+
+{id:"remittenden",s:2,h:"d",t:"Remittenden",hk:["d4"],L:20,
+sit:"Ihre Regale platzen aus allen Nähten. Um Platz zu schaffen, suchen Sie ältere Titel heraus, um sie zu remittieren.",
+bet:["Remittendenfrist und Remittierbarkeit prüfen und Artikel zum Remittieren bereitstellen (S2)","Remittenden im Warenwirtschaftssystem erfassen und für den Rücktransport vorbereiten (S4)","Gutschriften prüfen und bei Bedarf reklamieren (S4)","nicht remittierbare Buchhandelsartikel zum Abverkauf bereitstellen (S5)"],
+uek:[],rel:["bestellungen","wareneingang"],
+inh:[
+[["d4.2a"],"Bestellung\nWareneingang\nLagerbewirtschaftung (Remittenden, Inventur)\nWarenausgang (Verkauf, Diebstahl)"],
+[["d4.4a"],"Remittendenregelungen der einzelnen Lieferanten (D: Buchzentrum, AVA, Kolibri360 / F: DDR accord par diffuseurs)\nRemittendenarten: defekte Lieferung, fehlende Lieferung, falsche Lieferung, Lagerbereinigung/Rücksendung von Neuerscheinungen, Retouren von Büchertischen, Kundenbestellungen (Ansichtsbestellungen, nicht abgeholte Exemplare)\nRemittendenprozess: Zusammenstellung der Remittenden, Überprüfung auf Remittierbarkeit, Sortierung nach Lieferanten, Erstellung und Ablage von Remittendenbelegen, transportsicheres Verpacken, sichtbare Bereitstellung für die Spedition, Eingang und Überprüfung der Gutschrift, evtl. Reklamation"],
+[["d4.4b"],"Auswirkungen: Pro und Kontra für Remittierungsmöglichkeit aus wirtschaftlicher und ökologischer Perspektive (z. B. Risikobereitschaft, tiefe Margen, Novitätenfixierung versus Pflege der Backlist)\nEntwicklung der Remission: Geschichte der Remission und Zukunftsbild"]],
+gp:"Grafische Darstellungen Kreislauf Warenwirtschaft",fs:[],kn:2},
+
+// ---------- Semester 3 ----------
+{id:"reklamationen",s:3,h:"a",t:"Mehrfachbedienung und Reklamationen",hk:["a1","a2","a3"],L:40,
+sit:"Kurz vor Weihnachten beraten Sie eine Kundin. Ein weiterer Kunde mischt sich ins Gespräch und reklamiert, weil seine Bestellung noch nicht eingetroffen ist.",
+bet:["bei Reklamationen ruhig bleiben, zuhören und Verständnis signalisieren (S1)","mit schwierigen Kundinnen und Konflikten professionell umgehen (S1)","über Dienstleistungen und Kundenbindungsangebote informieren (S1)","bei Mehrfachbedienung Ruhe bewahren und an Kolleginnen weiterverweisen (S2)","einfache Reklamationen und Umtausche selbstständig bearbeiten (S2)","Retouren und Stornierungen vor Ort, per Telefon und E-Mail bearbeiten (S3)","Gutschriften für Retouren erstellen (S4)","mehrere Kundinnen gleichzeitig bedienen und priorisieren (S5)"],
+uek:[1],rel:["kundenkontakt","argumentation","sortiment"],
+inh:[
+[["a1.11a"],"Analyse verschiedener Verkaufssituationen mit Unterbrechungen\nFehlerquellen bei der Mehrfachbedienung\nRichtige Reaktionen"],
+[["a1.11b","a3.6"],"Analyse von verschiedenen Stress- und Konfliktsituationen im Alltag\nMöglichkeiten zur Stressminderung und richtiges Verhalten bei Konflikten\nAuswirkungen von Stress auf Gesundheit und Psyche"],
+[["a3.1","a3.4"],"Verschiedene Gründe für Reklamationen: Mängel (Mangel am Buch), Bedienungsfehler (falsches Buch bestellt), inhaltliche Reklamation (unpassende Buchempfehlung), Verhaltensfehler (unfreundliche Bedienung), Mitschuld der Kundin (Kundin hat E-Reader fallen lassen), Unternehmensfehler (zu wenig Personal)\nAnalyse und richtige Reaktionen bei verschiedenen Reklamationen (bspw. nach Jörg Winter oder LATTE: listen, acknowledge, thanks, treat, explain)\nStellenwert von Kulanz"],
+[["a3.2"],"Vergleich verschiedener Umtauschregelungen\nKlärung der rechtlichen Gesetzeslage gem. OR"],
+[["a2.1"],"Dienstleistungsangebote: portofreie Lieferung (Lieferservice), Geschenkservice, Bestellservice (Ansichtsbestellung), Literaturliste erstellen (Recherche), Monatsrechnung, Benachrichtigungsservice, Gratis-Angebote (Kaffee), Besorgungen, Fortsetzungen, Abo-Service\nMöglichkeiten zur Kundenbindung: Orientierung an den Bedürfnissen der Kundinnen, Kundenwünsche erfüllen – persönliche Beratung, Begrüssung der Kundinnen mit Namen, Kundenkarte, Informationen für die Kundschaft (z. B. Newsletter), Büchergutscheine, Veranstaltungen"]],
+gp:"Rollenspiele",fs:["fs-reklamationen","fs-telefon"],kn:3},
+
+{id:"genres",s:3,h:"a",t:"Genres der Gegenwartsliteratur und Textanalyse",hk:["a1"],L:60,cat:"lit",
+sit:"Ein Kunde sucht Liebesgedichte aus dem 20. Jahrhundert als Geschenk zu einer Hochzeit.",
+bet:["die Auswahl der Buchhandelsartikel erläutern (S3)","im Beratungsgespräch Merkmale und Inhalte von Büchern kurz und zielgruppengerecht zusammenfassen (S3)"],
+uek:[],rel:["argumentation","gattungen","litgeschichte","sortiment","stilanalyse","neuersch-stil","litvertiefung"],
+inh:[
+[["a1.5a"],"Vertiefung Genres der Gegenwartsliteratur\nVertiefung Drama-Arten (Tragödie, Komödie, Tragikomödie)\nVertiefung Lyrik: Gedichtformen (z. B. Balladen, Sonette), Themen und Motive der Lyrik (z. B. politische Lyrik, Liebeslyrik, zeitgenössische Lyrik)"],
+[["a1.6a"],"Vertiefung Wortschatz zur Beschreibung von Sprache/Stil von literarischen Texten\nVertiefung Wortschatz zur Beurteilung von literarischen Texten (Qualität)\nVertiefung Zusammenhang Form und Inhalt"],
+[["a1.5b"],"Epochen der Literaturgeschichte\nWichtige Einflüsse aus fremdsprachigen Literaturen\nBezüge zur allgemeinen Kulturgeschichte (Philosophie, Malerei, Bildhauerei, Architektur, Musik, Tanz)"],
+[["a1.5c"],"Relevante Neuerscheinungen von deutschsprachigen Autorinnen und Übersetzungen\nVerbindung zu den Leistungszielen a1.5a und a1.6a"],
+[["a1.5d"],"Typische Werke der Literaturgeschichte: Romane, Lyrik, Dramen"]],
+gp:"z. B. Gruppenarbeit, Podiumsdiskussion, Literaturclub",fs:["fs-buchtipps"],kn:3},
+
+{id:"ki",s:3,h:"b",t:"KI in der Recherche",hk:["b1","b2"],L:20,
+sit:"Eine Kundin kommt mit einer KI-generierten Titelliste mit Buchempfehlungen. Sie prüfen die Plausibilität der Titelliste. Für eine Warenpräsentation zu einem bestimmten Thema in der Buchhandlung wird eine Auswahl von Buchhandelsartikeln benötigt.",
+bet:["bei Recherchen verlässliche von unverlässlichen Quellen unterscheiden, z. B. KI (S4)","verlässliche von unverlässlichen Ergebnissen unterscheiden (S4)"],
+uek:[],rel:["bibliografie","datenbanken","nationalbib","komplex","automatisiert"],
+inh:[
+[["b1.1b","b1.3a","b1.3b","b2.1a","b2.1b","b2.1c"],"Vertiefte Auseinandersetzung mit KI in der Recherche: aktuelle Plattformen, Möglichkeiten, Unterschiede, Zuverlässigkeit, Einsatz von KI, Prompts\nKI-Halluzinationen\nQuellenbeurteilung\nDatennutzung\nUmweltauswirkungen einer Suchanfrage\nBewertung der Ergebnisse anhand von Zuverlässigkeitskriterien: Datum der Quelle, anonyme oder identifizierte Autorin, URL/Quelle, Widersprüche"]],
+gp:"Beurteilung anhand von Praxisbeispielen",fs:[],kn:2},
+
+{id:"marketing",s:3,h:"c",t:"Marktforschung und Marketing",hk:["c3"],L:40,
+sit:"Sie erstellen ein Marketingkonzept für Ihre Buchhandlung und evaluieren dieses.",
+bet:["kleines Marketingkonzept erstellen: Zielgruppe, Medien und Massnahmen (S4)","mindestens eine Massnahme realisieren und dabei Bildrechte, Datenschutz und Urheberrechte beachten (S4)","realisierte Massnahme auswerten, z. B. Verkaufszahlen, Klicks (S4)"],
+ld:["Marketingkonzept erstellen (HK c3) (S4)"],
+uek:[7],rel:["gestaltung","buchempfehlungen","lesungen"],
+inh:[
+[["c3.1a","c3.1b","c3.3"],"Grundlagen Marketing: historischer Überblick, Marketingpyramide, Pull- und Push-Strategien, Einflussfaktoren einer Marketingstrategie\nBegriffsdefinitionen: Marketing, Werbung, interne und externe Public Relations\nDie 4 P (Marketing-Mix)\nMarktforschung: Primär- vs. Sekundärforschung, quantitative und qualitative Untersuchungen, Standortanalyse, Wettbewerbsanalyse, Marktmodell (Zusammenspiel von Angebot, Nachfrage und Preisbildung im Buchhandel)\nUnternehmensidentität: Corporate Identity, Corporate Design, Corporate Behaviour, Corporate Communication\nArten der Verkaufsförderung: Veranstaltungen, Aktionen, Wettbewerbe; Hilfsmittel: Plakate, Displays, Flyer\nGrundlagen Werbung: Unterschied Werbemittel/-träger (inkl. Social Media), Image-/Produktwerbung, Verlagswerbung/Werbung für den Sortimentsbuchhandel, Werbung für Endkundinnen und Handel\nWerbeplan: Zielgruppe, Botschaft/Sprache, Form, Werbemittel/-träger, Terminplanung (Zeitpunkt, Dauer), Budget\nNutzung geeigneter KI-Instrumente zur Erstellung verschiedener Werbung inklusive kritischer Bewertung (Quellen, realistische und brauchbare Darstellung)"],
+[["c3.2","c3.5"],"Entwicklung Marketingkonzept mit allen benötigten Hilfsmitteln: Marketingziel, Marketing-Mix, Marketingstrategie, SWOT-Analyse\nMethoden zur Evaluation: Verkaufsstatistiken, Umfragen, Klickraten von Newslettern, Feedback von Kundinnen"]],
+gp:"Gruppenarbeit",fs:[],kn:3},
+
+{id:"buchhaltung1",s:3,h:"d",t:"Die doppelte Buchhaltung (Einführung)",hk:["d4"],L:20,cat:"bh",
+sit:"Sie kontrollieren eine Rechnung und leiten diese danach an Ihre Buchhaltung weiter.",
+bet:["Lieferschein oder Rechnung erstellen und Spezialkonditionen kontrollieren (S2)"],
+uek:[7],rel:["buchhaltung2","kennzahlen","preiskalkulation"],
+inh:[[["d4.2b"],"Bilanz und Erfolgsrechnung\nAktiv-, Passiv-, Aufwand- und Ertragskonten\nKontenführung und Buchungssätze (Hauptbuch und Journal)"]],
+gp:"",fs:[],kn:1},
+
+{id:"neuerscheinungen",s:3,h:"d",t:"Neuerscheinungen",hk:["d1"],L:20,
+sit:"Eine Verlagsvertreterin besucht Ihre Buchhandlung. Sie kaufen die Neuerscheinungen direkt bei ihr ein.",
+bet:["Fachzeitschriften, Kataloge, Newsletter und Tagesaktualitäten lesen (S3)","Verlagskataloge, Newsletter und Rezensionen lesen und Bestellentscheide treffen (S4)","mit Kolleginnen über Neuerscheinungen sprechen (S4)","an Besuchen von Verlagsvertreterinnen oder an einer Vertreterinnenbörse teilnehmen (S5)","Einkauf bzw. Nicht-Einkauf begründen und Bestellungen erfassen (S5)"],
+uek:[4],rel:["bestellungen","buchtypen","verlagswesen"],
+inh:[
+[["d1.1","d1.4"],"Informationskanäle und Novitätenservice – branchenspezifisch: Verlagsvertreterin, Website, Newsletter, Leseexemplare, D: Verlagsvorschauen, VLB-TIX; F: Electre/ORB, Novitätenkataloge, Alert\nMedien: Blog, Rezensionen, D: Literaturclub SRF, Literarisches Quartett ZDF\nBuchmessen\nKriterien für den Einkauf: Zielgruppe, Preis-Leistungs-Verhältnis, Aktualität, Platzangebot Buchhandlung, Buchhandlungssortiment, Konkurrenztitel, Budget"],
+[["d1.3a","d1.3b"],"Rollen & Aufgaben der Verlagsvertreterinnen: Bindeglied zwischen Verlag und Buchhandlung, Teilnahme an Vertreterinnenkonferenz, Vorbereitung und Besuch der Buchhandlungen mit Präsentation der Neuerscheinungen, Unterstützung der Buchhandlungen (z. B. Büchertische, Einkaufskonditionen, Statistiken)\nUnterschiedliche Einkaufsformen: Vertreterinnenbesuche, zentraler Einkauf (Filialisten), D-CH: Vertreterinnenbörse\nVorbereitung des Vertreterinnenbesuches: Zeitplanung, Raumreservation, Verpflegung, Budgetplanung, Besprechung Büchertische, Sichtung der Verlagsvorschauen, Vorauswahl\nGesprächsablauf: Begrüssung, neuste Entwicklungen in der Branche, Trends, Reklamationen, Themen, Präsentation der Neuerscheinungen, Verhandlungen zu Konditionen, Einkauf, Bestellung Leseexemplare, Terminvereinbarung, Rückfragen, Sortimentsberatung\nNachbereitung: Eingabe/Übermitteln der Bestellungen der Neuerscheinungen, Aufräumen, Ablage Verlagsvorschauen"]],
+gp:"Fallbeispiele",fs:["fs-recherche","fs-messe","fs-buechertisch"],kn:2},
+
+// ---------- Semester 4 ----------
+{id:"stilanalyse",s:4,h:"a",t:"Sprach- und Stilanalyse sowie Literaturgeschichte",hk:["a1"],L:60,cat:"lit",
+sit:"Eine Kundin sucht einen aktuellen Roman, der sprachlich «anspruchsvoll und originell» ist.",
+bet:["auf Einwände eingehen und andere Buchhandelsartikel vorschlagen (S4)","gelungene und schwierige Beratungssituationen reflektieren und Verbesserungsmassnahmen ableiten (S4)"],
+uek:[],rel:["argumentation","gattungen","litgeschichte","genres","sortiment","neuersch-stil","litvertiefung"],
+inh:[
+[["a1.5a"],"Vertiefung Genres der Gegenwartsliteratur"],
+[["a1.5b"],"Epochen der Literaturgeschichte\nBezüge zur allgemeinen Kulturgeschichte (Philosophie, Malerei, Bildhauerei, Architektur, Musik, Tanz)"],
+[["a1.5d"],"Typische Werke der Literaturgeschichte: Romane, Lyrik, Dramen"],
+[["a1.6a"],"Analyse von sprachlich-stilistischen Merkmalen: Sprach- und Stilebenen, Wortschatz, Wortfelder, rhetorische Stilmittel, Satzbau, Grammatik des Verbs (Tempus, Modus, Genus)\nInterpretation sprachlich-stilistischer Merkmale: Verbindung von Form und Inhalt\nZeitgenössische literarische Sprachstile"],
+[["a1.6b"],"Bezüge und Zusammenhänge von literatur- und kulturwissenschaftlichen Epochen\nEuropäisches Verständnis von Kunst und Kultur, Einflüsse anderer Kulturen (z. B. Afrika, Asien)"]],
+gp:"Anwendung in ausgewählten Beratungssituationen (Rollenspiele)",fs:[],kn:3},
+
+{id:"sortiment",s:4,h:"a",t:"Sortimentskenntnisse",hk:["a1"],L:40,
+sit:"Eine Bibliothek möchte eine neue Abteilung eröffnen und braucht vertiefte Informationen zum Sortiment.",
+bet:["auf Nachfrage innerhalb der Warengruppe eine geeignete Vorauswahl treffen (S2)","anspruchsvolle Kundenanfragen selbstständig bearbeiten (S5)","in allen Beratungssituationen die erlernten Fach-, Methoden- und Sozialkompetenzen anwenden (S5)"],
+uek:[],rel:["kundenkontakt","argumentation","reklamationen"],
+inh:[
+[["a1.5e"],"Vertiefung von non-fiktionalen Warengruppen aus dem Sach- und Fachbuchbereich mit wichtigen Fachbegriffen, Autorinnen, Verlagen, Reihen, Themen, Neuerscheinungen, Titeln und Entwicklung des Genres: Geschichte, Philosophie, Naturwissenschaften, Fotografie, Kochbuch, Religion, Reiseführer, Biografien, bildende Kunst, Politik/Soziologie, Psychologie, Lehrmittel, Architektur, Wirtschaft, Hobby, Sport, Gesundheit, Spiritualität, Lebenshilfe, Pädagogik, Musik, Film/Theater\nHinweis: Warengruppen, welche in diesem Semester nicht bearbeitet werden, müssen im 6. Semester bearbeitet werden."]],
+gp:"Gruppenarbeit (benotet), Themenauswahl nach Aktualität, Präsentationen oder Broschüre",fs:["fs-buchtipps","fs-telefon"],kn:3},
+
+{id:"nationalbib",s:4,h:"b",t:"Nationalbibliografien & graue Literatur",hk:["b1","b2"],L:20,
+sit:"Ein Kunde sucht ein Buch, das von einem Verein aus dem Oberwallis herausgegeben wurde.",
+bet:["für komplexere Recherchen geeignete Datenbanken und weitere Informationsquellen auswählen (S3)","Zusatzfunktionen der Datenbanken anwenden (S3)","verlässliche von unverlässlichen Informationsquellen unterscheiden (S3)","relevante Ergebnisse auswählen und gewichten (S3)"],
+uek:[],rel:["bibliografie","datenbanken","ki","komplex","automatisiert"],
+inh:[
+[["b1.1b","b1.2","b1.3a","b2.1a","b2.1b","b1.3b"],"Vertiefte Recherche in nationalen und internationalen Katalogen / Verzeichnissen: D-CH: Nationalbibliotheken (Schweizerische Nationalbibliothek, Deutsche Nationalbibliothek), swisscovery; F-CH: institutionelle OPACs (Online Public Access Catalog)\nSuche nach Publikationen ohne ISBN (graue Literatur)\nPflichtexemplare: Waadt, Neuenburg, Genf, Freiburg, Frankreich\nVertiefung und Anwendung von KI und Quellenüberprüfung in der Recherche"]],
+gp:"",fs:[],kn:2},
+
+{id:"buchempfehlungen",s:4,h:"c",t:"Buchempfehlungen",hk:["c2"],L:20,
+sit:"Sie schreiben eine Buchempfehlung auf der Website Ihrer Buchhandlung.",
+bet:["im Beratungsgespräch Merkmale und Inhalte von Büchern zielgruppengerecht zusammenfassen (S3)","Verkaufsargumente für Buchempfehlungen in der Buchhandlung formulieren, z. B. Banderole (S4)","Buchtipps für Website und Social Media mit Fotos oder Videos erstellen (S4)","Bildrechte, Datenschutz und Urheberrechte berücksichtigen (S4)","Buchempfehlungen selbstständig für verschiedene Kanäle formulieren (S6)"],
+uek:[],rel:["gestaltung","marketing","lesungen"],relLit:true,
+inh:[
+[["c2.2"],"Unterschiedliche Medien und Kanäle: Website, Newsletter sowie Hauszeitung der Buchhandlungen, Social Media, Blogs, Tages- und Wochenzeitungen analog und digital, Literaturclubs\nEignung für unterschiedliche Zielgruppen"],
+[["c2.3a","c2.3b"],"Unterschied Rezensionen, Buchempfehlungen/-tipps\nKlassische Buchrezension in Tages- und Wochenzeitungen, Buchempfehlung auf der Website, in Newsletter, Blogs und Social Media\nSprache/Stil der unterschiedlichen Textsorten: Korrektheit, unterschiedliche Stilmittel und -ebenen, Wortschatz (Genre-Namen, Gattungsbezeichnungen, beschreibende und wertende Adjektive zu Inhalt und Form)\nMündliche Buchempfehlungen für Social Media, Podcast"],
+[["c2.3c","c2.3d"],"Erstellung von einfachen Audio- und Video-Beiträgen sowie Bildmaterialien für unterschiedliche Social-Media-Kanäle\nHochladen und Teilen der Buchempfehlungen in diversen Kanälen, technische Handhabung"],
+[["c2.3e","c2.3f"],"Inhaltsverzeichnis, Empfehlungen von Mitarbeitenden\nExistierende Rezensionen analog und digital: Tages- und Wochenzeitungen; D-CH: perlentaucher.de, lovelybooks.de, goodreads.com; F-CH: babelio.com, booknode.com, lisez.com, bdtheque.com, ricochet-jeunes.org\nInformationsquellen zur Autorin auf Websites, Wikipedia, Verlag\nKI-Instrumente zur Erstellung von Texten und Bildern, Audio, Video, Korrekturen, Übersetzungen"],
+[["c2.4"],"Immaterialgüterrecht Schweiz (Urheberrecht), www.ige.ch"]],
+gp:"",fs:["fs-buchtipps","fs-reklamationen"],kn:2},
+
+{id:"verlagswesen",s:4,h:"d",t:"Verlagswesen",hk:["d3"],L:20,
+sit:"Sie prüfen, ob die Titel eines neuen Verlags in Ihr Buchhandlungssortiment passen.",
+bet:["an Besuchen von Verlagsvertreterinnen teilnehmen (S5)","Vorschläge zu Verlagen im Sortiment unterbreiten und das Sortiment mitbestimmen (S5)","Buchhandelsartikel in Kommission und Verlagsaktionen beurteilen (S5)","Bestellungen bei Lieferanten oder Verlagen auslösen (S5)"],
+uek:[5],rel:["buchtypen","neuerscheinungen","herstellung"],
+inh:[
+[["d3.1a","d3.1c"],"Verlagswesen aus ökonomischer und gesellschaftlicher Sicht\nVerlagstypen: Unterschied Fach- und Publikumsverlag; Verlagsabteilungen (Leitung, Herstellung, Verkauf und Vertrieb, Presse und Kommunikation, Lizenzen, Finanzabteilung, Lektorat)\nVerlagsprofile: Programm, Arbeitsfeld (lokal, regional, national, international), Buchtypen, Grösse, Verlagsgesicht, Ausrichtung (moralische, politische Haltung)\nVergleich der Profile in Bezug auf Sortimentsbereiche und Warengruppen"]],
+gp:"Projekt Verlagsprofil: Verlagsporträt mit Bezug zur eigenen Buchhandlung",fs:["fs-verlage","fs-buechertisch"],kn:2},
+
+{id:"herstellung",s:4,h:"d",t:"Herstellung",hk:["d3"],L:40,
+sit:"Ein Kunde interessiert sich für einen Kunstbildband. Er ist erstaunt über den hohen Preis.",
+bet:["Kundschaft über Herstellungsarten und Herkunft von Buchhandelsartikeln informieren (S4)","über Möglichkeiten der Nachhaltigkeit im Buchhandel informieren (S4)","das Sortiment anhand von Preis- und Qualitätsmerkmalen mitbestimmen (S5)"],
+ld:["Herstellung und mögliche nachhaltige Alternativen zu einem bestimmten Non-Book recherchieren und dokumentieren (HK a1, d3) (S5)"],
+uek:[6],rel:["buchtypen","neuerscheinungen","verlagswesen"],
+inh:[
+[["d3.1b"],"Aufgaben der Herstellung: Terminplanung, Manuskriptauszählung, Papierwahl, Schrift, Satzspiegel, Druckverfahren, Format, Umfangberechnung, Auflagenhöhe, Offerten (Materialien und Druckereien), Seitenmontage, DTP, Ausschiessen, Prüfverfahren, Gut zum Druck, Druckformherstellung, Einrichtung Druckmaschine, Drucken, Bogenfalzen, Zusammentragen, Binden\nDruckverfahren: Offset, Digitaldruck, Siebdruck, Tiefdruck, Hochdruck\nTypografie: Schriftgruppen, Schriftauszeichnung, Steg\nLesearten: aktivierendes, informierendes und lineares Lesen\nPapierarten: gestrichene und ungestrichene Papiere, Naturpapier, satiniertes Papier, Dünndruckpapier, Recyclingpapier\nQualitätsmerkmale Papier: Stoffzusammensetzung, Grammatur, Opazität, Färbung, Zusatzstoffe, Volumen, Oberflächenbeschaffenheit\nBildbearbeitung: Halbtonvorlage, Volltonvorlage\nBindearten: Fadenheftung, Wirobindung, Spiralbindung, Klebebindung, Drahtheftung, Flatbook, japanische Bindung, Schweizerbindung\nVeredelung: Farbschnitt, Prägungen, Lesebändchen, Kapitalband, Schutzumschlag, Buchbinde, Buchbanderole/-schleife, Stanzung"]],
+gp:"Projektarbeit",fs:[],kn:3},
+
+// ---------- Semester 5 ----------
+{id:"neuersch-stil",s:5,h:"a",t:"Neuerscheinungen, Vertiefung Sprach- und Stilanalyse",hk:["a1"],L:20,cat:"lit",
+sit:"Ein Kunde fragt nach relevanten Neuerscheinungen aus der anglo-amerikanischen Literatur.",
+bet:["anspruchsvolle Kundenanfragen selbstständig bearbeiten (S5)","in allen Beratungssituationen die erlernten Kompetenzen anwenden (S5)","Tagesaktualität verfolgen und Informationen ans Team weiterleiten (S5)"],
+uek:[],rel:["argumentation","gattungen","litgeschichte","genres","sortiment","stilanalyse","litvertiefung"],
+inh:[
+[["a1.5b"],"Epochen der Literaturgeschichte\nBezüge zur allgemeinen Kulturgeschichte (Philosophie, Malerei, Bildhauerei, Architektur, Musik, Tanz)"],
+[["a1.5c"],"Relevante Neuerscheinungen von deutschsprachigen Autorinnen und Übersetzungen (Bezug QV)\nNeuerscheinungen Schweizer Literatur (Bezug QV)"],
+[["a1.5d"],"Weitere typische Werke der Literaturgeschichte: Romane, Lyrik, Dramen"],
+[["a1.6a"],"Vertiefung Analyse und Interpretation von Sprache und Stil in literarischen Texten (in mündlicher und/oder schriftlicher Form)"]],
+gp:"",fs:[],kn:2},
+
+{id:"komplex",s:5,h:"b",t:"Komplexe Recherchen",hk:["b1","b2"],L:20,
+sit:"Eine Kundin sucht nach einem Essay, der vor mehreren Jahren erschienen ist und von dem sie sich nur noch an ein Stichwort aus dem Titel erinnert. Ein Kunde plant Familienferien und braucht Lesestoff für die ganze Familie: einen Reiseführer, Landkarten, Kinderbeschäftigung und einen Roman über die Region. Sie suchen die Titel und erstellen eine passende Literaturliste. Ein Kunde sucht ein Buch, in dem ein bestimmtes Märchen vorkommt.",
+bet:["Listen nach betriebsspezifischen Vorgaben erstellen und zur Verfügung stellen (S3)","schwierige Recherchen in Datenbanken, Katalogen und weiteren Informationsquellen durchführen (S5)","relevante Ergebnisse auswählen und priorisieren (S5)"],
+uek:[],rel:["bibliografie","datenbanken","nationalbib","ki","automatisiert"],
+inh:[
+[["b1.1b","b1.2","b1.3a","b2.5b"],"Vertiefte Recherche in Katalogen / Verzeichnissen: D-CH: VLB, alle Zwischenbuchhandelskataloge, Verlagskataloge, Wikipedia, Suchmaschinen, KI und zusätzliche Suche nach antiquarischen Buchhandelsartikeln; F-CH: Electre und/oder ORB und/oder BnF je nach Abonnementbedingungen, Verlagskataloge (Schulbuchverlage), versteckte Bibliografie, OPAC von Fachbuchhandlungen, Wikipedia, Suchmaschinen und KI\nRecherche: Formulierung einer Suchanfrage; erweiterte Suchwerkzeuge, spezifische Funktionen; automatische Vervollständigung (z. B. bei Google); Sortierung der Ergebnisse (chronologisch oder nach Relevanz); Volltextsuche in verschiedenen Datenbanken und mit künstlicher Intelligenz, z. B. Google Books; Prompten bei unterschiedlichen KI-Anbietern\nKritische Prüfung der Ergebnisse; Überprüfung der Quellen"]],
+gp:"",fs:[],kn:2},
+
+{id:"lesungen",s:5,h:"c",t:"Lesungen",hk:["c4"],L:20,
+sit:"Sie organisieren eine Veranstaltung für Ihre Buchhandlung.",
+bet:["Lesung oder Veranstaltung mit den zuständigen Personen planen, budgetieren und bewerben (S5)","Veranstaltung durchführen und auswerten (S5)"],
+uek:[],rel:["marketing","buchempfehlungen"],
+inh:[
+[["c4.1a"],"Mögliche Veranstaltungen: Lesung, Poetry Slam, Silent Reading, Buchclub, Podiumsdiskussion, Ausstellung, Wettbewerbe, Kindernachmittage, externer Büchertisch, Signierstunden, Einschliessen und Geniessen\nZielsetzungen für Veranstaltungen; Anforderungen an Veranstaltungen\nMögliche Kooperationspartner/Mitveranstalter"],
+[["c4.1b"],"Wahl der Veranstaltungsform\nFormulierung der Zielsetzung\nDefinition der Anforderungen\nMarketingmassnahmen\nVorbereitungstätigkeiten, Tätigkeiten am Anlass, Nachbereitung"],
+[["c4.1c"],"Budgetplanung: Raumkosten, Autorinnenhonorar, Werbekosten, Personalkosten, Materialkosten, Aufwandskosten, erwarteter Umsatz"],
+[["c4.4a","c4.5"],"Vorbereitung: geeigneter Raum, evtl. Kooperationspartner, Kontakt mit Verlag/Autorin (evtl. Buchung Hotelzimmer), Pressetext, Einladung an Kundschaft, Vorankündigung auf unterschiedlichen Kommunikationskanälen, Vorverkauf, Bücherbestellung, Planung von Ablauf/Moderation\nVeranstaltungstag: Beleuchtung, Bestuhlung, Mikrofon, Technik, Bühne, evtl. Apéro, Büchertisch (Anlieferung falls extern), evtl. Abholung/Empfang der Autorin, Begrüssung/Moderation\nNachbereitung: Aufräumen, Remittenden, Feedback an/von Autorin/Verlag\nAuswertung: Anzahl verkaufter Tickets/Bücher, Feedback der Kundschaft und der Mitarbeitenden, Medienresonanz, Überprüfung der Zielsetzung"],
+[["c4.4b","c4.4c"],"Vorbereitung: Recherche zu Thema/Buch, Fragen zum Inhalt des Themas/Buches, Fragen an die Autorin, Moderationskarten, Vorbesprechung mit Autorin/Verlag\nAuftrittskompetenz: Atemtechnik, Körperhaltung, Sprechtempo, Umgang mit Nervosität und schwierigen Autorinnen"]],
+gp:"",fs:[],kn:2},
+
+{id:"buchhaltung2",s:5,h:"d",t:"Die doppelte Buchhaltung (Vertiefung)",hk:["d4"],L:20,cat:"bh",
+sit:"Die Erfolgsrechnung der Buchhandlung zeigt Ende Jahr einen Verlust.",
+bet:["Kennzahlen für eine ausgewählte Warengruppe anfordern bzw. berechnen und auswerten (S5)"],
+uek:[7],rel:["buchhaltung1"],
+inh:[[["d4.2b","d4.3a"],"Bilanz und Erfolgsrechnung\nAktiv-, Passiv-, Aufwand- und Ertragskonten\nKontenführung und Buchungssätze (Hauptbuch und Journal)\nWareneinkäufe über Warenaufwand, Warenverkäufe über Warenertrag (keine Bestandeskorrektur)\nAnalyse mithilfe von Richtwerten: Liquidität (Liquiditätsgrad 2), Sicherheit (Eigen- und Fremdfinanzierungsgrad), Rentabilität (Eigenkapitalrendite); Kennzahlenformeln werden zur Verfügung gestellt\nEinfache Handlungsempfehlungen zur Verbesserung der finanziellen Lage"]],
+gp:"",fs:[],kn:2},
+
+{id:"kennzahlen",s:5,h:"d",t:"Kennzahlen und Rentabilität der Buchhandlung",hk:["d3","d4"],L:20,
+sit:"In der Buchhandlung wird die jährliche Inventur durchgeführt. Sie übernehmen eine neue Warengruppe. Bevor Sie Entscheidungen zur Weiterentwicklung der Warengruppe treffen, berechnen und analysieren Sie die Lager- und Umsatzkennzahlen.",
+bet:["bei der Inventur mithelfen (S1)","Kennzahlen pro Warengruppe berechnen und auswerten, z. B. Umsatz, Marge, Lagerumschlag (S5)","Massnahmen für die Warenbewirtschaftung ableiten (S5)","Verkaufsstatistiken auswerten und über Nachbestellungen entscheiden (S5)","Verlagsaktionen analysieren und Bestellentscheide dokumentieren (S5)","eine Warengruppe mitbetreuen (S6)"],
+uek:[7],rel:["buchhaltung1","buchhaltung2"],
+inh:[[["d3.6","d4.1","d4.2c","d4.3b"],"Inventur: gesetzliche Grundlagen; stehende und laufende Inventur; Ablauf (Vorbereitung, Durchführung, Nachbereitung)\nBerechnung und Interpretation von Kennzahlen und Rentabilität anhand von Bilanz und Erfolgsrechnung\nUmsatzkennzahlen: Umsatz pro Laufmeter, pro Warengruppe, pro m², pro Kundin/durchschnittlicher Warenkorb, pro Mitarbeitende, Gesamtumsatz, Anteil Bar-/Kreditverkäufe\nLagerkennzahlen: durchschnittlicher Lagerbestand, Lagerumschlagsgeschwindigkeit, durchschnittliche Lagerdauer\nRentabilität der Verkaufsfläche, Rentabilität pro Vollzeitäquivalent\nMassnahmen zur Verbesserung der Kennzahlen und Rentabilität: Sortimentsgestaltung/Lagerhaltung (Titelwahl, Bestellverhalten, Optimierung der Konditionen, Remittieren, Warengruppen, Standort), Personalplanung (Arbeitsplanung, Öffnungszeiten, Neueinstellungen bzw. Kündigungen), Marketingmassnahmen (Präsentationsflächen, Aktionen, Werbung)\nAnalyse von Fallbeispielen"]],
+gp:"",fs:[],kn:2},
+
+// ---------- Semester 6 ----------
+{id:"litvertiefung",s:6,h:"a",t:"Vertiefung Literaturgeschichte",hk:["a1"],L:20,cat:"lit",
+sit:"Eine Kundin möchte sich über die Preisträgerinnen eines aktuellen Literaturpreises informieren.",
+bet:["sämtliche Beratungen selbstständig auf der Verkaufsfläche, per Telefon und E-Mail bearbeiten (S6)"],
+uek:[],rel:["argumentation","gattungen","litgeschichte","genres","sortiment","stilanalyse","neuersch-stil"],
+inh:[
+[["a1.5b"],"Epochen der Literaturgeschichte\nRepetition Literatur- und Kulturepochen"],
+[["a1.5c"],"Relevante Neuerscheinungen von deutschsprachigen Autorinnen und Übersetzungen (Bezug QV)\nNeuerscheinungen Schweizer Literatur (Bezug QV)"],
+[["a1.5d"],"Weitere typische Werke der Literaturgeschichte: Romane, Lyrik, Dramen"],
+[["a1.5a"],"Überblick und Repetition Genres der Gegenwartsliteratur (Bezug QV)"]],
+gp:"",fs:[],kn:2},
+
+{id:"sortiment-beratung",s:6,h:"a",t:"Sortimentskenntnisse in der Beratung",hk:["a1","a2","a3"],L:20,
+sit:"Eine Lehrerin hat ein veraltetes Buch. Sie möchte eine zeitgemässe Alternative.",
+bet:["sämtliche Beratungen selbstständig auf der Verkaufsfläche, per Telefon und E-Mail bearbeiten (S6)","sämtliche Reklamationen selbstständig bearbeiten (S6)","Buchhandelsartikel selbstständig umtauschen (S6)"],
+uek:[],rel:["kundenkontakt","argumentation","reklamationen","sortiment"],
+inh:[
+[["a1.5e"],"Vertiefung der Warengruppen mit wichtigen Autorinnen, Verlagen, Reihen, Themen, Neuerscheinungen, Titeln und Entwicklung des Genres, Übersetzungen: Kinder- und Jugendbuch; Comics, Manga, Graphic Novels\nZusätzlich alle Warengruppen, welche noch nicht im 4. Semester behandelt wurden"],
+[["a1.9a","a1.12","a2.2","a3.4"],"Vertiefung Beratungs- und Reklamationsgespräch: Phasen, Fragetechniken, Argumentationstechniken, Zusatzverkauf"]],
+gp:"Mündliche Verkaufsprüfung in einer Warengruppe (benotet)",fs:["fs-telefon"],kn:2},
+
+{id:"automatisiert",s:6,h:"b",t:"Automatisierte Recherche und Datenschutz",hk:["b1","b2","b3"],L:20,
+sit:"Eine Kundin möchte jeden Monat über die Neuerscheinungen italienischer Autoren informiert werden. Eine Kundin reklamiert, dass sie ungefragt den Newsletter Ihrer Buchhandlung erhalten hat.",
+bet:["Kundendaten vertraulich erfassen und kontrollieren (S2)","sämtliche Recherchen und Bestellungen selbstständig durchführen (S6)","mindestens eine schwierige Recherche und deren Ergebnisse dokumentieren (S6)"],
+ld:["Eine komplexe Recherche, z. B. für Kundenbestellung oder Büchertisch, durchführen und deren Ergebnisse dokumentieren (HK b1, b2) (S6)"],
+uek:[],rel:["bibliografie","datenbanken","nationalbib","ki","komplex"],
+inh:[
+[["b1.1b","b1.3c","b2.5a","b2.5b"],"Möglichkeiten und Einrichten von Benachrichtigungen\nPush-Methode: automatische Suchaufträge (z. B. neue Bücher zu bestimmten Themen bei Verlagen, Google Alert; Einrichtung Alert VLB bzw. Electre)\nPull-Methode: manuelle regelmässige Recherche für spezifische Kundenwünsche (z. B. Neuerscheinung einer bestimmten Autorin) und Literaturkontrolle; Methoden: z. B. Reminder, Outlook\nDas Schweizer Buch: zweimonatliche Bibliografie im PDF-Format der Schweizerischen Nationalbibliothek\nNewsletter (z. B. Verlage, Zwischenbuchhandel, Konkurrenz, Medien)\nHinweis zu b2.5a: für Kundschaft aufbereiten, inkl. Nutzung von KI für die Erstellung / Sortierung"],
+[["b3.2"],"Datenschutz: DSG & DSGVO (Gesetzestexte), Datenschutzbestimmungen, Informationspflicht, Auskunftsrecht"]],
+gp:"",fs:[],kn:2},
+
+{id:"geschichte",s:6,h:"d",t:"Geschichte des Buchhandels",hk:["d2","d3"],L:20,
+sit:"Eine Kundin wundert sich, warum das gleiche Buch in Deutschland überall gleich viel kostet und es in der Schweiz so grosse Unterschiede gibt.",
+bet:["Fachzeitschriften, Newsletter und Tagesaktualitäten lesen (S3)","eine Warengruppe mitbetreuen (S6)"],
+uek:[],rel:["neuerscheinungen"],
+inh:[[["d2.1a","d3.1b"],"Entwicklung des Buches: von den Stein-/Tontafeln, Schriftrollen, Kodex, den ersten gedruckten Büchern (Inkunabeln) bis hin zu den heutigen Buchtypen, E-Reading\nEntwicklung Buchdruck: Vorläufer Hochdruck (Holzschnitt), Gutenberg, Vorläufer Offsetdruck (Steindruck), Zylinderdruckmaschinen, Kupferstich, Tiefdruck, Siebdruck\nEntwicklung Schrift und Schriftträger: Hieroglyphenschrift, Keilschrift, phönizische Schrift, Stein-/Tontafeln, Papyrus, Papier\nDigitalisierung: erster Bibliothekskatalog (Pinakes), Einführung ISBN, Print, CD-ROM, internetbasierte Kataloge, Internetsuchmaschinen, KI-Tools, D-CH: Verzeichnis lieferbarer Bücher (VLB) / F-CH: Electre\nEntwicklung der Buchbranche: erste Verlegerinnen in der Antike (Bibliopoles), Skriptorien im Mittelalter, Stationarius in den ersten Universitäten; D-CH: erste Buchmessen in Frankfurt und Leipzig, Raubdrucke und Gründung erster Buchhandelsverbände (Deutscher Börsenverein), Gründung Buchzentrum (1882), Buchpreisbindung (1888), Bücherverbrennung (10. Mai 1933), Sammelrevers (1993), Aufhebung Buchpreisbindung 2007, Abstimmung Buchpreisbindung 2012, Aufhebung des Euro-Mindestkurses 2015, Corona-Pandemie 2020; F-CH: Gründung Buchzentrum (1882), Buchpreisbindung (1888), votation 2012, M. Prix, la COMCO, réglementation du prix du livre dans les pays voisins, loi Lang, abandon du taux plancher 2015, Corona-Pandemie 2020"]],
+gp:"",fs:[],kn:2},
+
+{id:"preiskalkulation",s:6,h:"d",t:"Preiskalkulation",hk:["d5"],L:20,
+sit:"Es trifft eine Lieferung unterrabattierter Bücher ein. Sie überprüfen, ob die Preise angepasst werden müssen. Eine Lehrperson bestellt mehrere Klassensätze bei Ihnen. Sie fragt, ob sie einen Rabatt von 20 % erhält.",
+bet:["Preise für eingetroffene Buchhandelsartikel berechnen und auszeichnen (S3)","Preise für nicht remittierbare Buchhandelsartikel festlegen und auszeichnen (S5)","bei Buchhandelsartikeln in Kommission Verkaufspreis und Marge festlegen (S5)"],
+uek:[7],rel:["buchhaltung1","buchhaltung2","kennzahlen"],
+inh:[[["d5.5c"],"Gesamtkalkulationsschema\nBerechnung mittels Formeln für Zuschlagsätze und Quote: Reingewinnzuschlag, Gemeinkostenzuschlag, Bruttogewinnzuschlag, Bruttogewinnquote, Reingewinnquote\nUnterschied Zuschlagsatz und Quote/Marge\nEinzelkalkulation\nUnterschied Filialisten und unabhängige Buchhandlungen"]],
+gp:"",fs:[],kn:2},
+
+// ---------- Fremdsprachen (Teil 2) ----------
+{id:"fs-begruessung",s:1,h:"a",t:"Begrüssung und einfache Hilfestellungen",hk:["a1","a2"],L:40,cat:"fs",
+sit:"Eine Kundin betritt Ihre Buchhandlung und sieht sich suchend um. Sie gehen auf die Kundin zu und stellen fest, dass sie französischsprachig / englischsprachig ist. Sie begrüssen sie und fragen nach ihren Bedürfnissen. Sie verweisen die Kundin an den richtigen Ort in der Buchhandlung. Ein Kunde kommt an die Kasse und spricht Sie in Französisch / Englisch an. Er möchte das ausgesuchte Buch bezahlen und als Geschenk verpackt haben. Für einen möglichen Umtausch möchte er eine Quittung.",
+bet:["Kundschaft in Französisch / Englisch begrüssen und verabschieden (S1)"],uek:[1],rel:["kundenkontakt"],
+inh:[[["a2.7","a1.13a"],"Begrüssung: adressatengerechte Begrüssung und Verabschiedung; einfache Fragestellungen für adressatengerechte Bedürfnisabklärung\nVerweisen an Kolleginnen, andere Abteilungen, andere Warengruppen\nOrientierung in der Buchhandlung (z. B. Kasse, Toiletten, Stockwerke); Informationen zu Öffnungszeiten\nZahlungsvorgang: Fragen zum Zahlungsvorgang, Ziffern und Buchstaben, Zahlungsmittel\nGeschenke, Gutscheine, Umtausch, Treueprogramm, Quittung, Dienstleistungen (z. B. Tasche, Lesezeichen)"]],
+sp:[15,5,"Höflichkeitsform; Frageformen; Verben: Präsens / FR: futur composé / EN: present continuous; Präpositionen"],
+gp:"Rollenspiele, Videoaufnahmen, Peerfeedback",kn:"1 Note HKB a"},
+
+{id:"fs-recherche",s:1,h:"d",t:"Recherche zu Neuerscheinungen",hk:["d1"],L:40,cat:"fs",
+sit:"Eine französischsprachige / englischsprachige Kundin betritt Ihre Buchhandlung. Sie möchte Auskunft zu zwei ausgestellten Neuerscheinungen im Schaufenster.",
+bet:["Newsletter und Verlagsvorschauen lesen (S4)"],uek:[4],rel:["bestellungen","neuerscheinungen"],
+inh:[[["d1.2"],"Neuerscheinungen: Recherche in fremdsprachigen Katalogen sowie auf Verlagsseiten und Webseiten von Buchhandlungen\nKurzvorstellung von Neuerscheinungen (z. B. Plakatgestaltung)\nWarengruppen"]],
+sp:[5,15,"Zeiten: Präsens und Perfekt / FR: passé composé / EN: past simple and continuous; Adjektive; Präpositionen; Lesen und Verstehen von einfachen Kurzgeschichten oder kurzen Texten"],
+gp:"Rechercheauftrag mit Plakaten",kn:"1 Note HKB d"},
+
+{id:"fs-beratungen",s:2,h:"a",t:"Einfache Beratungen",hk:["a1"],L:40,cat:"fs",
+sit:"Eine Kundin möchte je ein Buch für die Kinder der Nachbarin, welche 3 und 7 Jahre alt sind. Die Muttersprache der Kinder ist Französisch / Englisch. Ein Kunde interessiert sich für französischsprachige / englischsprachige Literatur und möchte eine Buchempfehlung.",
+bet:["einfache Verkaufsgespräche in Französisch / Englisch führen (S2)"],uek:[1],rel:["kundenkontakt","argumentation","buchtypen"],
+inh:[[["a1.13a","a1.13b"],"Adressatengerechte Kommunikation: Eingehen auf verschiedene Kundenbedürfnisse und Interessen; gezieltes Nachfragen; Empfehlungen\nSachliche Argumente im Zusammenhang mit dem Artikel: Bekanntheit des Autors, Inhalt / Themen des Buches\nPersönliche Argumente: dem Kundenwunsch / der Zielgruppe angepasst\nProduktspezifische Argumente: z. B. Taschenbuch, fester Einband, E-Book, Hörbuch, Farbschnitt, Bilderbuch, Illustrationen, Spezialausgaben"]],
+sp:[15,5,"Adjektive/Adverbien: Vergleiche und Steigerung; Modalverben; Fragetechniken: offene/geschlossene Fragen, Alternativfragen, spiegelnde Fragen"],
+gp:"Rollenspiele, Videoaufnahmen, Peerfeedback",kn:"1 Note HKB a"},
+
+{id:"fs-email",s:2,h:"d",t:"E-Mail und Wareneingang",hk:["d3","d5"],L:40,cat:"fs",
+sit:"Das von einer Kundin bestellte Buch ist noch nicht eingetroffen. Sie fragen beim französischsprachigen / englischsprachigen Lieferanten nach. Eine Lieferung eines französischsprachigen / englischsprachigen Lieferanten ist eingetroffen und Sie kontrollieren diese anhand des Lieferscheins.",
+bet:["mind. 5 Lieferscheine und 5 Rechnungen in Französisch / Englisch lesen und kontrollieren (S2)"],uek:[],rel:["bestellungen","wareneingang"],
+inh:[[["d3.12"],"E-Mail an Lieferanten oder Verlag: Nachfragen zu z. B. Lieferfrist, fehlende Lieferung\nE-Mail von Kundschaft: Nachfragen zu z. B. Lieferfrist\nTextbausteine: Anrede, Grussformel, Schreibstil (formell, informell); Aufbau und Struktur von E-Mails"],
+[["d5.3"],"Aufbau von Lieferscheinen: Rechnungs- und Lieferadresse, Lieferarten, Datum, Referenz, Artikel, Preis, MWST, Menge, Rabatt\nAufbau von Rechnungen: Adresse, Datum, Referenz, Artikel, Preis, MWST, Menge, Rabatt, Zahlungsfrist"]],
+sp:[10,10,"Lesen und Verstehen von Kurzgeschichten oder «easy reader»; Höflichkeitsform; Rechtschreibung; Einsatz von KI-Tools für Übersetzung und Rechtschreibeprüfung; Datenschutz"],
+gp:"Praxisbeispiele zu Lieferscheinen, Rechnungen",kn:"1 Note HKB d"},
+
+{id:"fs-buchtipps",s:3,h:"a",t:"Buchtipps",hk:["a1"],L:20,cat:"fs",
+sit:"Sie dürfen für den Social-Media-Account der Buchhandlung einen Buchtipp präsentieren. Eine politisch interessierte Kundin sucht für ihren nächsten Buchclub diverse Empfehlungen.",
+bet:["vor Ort einfache Beratungsgespräche in Französisch / Englisch führen (S3)","Verkaufsgespräche in Französisch / Englisch führen (S3)"],uek:[1],rel:["genres","sortiment","buchempfehlungen"],
+inh:[[["a1.13c"],"Buchtipps: Zusammenfassung relevanter Aspekte: Themen, Personen, Charaktere, Entwicklungen/Aufbau, Schreibstil\nVermittlung eigener Leseerfahrungen; persönliche Argumente\nLiterarische, kulturelle, historische, gesellschaftliche, politische Einordnung der Themen aus den Büchern"]],
+sp:[8,2,"Repetition Zeiten"],
+gp:"Podcast, BookTok, Präsentation oder Diskussionsrunde («Literaturclub»)",kn:"1 Note HKB a"},
+
+{id:"fs-reklamationen",s:3,h:"a",t:"Reklamationen und Buchtipps (Vertiefung)",hk:["a1","a3"],L:20,cat:"fs",
+sit:"Ein französischsprachiger / englischsprachiger Kunde bringt ein Buch zurück, welches falsch gebunden ist. Eine französischsprachige / englischsprachige Kundin beschwert sich über Ihre letzte Buchempfehlung.",
+bet:["vor Ort einfache Beratungsgespräche in Französisch / Englisch führen (S3)","Verkaufsgespräche in Französisch / Englisch führen (S3)"],uek:[1],rel:["reklamationen","buchempfehlungen"],
+inh:[[["a3.7"],"Reklamationen: Umgang mit unterschiedlicher Kundschaft (vgl. Lehrmittel zu Kundentypen / Kommunikationsstilen / Verhaltensmustern)\nVerschiedene Reklamationsgründe: Mängel, Bedienungsfehler (falsche Bestellung), inhaltliche Reklamationen (unpassende Empfehlung)\nRichtige Reaktionen bei verschiedenen Reklamationen: LATTE (listen, acknowledge, thanks, treat, explain); Umtausch"],
+[["a1.13c"],"Buchtipps (Vertiefung): Vermittlung eigener Leseerfahrungen; literarische, kulturelle, historische, gesellschaftliche, politische Einordnung der Themen aus den Büchern"]],
+sp:[8,2,"Bedingungssätze"],
+gp:"Rollenspiele, Videoaufnahmen, Peerfeedback, Präsentationen",kn:"1 Note HKB a"},
+
+{id:"fs-telefon",s:4,h:"a",t:"Telefongespräche und Buchtipps",hk:["a1"],L:20,cat:"fs",
+sit:"Eine Kundin ruft in Ihrer Buchhandlung an. Sie fragt, ob ein bestimmtes Buch beiseitegelegt werden kann, damit sie es in zwei Stunden abholen kann. Ein Kunde ruft an. Er beschwert sich, dass das Buch, welches er vor zwei Wochen bestellt hat, immer noch nicht eingetroffen ist. Er hätte es heute für den Unterricht benötigt.",
+bet:["einfache Beratungsgespräche per Telefon in Französisch führen (S4)","einfache Beratungsgespräche per Telefon in Englisch führen (S4)"],uek:[1],rel:["kundenkontakt","reklamationen","sortiment","sortiment-beratung"],
+inh:[[["a1.13a","a2.7","a3.7"],"Telefongespräche: adressatengerechte Begrüssung und Verabschiedung am Telefon; Fragestellungen für adressatengerechte Bedürfnisabklärung (Repetition); Weiterleitung an Kollegin / Abteilung / Warengruppe (Repetition)\nTelefonnotizen gemäss CRM-System; Zusammenfassung des Telefongesprächs und Verständnissicherung; Klärung nächster Schritte\nAktives Zuhören; Vermittlung von Empathie: Modell LAST / LAER – zuhören, entschuldigen, lösen, bedanken"],
+[["a1.13c"],"Buchtipps (Vertiefung): kurze mündliche Leseempfehlung zu Büchern, z. B. Reel / Short / TikTok erstellen; Anwendung AIDA-Modell"]],
+sp:[8,2,"Buchstabieren; Zahlen"],
+gp:"Rollenspiele, Videoaufnahmen, Peerfeedback, Buchbesprechungen",kn:"1 Note HKB a"},
+
+{id:"fs-messe",s:3,s2:4,h:"d",t:"Messebesuch",hk:["d2"],L:20,cat:"fs",
+sit:"Sie besuchen eine Messe und informieren sich über fremdsprachige Trends, Neuerscheinungen und Verlage. Sie teilen Ihre Eindrücke und Einschätzungen.",
+bet:["im Rahmen des Messebesuchs (üK 4) Erkenntnisse zu Entwicklungen und Ereignissen im französisch- bzw. englischsprachigen Sprachraum analysieren und in die Dokumentation des Messebesuchs einfliessen lassen (S3)"],uek:[4],rel:["bestellungen","neuerscheinungen"],
+inh:[[["d2.5","d2.6"],"Schriftlichen Social-Media-Beitrag zum Messebesuch verfassen (dreiteilig), z. B. zu: interessantester Verlag, interessanteste Autorin / interessantester Autor, interessanteste Veranstaltung, meine Entdeckung an der Messe, Trends an der Messe\nPublikum: persönliches Umfeld, Kundschaft, Team der Buchhandlung (intern)"]],
+sp:[4,6,"Anwendung temps du passé (FR), past tenses (EN), Perfekt (DE); Präpositionen (Vertiefung); allgemeiner Wortschatz Messe: Bewertungen, Beschreibungen; Kausalsätze"],
+gp:"",kn:"1 Note HKB d"},
+
+{id:"fs-verlage",s:3,s2:4,h:"d",t:"Fremdsprachige Verlage und Bestellungen",hk:["d3"],L:20,cat:"fs",
+sit:"Sie führen in Ihrer Buchhandlung Bücher von fremdsprachigen Verlagen. Was verrät ein Buch über seinen Verlag? Sie kontaktieren einen fremdsprachigen Verlag, um eine Vertreterin oder einen Vertreter einzuladen. Sie erkundigen sich bei einem fremdsprachigen Verlag nach den Bedingungen zur Bestellung eines bestimmten Buches.",
+bet:["Verlagsprofil anhand von Verlagsvorschauen oder Verlagswebsites in Französisch und Englisch analysieren und entscheiden, ob Titel ins Sortiment passen (S5)","Bestellungen in Französisch und Englisch bei Lieferanten oder Verlagen auslösen (S5)"],uek:[5],rel:["bestellungen","verlagswesen"],
+inh:[[["d3.2"],"Verlagsprofil ausgehend von spezifischen Büchern aus unterschiedlichen fremdsprachigen Verlagen\nRecherche zum Verlag mit Quellenangaben\nInhalt: was den Verlag ausmacht, Zielpublikum, Sortiment, Cover, Titelempfehlung(en)"],
+[["d3.12"],"Schriftliche Anfragen zu Buchbestellung, Verlagsvorschau, Verlagsvertretung"]],
+sp:[8,2,"Rechtschreibung; Einsatz von KI-Tools für Übersetzung und Rechtschreibeprüfung; Datenschutz"],
+gp:"Verlagsmagazin, Verlagskarten (4 pro Verlag) = Quartett, Verlag als Persönlichkeit",kn:"1 Note HKB d"},
+
+{id:"fs-buechertisch",s:3,s2:4,h:"d",t:"Büchertisch",hk:["d1","d3"],L:20,cat:"fs",
+sit:"Sie müssen einen Büchertisch zu einem bestimmten Kulturkreis, einer Region oder einem Ereignis gestalten.",
+bet:["Newsletter und Verlagsvorschauen von Verlagen oder Lieferanten abonnieren und Bestellentscheidungen treffen (S4)","Verlagsprofil anhand von Verlagsvorschauen oder Verlagswebsites analysieren und entscheiden, ob Titel ins Sortiment passen (S5)"],uek:[5],rel:["gestaltung","neuerscheinungen","verlagswesen"],
+inh:[[["d1.2","d3.2"],"Konzept für Büchertisch\nHintergrundinformationen: kulturelle, politische, historische Aspekte\nBeschreibung der Zielgruppe und Zeitpunkt\nBegründung der Titelwahl"]],
+sp:[10,0,""],
+gp:"",kn:"1 Note HKB d"}
+];
+
+</script>
+<script>
+(function(){
+const COL={a:"#ffc000",b:"#70ad47",c:"#ed7d31",d:"#5b9bd5"};
+const LIG={a:"#fff2cc",b:"#e2efd9",c:"#fbe4d5",d:"#deeaf6"};
+const DK={a:"#8a6400",b:"#3f7026",c:"#b04e12",d:"#2b6aa6"};
+const UEKC="#7e6a9e";
+const CAT={fs:"Fremdsprachen",lit:"Literatur",bh:"Buchhaltung"};
+const BY={}; LT.forEach((t,i)=>{t.i=i;BY[t.id]=t;});
+const LITIDS=LT.filter(t=>t.cat==="lit").map(t=>t.id);
+const BFS=LT.filter(t=>t.cat!=="fs"), FS=LT.filter(t=>t.cat==="fs");
+const isK=t=>!!t.cat;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const semL=t=>t.s2?`${t.s}./${t.s2}. Sem.`:`${t.s}. Sem.`;
+const sty=t=>`--hc:${COL[t.h]};--hl:${LIG[t.h]};--hd:${DK[t.h]}`;
+const $=s=>document.querySelector(s);
+const TAFEL={a:[80,80,100,100,20,40],afs:[40,40,40,20,0,0],b:[40,40,20,20,20,20],c:[0,20,40,20,20,0],d:[60,40,40,60,40,40],dfs:[40,40,20,40,0,0]};
+
+// ---------- relations ----------
+function outRefs(t){
+  let r=[...(t.rel||[])]; if(t.relLit) LITIDS.forEach(x=>{if(!r.includes(x))r.push(x)});
+  return r.concat(t.fs||[]);
+}
+const OUT={},IN={};
+LT.forEach(t=>{OUT[t.id]=new Set(outRefs(t));IN[t.id]=new Set();});
+LT.forEach(t=>OUT[t.id].forEach(r=>IN[r].add(t.id)));
+const EDGES=[];(()=>{const seen={};
+  LT.forEach(t=>OUT[t.id].forEach(r=>{const k=[t.id,r].sort().join("|");
+    if(seen[k]){seen[k].mutual=true;return;}
+    const a=BY[t.id],b=BY[r];
+    const type=(a.cat==="fs"||b.cat==="fs")?"fs":(a.h===b.h?"vert":"horiz");
+    seen[k]={a:t.id,b:r,type,mutual:OUT[r].has(t.id),h:a.h};EDGES.push(seen[k]);}));
+})();
+const UEDGES=[];LT.forEach(t=>(t.uek||[]).forEach(u=>UEDGES.push({a:t.id,b:"uek"+u,type:"uek",mutual:true})));
+
+function parseS(str){const m=str.match(/\((S\d(?:,\s*S\d)*)\)\s*$/);
+  if(!m)return{txt:str,s:[]};return{txt:str.slice(0,m.index).trim(),s:m[1].split(/,\s*/).map(x=>+x.slice(1))};}
+const when=(sb,st)=>sb<st?"vor":sb===st?"gleich":"nach";
+const WHENT={vor:"Betrieb vor BfS",gleich:"gleiches Semester",nach:"Betrieb nach BfS"};
+
+function chip(id,extra){const t=BY[id];return `<a class="chip lt${isK(t)?" it":""}" style="${sty(t)}" href="#thema-${t.id}"><span class="dot" style="background:${COL[t.h]}"></span>${esc(t.t)} <span class="sbadge">${t.s2?t.s+"/"+t.s2:t.s}</span>${extra||""}</a>`;}
+function uekChip(n){const u=UEK[n];return `<a class="chip uk" href="#lernorte"><span class="dot" style="background:${UEKC}"></span>üK ${n} · ${esc(u.t)} <span class="sbadge">${u.s}</span></a>`;}
+
+// ---------- routing ----------
+const routes={kontext:renderKontext,lernthemen:renderUebersicht,bezuege:renderBezuege,lernorte:renderLernorte};
+function route(){
+  const h=location.hash.replace(/^#\/?/,"").replace(/^thema[\/-]/,"thema/")||"kontext"; const [p,arg]=h.split("/");
+  document.querySelectorAll("nav.main a").forEach(a=>a.classList.toggle("on",a.dataset.r===p||(p==="thema"&&a.dataset.r==="lernthemen")));
+  const m=$("main"); m.innerHTML="";
+  if(p==="thema"&&BY[arg]) renderDetail(m,BY[arg]); else (routes[p]||renderKontext)(m);
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);
+window.addEventListener("DOMContentLoaded",route);
+
+// ---------- KONTEXT ----------
+function renderKontext(m){
+  const nB=BFS.length,nF=FS.length;
+  const total=Object.values(TAFEL).reduce((s,a)=>s+a.reduce((x,y)=>x+y,0),0);
+  const fsTot=TAFEL.afs.concat(TAFEL.dfs).reduce((x,y)=>x+y,0);
+  m.innerHTML=`
+  <div class="kicker">Fachwissenschaftliche Analyse · Kontext</div>
+  <h1>Lehrplan Berufsfachschule Buchhändlerin / Buchhändler EFZ</h1>
+  <p class="lead">Die Inhaltslandkarte macht sichtbar, <b>was</b> an der Berufsfachschule gelehrt und gelernt wird, wie die Inhalte strukturiert sind und wie sie mit Betrieb, überbetrieblichen Kursen und Fremdsprachenunterricht zusammenhängen.</p>
+
+  <h2>Einbettung</h2>
+  <p class="sub">Der Lehrplan konkretisiert die Vorgaben des Bildungsplans für die drei Berufsfachschulstandorte Winterthur, Bern und Lausanne. Er ist verbindlich, weil das Qualifikationsverfahren auf diesen Inhalten basiert.</p>
+  <div class="flow">
+    <div class="fbox vo"><h4>Verordnung SBFI & Bildungsplan</h4><p>Handlungskompetenzbereiche a–d mit 16 Handlungskompetenzen; Leistungsziele für Betrieb, Berufsfachschule und üK; Lektionentafel</p><div class="docs"><a href="Bildungsplan_Buchhaendlerin_EFZ.pdf" target="_blank" rel="noopener"><b>Bildungsplan (PDF) ↗</b>vom 1. Oktober 2026, Berufsnummer 70513</a><a href="https://www.sbfi.admin.ch/de/berufsverzeichnis" target="_blank" rel="noopener"><b>Verordnung über die berufliche Grundbildung ↗</b>SBFI-Berufsverzeichnis (SR 412.101.220.94)</a></div></div>
+    <div class="arrow">→</div>
+    <div class="fbox lp"><h4>Lehrplan Berufsfachschule</h4><p>Leistungsziele gebündelt und in Lernthemen pro Semester überführt</p>
+      <div class="split"><div><b>Teil 1</b> · Berufskunde HKB a–d · ${nB} Lernthemen</div><div class="it"><b>Teil 2</b> · Fremdsprachen (weitere Landessprache, Englisch) · ${nF} Lernthemen</div></div></div>
+    <div class="arrow">→</div>
+    <div class="fbox lt"><h4>Lernthema</h4><p>Berufliche Situation · Bezug Betrieb und üK · Bezug zu anderen Lernthemen · Lerninhalte (Wissensbausteine) · Kompetenznachweise</p></div>
+    <div class="arrow">→</div>
+    <div class="fbox lm"><h4>Lehrmittel</h4><p>Setzt die Lerninhalte der Berufskunde um. <i>Fremdsprachen, Literatur und Buchhaltung</i> sind nicht Gegenstand des Lehrmittels.</p></div>
+  </div>
+  <div class="lo3" style="margin-top:12px">
+    <div class="betbox"><h4>Lernort Betrieb</h4>Ausbildungsprogramm: Einführung (E), Vertiefung (V) und selbstständige Ausführung (S) der Handlungskompetenzen. Im Lehrplan als «Bezug Betrieb» mit Semesterangabe (S1–S6).</div>
+    <div class="bfsbox"><h4>Lernort Berufsfachschule</h4>Lernthemen gemäss Lektionentafel; 13 Lektionen pro Woche im 1. und 2. Lehrjahr, 5 Lektionen im 3. Lehrjahr.</div>
+    <div class="uekbox"><h4>Lernort üK</h4>Sieben überbetriebliche Kurse mit insgesamt 10 Tagen; im Lehrplan als «Bezug üK» ausgewiesen.</div>
+  </div>
+
+  <h2>Entstehung und Abgrenzung</h2>
+  <div class="grid2" style="margin-top:12px">
+    <div class="panel tone"><h3 style="margin-top:0">Arbeitsgruppe</h3>
+      <p style="margin:0 0 8px">Die Lernthemen und Lerninhalte wurden in einer Arbeitsgruppe aus <b>sechs Berufskundelehrpersonen</b> und <b>drei Fremdsprachenlehrpersonen</b> erarbeitet. Ausgehend von den Leistungszielen des Bildungsplans und der Lektionentafel hat die Gruppe die Leistungsziele gebündelt, Lernthemen gebildet und pro Lernthema die verbindlichen Wissensbausteine festgelegt.</p>
+      <p class="note" style="margin:0">Kürzungen und Schwerpunktsetzungen erfolgten im Dialog der Arbeitsgruppensitzungen. Sie sind im Ergebnis nicht einzeln dokumentiert.</p></div>
+    <div class="panel hatch"><h3 style="margin-top:0">Nicht Gegenstand des Lehrmittels</h3>
+      <p style="margin:0 0 10px">Diese Lernthemen sind im Lehrplan enthalten und werden hier <i>kursiv</i> und schraffiert dargestellt, damit die Bezüge vollständig sichtbar bleiben:</p>
+      <div><span class="chip it"><span class="dot" style="background:#999"></span>Fremdsprachen (Teil 2) · ${nF} Lernthemen</span>
+      <span class="chip it"><span class="dot" style="background:${COL.a}"></span>Literatur · ${LITIDS.length} Lernthemen</span>
+      <span class="chip it"><span class="dot" style="background:${COL.d}"></span>Buchhaltung · 2 Lernthemen</span></div></div>
+  </div>
+
+  <h2>Handlungskompetenzen</h2>
+  <p class="sub">Die Markierung <span class="fsmark" style="margin:0">FS</span> zeigt die Handlungskompetenzen, in denen berufsspezifische Fremdsprachenkompetenzen eingesetzt werden.</p>
+  <div class="hkbcols">${["a","b","c","d"].map(h=>`<div class="hkbcol"><div class="hd" style="background:${COL[h]}"><b>${h}</b>${esc(HKB[h].t)}</div><ul>${Object.entries(HKB[h].hk).map(([k,v])=>`<li><code style="color:${DK[h]}">${k}</code><span>${esc(v)}</span>${/^(a|d)/.test(k)?'<span class="fsmark">FS</span>':""}</li>`).join("")}</ul></div>`).join("")}</div>
+
+  <h2>Lektionentafel</h2>
+  <p class="sub">Degressives Schulmodell 2–2–1: 13 Lektionen Berufskunde pro Woche im 1. und 2. Lehrjahr, 5 Lektionen im 3. Lehrjahr.</p>
+  <div class="scrollx" id="tafel"></div>
+
+  <h2>Aufbau eines Lernthemas</h2>
+  <div class="aufbau" style="margin-top:12px">
+    <div><b>1</b>Titel und verbindliche Lektionenzahl</div>
+    <div><b>2</b>Berufliche Situation als Ausgangs- und Endpunkt des Unterrichts</div>
+    <div><b>3</b>Bezug Betrieb und üK (Lernortkooperation)</div>
+    <div><b>4</b>Bezug zu anderen Lernthemen</div>
+    <div><b>5</b>Leistungsziele und verbindliche Lerninhalte</div>
+    <div><b>6</b>Good Practice, Bezug Fremdsprachen, Anzahl Kompetenznachweise</div>
+  </div>
+
+  <h2>Qualifikationsverfahren</h2>
+  <div class="panel qv" style="margin-top:12px">
+    ${qvRow("Vorgegebene praktische Arbeit",40,[["a · 3 Kundengespräche",40,COL.a],["b · 3 Recherchen",40,COL.b],["c · Präsentationsfläche",20,COL.c]])}
+    ${qvRow("Berufskenntnisse",20,[["d · Sortiment betreuen",50,COL.d],["a · Kundenberatung",50,COL.a]])}
+    ${qvRow("Allgemeinbildung",20,[["Erfahrungsnote ABU",33.33,"#d9d4cb"],["Schlussprüfung",33.33,"#cbc4b8"],["Vertiefungsarbeit",33.34,"#bdb5a7"]],"⅓")}
+    ${qvRow("Erfahrungsnote",20,[["6 Semesterzeugnisse Berufskenntnisse",100,"#e7e2da"]])}
+  </div>`;
+  tafelTable($("#tafel"));
+}
+function qvRow(lbl,w,parts,lab){return `<div class="qvrow"><b>${lbl}</b><span>${w} %</span><div class="qvbar">${parts.map(([t,p,c])=>`<span style="width:${p}%;background:${c}" title="${esc(t)}">${esc(t)} · ${lab||p+" %"}</span>`).join("")}</div></div>`;}
+function tafelTable(el){const S=[0,1,2,3,4,5];let h=`<table class="tafel"><thead><tr><th rowspan="2" style="text-align:left">Handlungskompetenzbereich (HKB)</th><th colspan="2">1. Lehrjahr</th><th colspan="2">2. Lehrjahr</th><th colspan="2">3. Lehrjahr</th></tr><tr>${S.map(i=>`<th>${i+1}. S</th>`).join("")}</tr></thead><tbody>`;
+["a","b","c","d"].forEach(k=>{h+=`<tr><td class="hk" style="background:${COL[k]}"><b>${k}</b>${esc(HKB[k].t)}</td>${S.map(i=>{const f=TAFEL[k+"fs"]?TAFEL[k+"fs"][i]:0;return `<td class="v" style="background:${LIG[k]}">${TAFEL[k][i]}${f?` <i>+ ${f}*</i>`:""}</td>`}).join("")}</tr>`;});
+h+=`<tr class="tot"><td class="hk">Total Lektionen (inkl. Fremdsprachen)</td>${S.map(i=>`<td>${["a","b","c","d","afs","dfs"].reduce((s,k)=>s+TAFEL[k][i],0)}</td>`).join("")}</tr></tbody></table><p class="note" style="margin-top:8px"><i>* zusätzliche Lektionen für den berufsspezifischen Fremdsprachenunterricht (weitere Landessprache, Englisch) gemäss Teil 2 des Lehrplans</i></p>`;el.innerHTML=h;}
+function drawTafel(el){
+  const W=820,H=300,pl=44,pb=46,pt=14,bw=70,gap=(W-pl-6*bw)/6,max=260,sc=(H-pt-pb)/max;
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="Lektionentafel"><defs>${["a","d"].map(h=>`<pattern id="hat${h}" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><rect width="2.2" height="6" fill="${COL[h]}" opacity=".55"/></pattern>`).join("")}</defs>`;
+  [0,50,100,150,200,250].forEach(v=>{const y=H-pb-v*sc;s+=`<line x1="${pl}" x2="${W}" y1="${y}" y2="${y}" stroke="#ece6dc"/><text x="${pl-8}" y="${y+4}" font-size="11" text-anchor="end" fill="#8a8f96">${v}</text>`;});
+  for(let i=0;i<6;i++){let y=H-pb;const x=pl+gap/2+i*(bw+gap);let tot=0;
+    [["a",COL.a],["afs","url(#hata)"],["b",COL.b],["c",COL.c],["d",COL.d],["dfs","url(#hatd)"]].forEach(([k,f])=>{const v=TAFEL[k][i];if(!v)return;const h=v*sc;y-=h;tot+=v;
+      s+=`<rect x="${x}" y="${y}" width="${bw}" height="${h-1.5}" fill="${f}" rx="2"><title>${k.replace("fs"," Fremdsprachen")}: ${v} L</title></rect>`;
+      if(h>15)s+=`<text x="${x+bw/2}" y="${y+h/2+4}" font-size="11" text-anchor="middle" fill="${k.includes("fs")?"#333":"#fff"}" ${k.includes("fs")?'font-style="italic"':''}>${v}</text>`;});
+    s+=`<text x="${x+bw/2}" y="${y-5}" font-size="12" font-weight="700" text-anchor="middle">${tot}</text><text x="${x+bw/2}" y="${H-pb+18}" font-size="12.5" text-anchor="middle">${i+1}. Sem.</text>`;
+  }
+  [["1. Lehrjahr",0],["2. Lehrjahr",2],["3. Lehrjahr",4]].forEach(([t,i])=>{const x=pl+gap/2+i*(bw+gap);s+=`<text x="${x+bw+gap/2}" y="${H-8}" font-size="11" fill="#8a8f96" text-anchor="middle" letter-spacing=".05em">${t.toUpperCase()}</text>`;});
+  s+="</svg>";
+  s+=`<div class="legend">${["a","b","c","d"].map(h=>`<span><span class="sw" style="background:${COL[h]}"></span>HKB ${h}</span>`).join("")}<span><span class="sw" style="background:repeating-linear-gradient(45deg,#fff 0 2px,#999 2px 3.5px);border:1px solid #bbb"></span><i>Fremdsprachen</i></span></div>`;
+  el.innerHTML=s;
+}
+
+// ---------- BOARD (Übersicht & Bezüge) ----------
+function buildBoard(opt){
+  const wrap=document.createElement("div"); wrap.className="board";
+  let h=`<div class="yearhead"><div></div><div class="y">1. Lehrjahr</div><div class="y">2. Lehrjahr</div><div class="y">3. Lehrjahr</div></div>
+  <div class="semhead"><div></div>${[1,2,3,4,5,6].map(s=>`<div>${s}. Semester<small>${s<5?260:100} Lektionen</small></div>`).join("")}</div>`;
+  ["a","b","c","d"].forEach(k=>{
+    const items=LT.filter(t=>t.h===k&&(opt.fs||t.cat!=="fs")).sort((x,y)=>(x.s-y.s)||((x.cat==="fs")-(y.cat==="fs"))||(x.i-y.i));
+    h+=`<div class="lane"><div class="lh"><b style="background:${COL[k]}">${k}</b><span>${esc(HKB[k].t)}</span></div><div class="cells">${items.map(cardHTML).join("")}</div></div>`;
+  });
+  if(opt.uek){h+=`<div class="lane"><div class="lh"><b style="background:${UEKC}">üK</b><span>Überbetriebliche Kurse</span></div><div class="cells">${Object.entries(UEK).map(([n,u])=>`<a class="card uekc" data-id="uek${n}" href="#lernorte" style="grid-column:${u.s}/span 1;--hc:${UEKC}"><div class="ct">üK ${n} · ${esc(u.t)}</div><div class="cm"><span class="hkt">${u.hk}</span><span>${u.d}</span></div></a>`).join("")}</div></div>`;}
+  if(opt.totals){h+=`<div class="totals"><div>Total Lektionen</div>${[0,1,2,3,4,5].map(i=>{const b=["a","b","c","d"].reduce((x,k)=>x+TAFEL[k][i],0),f=TAFEL.afs[i]+TAFEL.dfs[i];return `<div><b style="color:var(--ink)">${b+f}</b>${f?` <i>(davon ${f} FS)</i>`:""}</div>`}).join("")}</div>`;}
+  wrap.innerHTML=h; return wrap;
+}
+function cardHTML(t){
+  const span=t.s2?t.s2-t.s+1:1;
+  return `<a class="card${isK(t)?" k":""}" data-id="${t.id}" href="#thema-${t.id}" style="grid-column:${t.s}/span ${span};${sty(t)}">
+  <div class="ct">${esc(t.t)}</div><div class="cm"><span class="hkt">${t.hk.join(", ")}</span><span>${t.L} L</span>${t.cat?`<span class="tag">${CAT[t.cat]}</span>`:""}${t.s2?`<span class="tag">${t.s}. oder ${t.s2}. Sem.</span>`:""}</div></a>`;
+}
+
+function renderUebersicht(m){
+  m.innerHTML=`<div class="kicker">Übersicht</div><h1>Lernthemen nach Semester und Handlungskompetenzbereich</h1>
+  <p class="sub">Jede Karte ist ein Lernthema mit Handlungskompetenzen und Lektionenzahl. Ein Klick öffnet die Detailseite mit Situation, Bezügen und Lerninhalten.</p>
+  <div class="legend">${["a","b","c","d"].map(h=>`<span><span class="sw" style="background:${COL[h]}"></span>${h} · ${esc(HKB[h].t)}</span>`).join("")}</div>
+  <div class="note kh"><i>Kursiv und schraffiert</i>: Lernthemen zu <i>Fremdsprachen</i> (Teil 2 des Lehrplans), <i>Literatur</i> und <i>Buchhaltung</i>. Sie sind nicht Gegenstand des Lehrmittels und werden zur Vollständigkeit gezeigt. Die Lektionen der Fremdsprachen gelten für beide Sprachen zusammen.</div>
+  <div class="toolbar"><span>Kursive Lernthemen:</span>
+   <label><input type="radio" name="kv" value="show" checked> anzeigen</label>
+   <label><input type="radio" name="kv" value="mute"> abschwächen</label>
+   <label><input type="radio" name="kv" value="hide"> ausblenden (nur Lehrmittel-Inhalte)</label></div>
+  <div class="scrollx" id="bw"></div>`;
+  const b=buildBoard({fs:true,totals:true}); $("#bw").appendChild(b);
+  m.querySelectorAll("input[name=kv]").forEach(r=>r.addEventListener("change",()=>{b.classList.toggle("mutedK",r.value==="mute"&&r.checked);b.classList.toggle("hideK",r.value==="hide"&&r.checked);}));
+}
+
+// ---------- BEZÜGE ----------
+function renderBezuege(m){
+  const bb=EDGES.filter(e=>e.type!=="fs");
+  const n={all:bb.length,mut:bb.filter(e=>e.mutual).length,vert:bb.filter(e=>e.type==="vert").length,horiz:bb.filter(e=>e.type==="horiz").length,fs:EDGES.filter(e=>e.type==="fs").length,uek:UEDGES.length};
+  const deg=BFS.map(t=>[t,new Set([...OUT[t.id],...IN[t.id]].filter(x=>BY[x].cat!=="fs")).size]).sort((a,b)=>b[1]-a[1]).slice(0,5);
+  m.innerHTML=`<div class="kicker">Struktur</div><h1>Bezüge zwischen den Lernthemen</h1>
+  <p class="sub">Die Linien zeigen die im Lehrplan ausgewiesenen Bezüge. <b>Vertikale Kohärenz</b> meint den Aufbau innerhalb eines Handlungskompetenzbereichs über die Semester hinweg, <b>horizontale Kohärenz</b> die Verknüpfung zwischen Bereichen, mit den Fremdsprachen und mit den Lernorten. Ein Klick auf ein Lernthema hebt seine Bezüge hervor.</p>
+  <div class="legend">
+   <span><span class="ln" style="border-color:${DK.a}"></span>innerhalb HKB (vertikal, Farbe des HKB)</span>
+   <span><span class="ln" style="border-color:#222"></span>zwischen HKB (horizontal)</span>
+   <span><span class="ln" style="border-color:#8a8f96;border-top-style:dotted;border-top-width:3px"></span><i>Fremdsprachen</i></span>
+   <span><span class="ln" style="border-color:${UEKC};border-top-style:dashed"></span>üK</span>
+   <span><span class="ln" style="border-color:#999;border-top-width:2px;border-image:repeating-linear-gradient(90deg,#999 0 6px,transparent 6px 10px) 1"></span>einseitig genannt</span>
+  </div>
+  <div class="toolbar">
+   <label><input type="checkbox" id="tFs" checked> <i>Fremdsprachen</i> einblenden</label>
+   <label><input type="checkbox" id="tUek"> üK einblenden</label>
+   <label><input type="checkbox" id="tK"> kursive Lernthemen abschwächen</label>
+  </div>
+  <div class="bzlayout"><div class="scrollx" id="bw"></div>
+   <aside class="info" id="info"></aside></div>`;
+  const defaultInfo=`<h4>Kennzahlen</h4>
+   <div class="stat"><span>Bezüge Berufskunde (Paare)</span><b>${n.all}</b></div>
+   <div class="stat"><span>davon innerhalb HKB</span><b>${n.vert}</b></div>
+   <div class="stat"><span>davon zwischen HKB</span><b>${n.horiz}</b></div>
+   <div class="stat"><span>wechselseitig genannt</span><b>${n.mut}</b></div>
+   <div class="stat"><span>nur einseitig genannt</span><b>${n.all-n.mut}</b></div>
+   <div class="stat"><span><i>Bezüge zu Fremdsprachen</i></span><b>${n.fs}</b></div>
+   <div class="stat"><span>Bezüge zu üK</span><b>${n.uek}</b></div>
+   <h4 style="margin-top:14px">Am stärksten vernetzt</h4><ul>${deg.map(([t,d])=>`<li><a href="#thema-${t.id}">${esc(t.t)}</a> · ${d}</li>`).join("")}</ul>
+   <p class="empty" style="font-size:13px">Die Bezüge zwischen Bereichen entstehen vor allem über die Literatur-Lernthemen (Buchempfehlungen), über die Fremdsprachen und über die Lernorte.</p>`;
+  const info=$("#info");
+  let board,sel=null;
+  function build(){
+    $("#bw").innerHTML=""; board=buildBoard({fs:$("#tFs").checked,uek:$("#tUek").checked});
+    board.classList.toggle("mutedK",$("#tK").checked);
+    $("#bw").appendChild(board);
+    board.querySelectorAll(".card").forEach(c=>{
+      c.addEventListener("mouseenter",()=>{if(!sel)focus(c.dataset.id)});
+      c.addEventListener("mouseleave",()=>{if(!sel)focus(null)});
+      c.addEventListener("click",ev=>{ev.preventDefault();const id=c.dataset.id;sel=(sel===id)?null:id;focus(sel);showInfo(sel);});
+    });
+    requestAnimationFrame(draw);
+  }
+  function edgesNow(){let E=EDGES.filter(e=>$("#tFs").checked||e.type!=="fs");if($("#tUek").checked)E=E.concat(UEDGES);return E;}
+  function draw(){
+    board.querySelector("svg.links")?.remove();
+    const R=board.getBoundingClientRect();
+    const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.classList.add("links");
+    svg.setAttribute("width",R.width);svg.setAttribute("height",R.height);
+    const pos={};board.querySelectorAll(".card").forEach(c=>{const r=c.getBoundingClientRect();pos[c.dataset.id]={l:r.left-R.left,r:r.right-R.left,t:r.top-R.top,b:r.bottom-R.top,cx:(r.left+r.right)/2-R.left,cy:(r.top+r.bottom)/2-R.top};});
+    edgesNow().forEach(e=>{const A=pos[e.a],B=pos[e.b];if(!A||!B)return;
+      let d;
+      if(Math.abs(A.cx-B.cx)<20){const x=Math.max(A.r,B.r)-6,off=26+Math.abs(A.cy-B.cy)*.12;d=`M${A.r-6},${A.cy} C${x+off},${A.cy} ${x+off},${B.cy} ${B.r-6},${B.cy}`;}
+      else{const L=A.cx<B.cx?A:B,Rr=A.cx<B.cx?B:A;const x1=L.r-2,x2=Rr.l+2,dx=(x2-x1)*.5;d=`M${x1},${L.cy} C${x1+dx},${L.cy} ${x2-dx},${Rr.cy} ${x2},${Rr.cy}`;}
+      const p=document.createElementNS("http://www.w3.org/2000/svg","path");p.setAttribute("d",d);
+      const st=e.type==="vert"?DK[e.h]:e.type==="horiz"?"#222":e.type==="fs"?"#8a8f96":UEKC;
+      p.setAttribute("stroke",st);p.setAttribute("stroke-width",e.type==="fs"?2:1.6);
+      let da=e.type==="fs"?"1.5 4":e.type==="uek"?"7 4":"";if(!e.mutual&&e.type!=="fs")da="6 4";
+      if(e.type==="fs"){p.setAttribute("stroke-linecap","round");if(!e.mutual)da="1.5 4 6 4";}
+      if(da)p.setAttribute("stroke-dasharray",da);
+      p.dataset.a=e.a;p.dataset.b=e.b;p.style.opacity=e.type==="vert"?.5:.42;p.dataset.o=p.style.opacity;
+      svg.appendChild(p);});
+    board.prepend(svg);
+    if(sel)focus(sel);
+  }
+  function focus(id){
+    if(!board)return;
+    const near=new Set(id?[id]:[]);
+    board.querySelectorAll("svg.links path").forEach(p=>{const on=id&&(p.dataset.a===id||p.dataset.b===id);
+      if(on){near.add(p.dataset.a);near.add(p.dataset.b);}
+      p.style.opacity=!id?p.dataset.o:on?1:.04;p.style.strokeWidth=on?3:"";});
+    board.querySelectorAll(".card").forEach(c=>{c.classList.toggle("dim",!!id&&!near.has(c.dataset.id));c.classList.toggle("sel",c.dataset.id===id);});
+  }
+  function showInfo(id){
+    info.classList.toggle("open",!!id);if(!id){info.innerHTML="";return;}
+    const X=`<button class="x" title="Schliessen" onclick="this.parentNode.classList.remove('open');document.querySelector('.board .card.sel')?.click()">×</button>`;
+    if(id.startsWith("uek")){const nU=+id.slice(3),u=UEK[nU];const rel=LT.filter(t=>(t.uek||[]).includes(nU));
+      info.innerHTML=X+`<div class="kicker">üK ${nU} · ${u.s}. Semester · ${u.d}</div><h4>${esc(u.t)}</h4><p>HK ${u.hk}</p><b>Genannt in</b><div>${rel.map(t=>chip(t.id)).join("")}</div><p style="margin-top:10px"><a href="#lernorte">Zu den Lernorten →</a></p>`;return;}
+    const t=BY[id];const out=[...OUT[id]],inc=[...IN[id]].filter(x=>!OUT[id].has(x));
+    info.innerHTML=X+`<div class="kicker">${semL(t)} · HKB ${t.h} · ${t.L} L${t.cat?` · <i>${CAT[t.cat]}</i>`:""}</div><h4 ${isK(t)?'style="font-style:italic"':""}>${esc(t.t)}</h4>
+    <b style="font-size:13px">Verweist auf</b><div>${out.length?out.map(x=>chip(x,IN[id].has(x)?"":' <span class="sbadge" title="nur einseitig">→</span>')).join(""):'<span class="empty">keine</span>'}</div>
+    ${inc.length?`<b style="font-size:13px;display:block;margin-top:8px">Wird zusätzlich genannt von</b><div>${inc.map(x=>chip(x)).join("")}</div>`:""}
+    ${(t.uek||[]).length?`<b style="font-size:13px;display:block;margin-top:8px">üK</b><div>${t.uek.map(uekChip).join("")}</div>`:""}
+    <p style="margin-top:12px"><a href="#thema-${t.id}"><b>Detailseite öffnen →</b></a></p>
+    <p class="empty" style="font-size:12.5px">Erneuter Klick hebt die Auswahl auf.</p>`;
+  }
+  ["tFs","tUek","tK"].forEach(i=>$("#"+i).addEventListener("change",()=>{sel=null;showInfo(null);build();}));
+  build(); let rt;window.onresize=()=>{clearTimeout(rt);rt=setTimeout(()=>{if(document.body.contains(board))draw();},120);};
+}
+
+// ---------- LERNORTE ----------
+function renderLernorte(m){
+  // Betrieb timing stats
+  const cnt={vor:0,gleich:0,nach:0};BFS.forEach(t=>t.bet.forEach(b=>{const p=parseS(b);if(p.s.length)cnt[when(Math.min(...p.s),t.s)]++;}));
+  const tot=cnt.vor+cnt.gleich+cnt.nach;
+  m.innerHTML=`<div class="kicker">Lernortkooperation</div><h1>Bezüge zu üK und Betrieb</h1>
+  <p class="sub">Jedes Lernthema weist aus, woran der Unterricht im Betrieb und im überbetrieblichen Kurs anknüpft oder worauf er vorbereitet. Die Semesterangaben stammen aus dem Ausbildungsprogramm für die Lehrbetriebe.</p>
+  <h2>Überbetriebliche Kurse</h2>
+  <p class="sub">Unter jedem Kurs stehen die Lernthemen, die ihn als Bezug nennen. Die Markierung zeigt, ob das Lernthema an der Berufsfachschule vor, im gleichen Semester wie oder nach dem Kurs liegt.</p>
+  <div class="scrollx"><div class="timeline"><div class="tl-axis">${[1,2,3,4,5,6].map(s=>`<div>${s}. Semester</div>`).join("")}</div>
+  <div class="tl-row">${[1,2,3,4,5,6].map(s=>`<div style="display:flex;flex-direction:column;gap:10px">${Object.entries(UEK).filter(([n,u])=>u.s===s).map(([n,u])=>{
+    const rel=LT.filter(t=>(t.uek||[]).includes(+n)).sort((a,b)=>a.s-b.s);
+    return `<div class="uek"><h5>üK ${n} · ${esc(u.t)}</h5><div class="meta">HK ${u.hk} · ${u.d}</div><div class="rel">${rel.map(t=>{const w=t.s<u.s?"vor":t.s===u.s?"gleich":"nach";const lab={vor:"BfS vorher",gleich:"gleichzeitig",nach:"BfS danach"}[w];return `<a href="#thema-${t.id}" class="${isK(t)?"it":""}" style="${sty(t)}"><span>${esc(t.t)}</span><span class="when ${w}">${t.s2?t.s+"/"+t.s2:t.s}. Sem. · ${lab}</span></a>`}).join("")}</div></div>`}).join("")}</div>`).join("")}</div></div></div>
+
+  <h2>Betrieb</h2>
+  <p class="sub">Anzahl der im Lehrplan genannten Ausbildungsinhalte des Betriebs pro Semester. Der eingerahmte Wert markiert das Semester, in dem das Lernthema an der Berufsfachschule unterrichtet wird. <span class="ldb">LD</span> kennzeichnet einen Auftrag für die Lerndokumentation.</p>
+  <div class="panel betbox" style="margin:10px 0 14px"><b>Zeitliche Lage der ${tot} Betriebsinhalte (Berufskunde) im Verhältnis zur Berufsfachschule</b>
+   <div class="barrow"><span style="width:${cnt.vor/tot*100}%;background:#5b8c4e"></span><span style="width:${cnt.gleich/tot*100}%;background:#6a5fb0"></span><span style="width:${cnt.nach/tot*100}%;background:#c2672f"></span></div>
+   <div class="legend" style="margin:4px 0 0"><span><span class="sw" style="background:#5b8c4e"></span>Betrieb vor BfS · ${cnt.vor}</span><span><span class="sw" style="background:#6a5fb0"></span>gleiches Semester · ${cnt.gleich}</span><span><span class="sw" style="background:#c2672f"></span>Betrieb nach BfS · ${cnt.nach}</span></div></div>
+  <div class="toolbar"><label><input type="checkbox" id="mxFs"> <i>Fremdsprachen</i> einblenden</label></div>
+  <div class="scrollx" id="mx"></div>`;
+  const drawMx=()=>{const showFs=$("#mxFs").checked;let h=`<table class="mx"><tr><th style="text-align:left">Lernthema</th><th>BfS</th>${[1,2,3,4,5,6].map(s=>`<th>S${s}</th>`).join("")}<th>üK</th></tr>`;
+    ["a","b","c","d"].forEach(k=>{h+=`<tr class="grp"><td colspan="9" style="color:${DK[k]};background:${LIG[k]}">HKB ${k} · ${esc(HKB[k].t)}</td></tr>`;
+      LT.filter(t=>t.h===k&&(showFs||t.cat!=="fs")).sort((a,b)=>(a.s-b.s)||((a.cat==="fs")-(b.cat==="fs"))).forEach(t=>{
+        const c=[0,0,0,0,0,0,0],ld=[0,0,0,0,0,0,0];t.bet.forEach(b=>{const p=parseS(b);if(p.s.length)c[Math.min(...p.s)]++;});(t.ld||[]).forEach(b=>{parseS(b).s.forEach(s=>ld[s]++);});
+        h+=`<tr class="${isK(t)?"k":""}"><td class="t"><a href="#thema-${t.id}">${esc(t.t)}</a></td><td><span class="sbadge">${t.s2?t.s+"/"+t.s2:t.s}</span></td>${[1,2,3,4,5,6].map(s=>`<td class="${(s===t.s||s===t.s2)?"cur":""}">${c[s]?`<span class="cnt" style="background:${COL[k]};opacity:${.45+Math.min(c[s],5)*.11}">${c[s]}</span>`:""}${ld[s]?'<span class="ldb">LD</span>':""}</td>`).join("")}<td>${(t.uek||[]).map(u=>`<span class="sbadge uk" title="${esc(UEK[u].t)}">üK ${u}</span>`).join(" ")}</td></tr>`;});});
+    $("#mx").innerHTML=h+"</table>";};
+  $("#mxFs").addEventListener("change",drawMx);drawMx();
+}
+
+// ---------- DETAIL ----------
+function liHTML(line){const m=line.match(/^([^:]{2,80}?):\s(.+)$/);return `<li>${m?`<b>${esc(m[1])}:</b> ${esc(m[2])}`:esc(line)}</li>`;}
+function renderDetail(m,t){
+  const order=LT.filter(x=>x.cat!=="fs").sort((a,b)=>(a.s-b.s)||a.h.localeCompare(b.h)||(a.i-b.i));
+  const fsOrder=FS.slice().sort((a,b)=>(a.s-b.s)||a.h.localeCompare(b.h)||(a.i-b.i));
+  const seq=t.cat==="fs"?fsOrder:order, ix=seq.indexOf(t), prev=seq[ix-1], next=seq[ix+1];
+  const out=[...OUT[t.id]].filter(x=>BY[x].cat!=="fs"||t.cat==="fs"), outFs=t.cat==="fs"?[]:(t.fs||[]);
+  const inc=[...IN[t.id]].filter(x=>!OUT[t.id].has(x));
+  const relSet=new Set([...OUT[t.id],...IN[t.id]]);
+  const head=isK(t)?"":`background:${COL[t.h]}`;
+  const betHTML=t.bet.map(b=>{const p=parseS(b);const w=p.s.length?when(Math.min(...p.s),t.s):"";return `<li><span class="sbadge ${w}" title="${WHENT[w]||""}">${p.s.map(x=>"S"+x).join(", ")}</span><span>${esc(p.txt)}</span></li>`}).join("");
+  m.innerHTML=`<div class="dhead${isK(t)?" k":""}" style="${sty(t)};${head}">
+   <div class="crumb"><a href="#lernthemen" style="text-decoration:none">Lernthemen</a> › ${t.cat==="fs"?"Teil 2 Fremdsprachen › ":""}HKB ${t.h} · ${esc(HKB[t.h].t)}</div>
+   <h1>${esc(t.t)}</h1>
+   <div class="dmeta"><span>${t.s2?`${t.s}. oder ${t.s2}. Semester`:`${t.s}. Semester`}</span><span>${t.L} Lektionen${t.cat==="fs"?" (beide Sprachen)":""}</span><span>HK ${t.hk.join(", ")}</span><span>${typeof t.kn==="number"?t.kn+" Kompetenznachweise":esc(t.kn)}</span></div>
+   ${isK(t)?`<div class="excl"><span class="tag">${CAT[t.cat]}</span> Nicht Gegenstand des Lehrmittels${t.cat==="fs"?" · Lehrplan Teil 2 (Fremdsprachen)":""}.</div>`:""}
+  </div>
+  <div class="sem-strip" style="${sty(t)}">${[1,2,3,4,5,6].map(s=>{const here=LT.filter(x=>relSet.has(x.id)&&(x.s===s||x.s2===s));return `<div class="${(t.s===s||t.s2===s)?"cur":""}"><b>${s}. Sem.</b>${(t.s===s||t.s2===s)?'<span style="display:block;font-weight:600;color:var(--ink)">dieses Lernthema</span>':""}${here.map(x=>`<a href="#thema-${x.id}" title="${esc(x.t)}" style="text-decoration:none"><i style="background:${COL[x.h]}"></i></a>`).join("")}</div>`}).join("")}</div>
+  <p class="empty" style="font-size:12px;color:var(--muted);margin:0">Punkte: verknüpfte Lernthemen pro Semester</p>
+  <div class="situation" style="${sty(t)}">${esc(t.sit)}</div>
+  <div class="dgrid">
+   <div class="dsec lostack"><div class="panel betbox"><h3>Bezug Betrieb</h3><ul class="bet">${betHTML}</ul>
+     ${(t.ld||[]).map(l=>{const p=parseS(l);return `<div class="ld"><b>Auftrag Lerndokumentation (${p.s.map(x=>"S"+x).join(", ")}):</b> ${esc(p.txt)}</div>`}).join("")}
+     <div class="legend" style="margin:10px 0 0;font-size:12px"><span><span class="sbadge vor">S</span> Betrieb vor BfS</span><span><span class="sbadge gleich">S</span> gleiches Semester</span><span><span class="sbadge nach">S</span> Betrieb nach BfS</span></div>
+     </div><div class="panel uekbox"><h3>Bezug üK</h3><div>${(t.uek||[]).length?t.uek.map(uekChip).join(""):'<span class="empty" style="color:var(--muted)">keiner</span>'}</div></div></div>
+   <div class="panel dsec"><h3>${t.cat==="fs"?"Bezug zu Lernthemen Berufskunde":"Bezug zu anderen Lernthemen"}</h3><div>${out.length?out.map(x=>chip(x)).join(""):'<span style="color:var(--muted)">keiner</span>'}</div>
+     ${t.relLit?`<p class="note" style="margin:8px 0 0">Im Lehrplan als «Literatur – 1. bis 6. Semester» ausgewiesen.</p>`:""}
+     ${inc.length?`<h3 style="margin-top:18px">Wird ausserdem genannt von</h3><div>${inc.map(x=>chip(x)).join("")}</div>`:""}
+     ${t.cat!=="fs"?`<h3 style="margin-top:18px">Bezug Fremdsprachen</h3><div>${outFs.length?outFs.map(x=>chip(x)).join(""):'<span style="color:var(--muted)">keiner</span>'}</div>`:""}
+   </div>
+  </div>
+  <h2 style="margin-top:34px">Leistungsziele und Lerninhalte</h2>
+  ${t.cat==="fs"&&t.sp?`<p class="sub">Berufsspezifischer Spracherwerb (Niveau B1): ${t.sp[0]} L · Spracherhalt (Niveau A2): ${t.sp[1]} L – jeweils pro Sprache.</p>`:`<p class="sub">Die Lerninhalte sind verbindlich zu vermitteln.</p>`}
+  <div class="panel" style="padding:6px 14px"><table class="lz" style="${sty(t)}"><tr><th>Leistungsziele BFS</th><th>Lerninhalte</th></tr>
+   ${t.inh.map(([codes,txt])=>`<tr><td class="c1">${codes.map(c=>`<div class="lzi"><code>${c}</code>${esc(LZ[c][0])}<span class="k">K${LZ[c][1]}</span></div>`).join("")}</td><td><ul>${txt.split("\n").map(liHTML).join("")}</ul></td></tr>`).join("")}
+   ${t.cat==="fs"&&t.sp&&t.sp[2]?`<tr><td class="c1"><b>Spracherhalt (Niveau A2)</b></td><td><ul>${t.sp[2].split("; ").map(liHTML).join("")}</ul></td></tr>`:""}
+  </table></div>
+  ${t.note?`<div class="note strong">${esc(t.note)}</div>`:""}
+  <div class="foot3">
+   <div class="panel"><h3>Good Practice inkl. Arbeitsform</h3>${t.gp?esc(t.gp):'<span style="color:var(--muted)">im Lehrplan offen</span>'}</div>
+   <div class="panel"><h3>Handlungskompetenzen</h3>${t.hk.map(k=>`<div style="font-size:13.5px;margin-bottom:4px"><b style="color:${DK[k[0]]}">${k}</b> ${esc(HKB[k[0]].hk[k])}</div>`).join("")}</div>
+   <div class="panel"><h3>Kompetenznachweise</h3>${typeof t.kn==="number"?`<div class="big">${t.kn}</div>`:`<div style="font-size:14px">${esc(t.kn)}; kann sich aus mehreren Prüfungen zusammensetzen, mind. ein Teil anwendungsorientiert zu den berufsspezifischen Sprachkompetenzen</div>`}</div>
+  </div>
+  <div class="pager">${prev?`<a href="#thema-${prev.id}"><small>← vorheriges Lernthema</small>${esc(prev.t)}</a>`:"<span></span>"}${next?`<a href="#thema-${next.id}" style="text-align:right"><small>nächstes Lernthema →</small>${esc(next.t)}</a>`:"<span></span>"}</div>`;
+}
+})();
+
+</script>
+</body>
+</html>

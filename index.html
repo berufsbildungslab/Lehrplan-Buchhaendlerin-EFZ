@@ -266,6 +266,11 @@ a.chip.uk{background:var(--uek-l);border-color:#b9a9cc}
 .ld b{color:var(--bet)}
 .ldb{border-color:var(--bet);color:var(--bet)}
 
+/* Abkürzungen (Lernorte) */
+.abk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:13.5px}
+.abk dl{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 22px;margin:6px 0 0}
+.abk dl div{display:flex;gap:10px}.abk dt{font-weight:700;min-width:46px}.abk dd{margin:0;color:#4b4540}
+@media (max-width:900px){.abk dl{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -274,7 +279,7 @@ a.chip.uk{background:var(--uek-l);border-color:#b9a9cc}
  <nav class="main"><a href="#kontext" data-r="kontext">Kontext</a><a href="#lernthemen" data-r="lernthemen">Lernthemen</a><a href="#bezuege" data-r="bezuege">Bezüge</a><a href="#lernorte" data-r="lernorte">Lernorte</a></nav>
 </div></header>
 <main></main>
-<footer>Grundlage: Lehrplan Berufsfachschule Buchhändlerin / Buchhändler EFZ, Teil 1 Berufskunde (Stand 03.12.2026) und Teil 2 Fremdsprachen (bereinigte Fassung); Bildungsplan Buchhändlerin / Buchhändler EFZ. Zugunsten der Lesbarkeit wird wie im Lehrplan die weibliche Form verwendet; sie gilt für alle Geschlechter.</footer>
+<footer>Grundlage: Lehrplan BfS Buchhändlerin / Buchhändler EFZ, Teil 1 Berufskunde (Stand 03.12.2026) und Teil 2 Fremdsprachen (bereinigte Fassung); Bildungsplan Buchhändlerin / Buchhändler EFZ. Zugunsten der Lesbarkeit wird wie im Lehrplan BfS die weibliche Form verwendet; sie gilt für alle Geschlechter.</footer>
 <script>
 const LZ = {
 "a1.1":["Sie beschreiben die Faktoren, welche den ersten Eindruck bestimmen.",2],
@@ -824,7 +829,7 @@ const COL={a:"#ffc000",b:"#70ad47",c:"#ed7d31",d:"#5b9bd5"};
 const LIG={a:"#fff2cc",b:"#e2efd9",c:"#fbe4d5",d:"#deeaf6"};
 const DK={a:"#8a6400",b:"#3f7026",c:"#b04e12",d:"#2b6aa6"};
 const UEKC="#7e6a9e";
-const CAT={fs:"Fremdsprachen",lit:"Literatur",bh:"Buchhaltung"};
+const CAT={fs:"Fremdsprachen",lit:"Literatur",bh:"Doppelte Buchhaltung"};
 const BY={}; LT.forEach((t,i)=>{t.i=i;BY[t.id]=t;});
 const LITIDS=LT.filter(t=>t.cat==="lit").map(t=>t.id);
 const BFS=LT.filter(t=>t.cat!=="fs"), FS=LT.filter(t=>t.cat==="fs");
@@ -850,7 +855,6 @@ const EDGES=[];(()=>{const seen={};
     const type=(a.cat==="fs"||b.cat==="fs")?"fs":(a.h===b.h?"vert":"horiz");
     seen[k]={a:t.id,b:r,type,mutual:OUT[r].has(t.id),h:a.h};EDGES.push(seen[k]);}));
 })();
-const UEDGES=[];LT.forEach(t=>(t.uek||[]).forEach(u=>UEDGES.push({a:t.id,b:"uek"+u,type:"uek",mutual:true})));
 
 function parseS(str){const m=str.match(/\((S\d(?:,\s*S\d)*)\)\s*$/);
   if(!m)return{txt:str,s:[]};return{txt:str.slice(0,m.index).trim(),s:m[1].split(/,\s*/).map(x=>+x.slice(1))};}
@@ -879,56 +883,48 @@ function renderKontext(m){
   const fsTot=TAFEL.afs.concat(TAFEL.dfs).reduce((x,y)=>x+y,0);
   m.innerHTML=`
   <div class="kicker">Fachwissenschaftliche Analyse · Kontext</div>
-  <h1>Lehrplan Berufsfachschule Buchhändlerin / Buchhändler EFZ</h1>
-  <p class="lead">Die Inhaltslandkarte macht sichtbar, <b>was</b> an der Berufsfachschule gelehrt und gelernt wird, wie die Inhalte strukturiert sind und wie sie mit Betrieb, überbetrieblichen Kursen und Fremdsprachenunterricht zusammenhängen.</p>
+  <h1>Lehrplan BfS Buchhändlerin / Buchhändler EFZ</h1>
+  <p class="lead">Die Inhaltslandkarte macht sichtbar, <b>was</b> an der Berufsfachschule (BfS) gelehrt und gelernt wird, wie die Inhalte strukturiert sind und wie sie mit Betrieb, überbetrieblichen Kursen und Fremdsprachenunterricht zusammenhängen.</p>
 
   <h2>Einbettung</h2>
-  <p class="sub">Der Lehrplan konkretisiert die Vorgaben des Bildungsplans für die drei Berufsfachschulstandorte Winterthur, Bern und Lausanne. Er ist verbindlich, weil das Qualifikationsverfahren auf diesen Inhalten basiert.</p>
+  <p class="sub">Grundlage der beruflichen Grundbildung ist der Bildungsplan. Er definiert die Handlungskompetenzen und konkretisiert sie mit Leistungszielen für die drei Lernorte. Die Leistungsziele der Berufsfachschule werden im Lehrplan BfS zu Lernthemen gebündelt und mit Lerninhalten (Wissensbausteinen) konkretisiert. Die Lernthemen bauen curricular aufeinander auf und berücksichtigen die Lektionentafel der Bildungsverordnung. Zudem folgen sie der Lernortkooperationstabelle, damit sie möglichst gut auf die berufliche Praxis und die überbetrieblichen Kurse (üK) abgestimmt sind. Auf dem Lehrplan BfS baut wiederum das Lehrmittel auf.</p>
   <div class="flow">
-    <div class="fbox vo"><h4>Verordnung SBFI & Bildungsplan</h4><p>Handlungskompetenzbereiche a–d mit 16 Handlungskompetenzen; Leistungsziele für Betrieb, Berufsfachschule und üK; Lektionentafel</p><div class="docs"><a href="Bildungsplan_Buchhaendlerin_EFZ.pdf" target="_blank" rel="noopener"><b>Bildungsplan (PDF) ↗</b>vom 1. Oktober 2026, Berufsnummer 70513</a><a href="https://www.sbfi.admin.ch/de/berufsverzeichnis" target="_blank" rel="noopener"><b>Verordnung über die berufliche Grundbildung ↗</b>SBFI-Berufsverzeichnis (SR 412.101.220.94)</a></div></div>
+    <div class="fbox vo"><h4>Bildungsverordnung & Bildungsplan</h4><p>Handlungskompetenzbereiche a–d mit 15 Handlungskompetenzen; Leistungsziele für Betrieb, Berufsfachschule und üK; Lektionentafel; Lernortkooperationstabelle</p><div class="docs"><a href="https://www.sbvv.ch/userfiles/Grundbildung/BiPlan_Buchhaendlerin_DE.pdf" target="_blank" rel="noopener"><b>Bildungsplan (PDF) ↗</b>vom 1. Oktober 2026, Berufsnummer 70513</a><a href="https://www.sbfi.admin.ch/de/berufsverzeichnis" target="_blank" rel="noopener"><b>Bildungsverordnung ↗</b>SBFI-Berufsverzeichnis (SR 412.101.220.94)</a></div></div>
     <div class="arrow">→</div>
-    <div class="fbox lp"><h4>Lehrplan Berufsfachschule</h4><p>Leistungsziele gebündelt und in Lernthemen pro Semester überführt</p>
+    <div class="fbox lp"><h4>Lehrplan BfS</h4><p>Leistungsziele der Berufsfachschule zu Lernthemen gebündelt und mit Lerninhalten (Wissensbausteinen) konkretisiert; verbindlich für die Berufsfachschulen in Winterthur, Bern und Lausanne</p>
       <div class="split"><div><b>Teil 1</b> · Berufskunde HKB a–d · ${nB} Lernthemen</div><div class="it"><b>Teil 2</b> · Fremdsprachen (weitere Landessprache, Englisch) · ${nF} Lernthemen</div></div></div>
     <div class="arrow">→</div>
-    <div class="fbox lt"><h4>Lernthema</h4><p>Berufliche Situation · Bezug Betrieb und üK · Bezug zu anderen Lernthemen · Lerninhalte (Wissensbausteine) · Kompetenznachweise</p></div>
+    <div class="fbox lt"><h4>Lernthema</h4><p>Titel und Lektionenzahl · berufliche Situation · Bezug zu Betrieb und üK · Bezug zu anderen Lernthemen · Leistungsziele und Lerninhalte (Wissensbausteine) · Umsetzung, Fremdsprachen, Kompetenznachweise</p></div>
     <div class="arrow">→</div>
-    <div class="fbox lm"><h4>Lehrmittel</h4><p>Setzt die Lerninhalte der Berufskunde um. <i>Fremdsprachen, Literatur und Buchhaltung</i> sind nicht Gegenstand des Lehrmittels.</p></div>
+    <div class="fbox lm"><h4>Lehrmittel</h4><p>25 Lernthemen; ein Heft pro Handlungskompetenzbereich, die Lernthemen bilden die Kapitel. Nicht enthalten sind die <i>Lernthemen zur Literatur, zur doppelten Buchhaltung und zu den Fremdsprachen</i>. Ergänzend entsteht im Rahmen des CAS ein didaktischer Kommentar für die Lehrpersonen.</p></div>
   </div>
   <div class="lo3" style="margin-top:12px">
-    <div class="betbox"><h4>Lernort Betrieb</h4>Ausbildungsprogramm: Einführung (E), Vertiefung (V) und selbstständige Ausführung (S) der Handlungskompetenzen. Im Lehrplan als «Bezug Betrieb» mit Semesterangabe (S1–S6).</div>
-    <div class="bfsbox"><h4>Lernort Berufsfachschule</h4>Lernthemen gemäss Lektionentafel; 13 Lektionen pro Woche im 1. und 2. Lehrjahr, 5 Lektionen im 3. Lehrjahr.</div>
-    <div class="uekbox"><h4>Lernort üK</h4>Sieben überbetriebliche Kurse mit insgesamt 10 Tagen; im Lehrplan als «Bezug üK» ausgewiesen.</div>
+    <div class="betbox"><h4>Lernort Betrieb</h4>Ausbildungsprogramm: Einführung (E), Vertiefung (V) und selbstständige Ausführung (S) der Handlungskompetenzen. Im Lehrplan BfS als «Bezug Betrieb» mit Semesterangabe (S1–S6).</div>
+    <div class="bfsbox"><h4>Lernort Berufsfachschule</h4>Lernthemen gemäss Lehrplan BfS und Lektionentafel; 13 Lektionen Berufskunde pro Woche im 1. und 2. Lehrjahr (inkl. Fremdsprachen), 5 Lektionen im 3. Lehrjahr.</div>
+    <div class="uekbox"><h4>Lernort üK</h4>Sieben überbetriebliche Kurse mit insgesamt 10 Tagen; im Lehrplan BfS als «Bezug üK» ausgewiesen.</div>
   </div>
 
   <h2>Entstehung und Abgrenzung</h2>
+  <p class="sub">Die Inhalte des Lehrmittels sind in zwei Schritten entstanden: Zuerst wurde der Lehrplan BfS entwickelt, danach wurden daraus die Lernthemen für das Lehrmittel ausgewählt.</p>
   <div class="grid2" style="margin-top:12px">
-    <div class="panel tone"><h3 style="margin-top:0">Arbeitsgruppe</h3>
-      <p style="margin:0 0 8px">Die Lernthemen und Lerninhalte wurden in einer Arbeitsgruppe aus <b>sechs Berufskundelehrpersonen</b> und <b>drei Fremdsprachenlehrpersonen</b> erarbeitet. Ausgehend von den Leistungszielen des Bildungsplans und der Lektionentafel hat die Gruppe die Leistungsziele gebündelt, Lernthemen gebildet und pro Lernthema die verbindlichen Wissensbausteine festgelegt.</p>
-      <p class="note" style="margin:0">Kürzungen und Schwerpunktsetzungen erfolgten im Dialog der Arbeitsgruppensitzungen. Sie sind im Ergebnis nicht einzeln dokumentiert.</p></div>
-    <div class="panel hatch"><h3 style="margin-top:0">Nicht Gegenstand des Lehrmittels</h3>
-      <p style="margin:0 0 10px">Diese Lernthemen sind im Lehrplan enthalten und werden hier <i>kursiv</i> und schraffiert dargestellt, damit die Bezüge vollständig sichtbar bleiben:</p>
-      <div><span class="chip it"><span class="dot" style="background:#999"></span>Fremdsprachen (Teil 2) · ${nF} Lernthemen</span>
-      <span class="chip it"><span class="dot" style="background:${COL.a}"></span>Literatur · ${LITIDS.length} Lernthemen</span>
-      <span class="chip it"><span class="dot" style="background:${COL.d}"></span>Buchhaltung · 2 Lernthemen</span></div></div>
+    <div class="panel tone"><h3 style="margin-top:0">1. Schritt: Lehrplan BfS entwickeln</h3>
+      <p style="margin:0 0 8px">Den Lehrplan BfS hat ab Januar 2026 eine Arbeitsgruppe in zehn Sitzungen entwickelt. Sie bestand aus <b>sechs Lehrpersonen</b>, je zwei aus Winterthur, Bern und Lausanne. Untergruppen bündelten die Leistungsziele der Berufsfachschule zu Lernthemen. Mit den Lerninhalten (Wissensbausteinen) legten sie pro Lernthema fest, was in welcher Breite und Tiefe verbindlich zu vermitteln ist.</p>
+      <p style="margin:0">Im Verlauf der Erarbeitung handelte die Arbeitsgruppe Schwerpunktsetzungen und Kürzungen laufend aus und validierte die Ergebnisse anschliessend gemeinsam.</p></div>
+    <div class="panel tone"><h3 style="margin-top:0">2. Schritt: Lernthemen für das Lehrmittel auswählen</h3>
+      <p style="margin:0 0 8px">Von den ${LT.length} Lernthemen des Lehrplans BfS werden <b>${LT.filter(t=>!t.cat).length}</b> ins Lehrmittel aufgenommen. Nicht enthalten sind die Lernthemen zur Literatur und zur doppelten Buchhaltung, für die bereits spezifische Lehrmittel bestehen, sowie jene zu den Fremdsprachen, für die es einen separaten Teil des Lehrplans BfS gibt.</p>
+      <div><span class="chip it"><span class="dot" style="background:${COL.a}"></span>Literatur · ${LITIDS.length} Lernthemen</span>
+      <span class="chip it"><span class="dot" style="background:${COL.d}"></span>Doppelte Buchhaltung · 2 Lernthemen</span>
+      <span class="chip it"><span class="dot" style="background:#999"></span>Fremdsprachen (Teil 2) · ${nF} Lernthemen</span></div>
+      <p style="margin:8px 0 0">Sie sind auf der Website <i>kursiv</i> und schraffiert dargestellt.</p></div>
   </div>
 
   <h2>Handlungskompetenzen</h2>
-  <p class="sub">Die Markierung <span class="fsmark" style="margin:0">FS</span> zeigt die Handlungskompetenzen, in denen berufsspezifische Fremdsprachenkompetenzen eingesetzt werden.</p>
+  <p class="sub">Der Bildungsplan umfasst vier Handlungskompetenzbereiche mit insgesamt 15 Handlungskompetenzen. Die Markierung <span class="fsmark" style="margin:0">FS</span> zeigt die Handlungskompetenzen, in denen berufsspezifische Fremdsprachenkompetenzen eingesetzt werden.</p>
   <div class="hkbcols">${["a","b","c","d"].map(h=>`<div class="hkbcol"><div class="hd" style="background:${COL[h]}"><b>${h}</b>${esc(HKB[h].t)}</div><ul>${Object.entries(HKB[h].hk).map(([k,v])=>`<li><code style="color:${DK[h]}">${k}</code><span>${esc(v)}</span>${/^(a|d)/.test(k)?'<span class="fsmark">FS</span>':""}</li>`).join("")}</ul></div>`).join("")}</div>
 
   <h2>Lektionentafel</h2>
-  <p class="sub">Degressives Schulmodell 2–2–1: 13 Lektionen Berufskunde pro Woche im 1. und 2. Lehrjahr, 5 Lektionen im 3. Lehrjahr.</p>
+  <p class="sub">Degressives Schulmodell 2–2–1: 13 Lektionen Berufskunde pro Woche im 1. und 2. Lehrjahr (inkl. berufsspezifischem Fremdsprachenunterricht), 5 Lektionen im 3. Lehrjahr.</p>
   <div class="scrollx" id="tafel"></div>
-
-  <h2>Aufbau eines Lernthemas</h2>
-  <div class="aufbau" style="margin-top:12px">
-    <div><b>1</b>Titel und verbindliche Lektionenzahl</div>
-    <div><b>2</b>Berufliche Situation als Ausgangs- und Endpunkt des Unterrichts</div>
-    <div><b>3</b>Bezug Betrieb und üK (Lernortkooperation)</div>
-    <div><b>4</b>Bezug zu anderen Lernthemen</div>
-    <div><b>5</b>Leistungsziele und verbindliche Lerninhalte</div>
-    <div><b>6</b>Good Practice, Bezug Fremdsprachen, Anzahl Kompetenznachweise</div>
-  </div>
 
   <h2>Qualifikationsverfahren</h2>
   <div class="panel qv" style="margin-top:12px">
@@ -942,7 +938,7 @@ function renderKontext(m){
 function qvRow(lbl,w,parts,lab){return `<div class="qvrow"><b>${lbl}</b><span>${w} %</span><div class="qvbar">${parts.map(([t,p,c])=>`<span style="width:${p}%;background:${c}" title="${esc(t)}">${esc(t)} · ${lab||p+" %"}</span>`).join("")}</div></div>`;}
 function tafelTable(el){const S=[0,1,2,3,4,5];let h=`<table class="tafel"><thead><tr><th rowspan="2" style="text-align:left">Handlungskompetenzbereich (HKB)</th><th colspan="2">1. Lehrjahr</th><th colspan="2">2. Lehrjahr</th><th colspan="2">3. Lehrjahr</th></tr><tr>${S.map(i=>`<th>${i+1}. S</th>`).join("")}</tr></thead><tbody>`;
 ["a","b","c","d"].forEach(k=>{h+=`<tr><td class="hk" style="background:${COL[k]}"><b>${k}</b>${esc(HKB[k].t)}</td>${S.map(i=>{const f=TAFEL[k+"fs"]?TAFEL[k+"fs"][i]:0;return `<td class="v" style="background:${LIG[k]}">${TAFEL[k][i]}${f?` <i>+ ${f}*</i>`:""}</td>`}).join("")}</tr>`;});
-h+=`<tr class="tot"><td class="hk">Total Lektionen (inkl. Fremdsprachen)</td>${S.map(i=>`<td>${["a","b","c","d","afs","dfs"].reduce((s,k)=>s+TAFEL[k][i],0)}</td>`).join("")}</tr></tbody></table><p class="note" style="margin-top:8px"><i>* zusätzliche Lektionen für den berufsspezifischen Fremdsprachenunterricht (weitere Landessprache, Englisch) gemäss Teil 2 des Lehrplans</i></p>`;el.innerHTML=h;}
+h+=`<tr class="tot"><td class="hk">Total Lektionen (inkl. Fremdsprachen)</td>${S.map(i=>`<td>${["a","b","c","d","afs","dfs"].reduce((s,k)=>s+TAFEL[k][i],0)}</td>`).join("")}</tr></tbody></table><p class="note" style="margin-top:8px"><i>* zusätzliche Lektionen für den berufsspezifischen Fremdsprachenunterricht (weitere Landessprache, Englisch) gemäss Teil 2 des Lehrplans BfS</i></p>`;el.innerHTML=h;}
 function drawTafel(el){
   const W=820,H=300,pl=44,pb=46,pt=14,bw=70,gap=(W-pl-6*bw)/6,max=260,sc=(H-pt-pb)/max;
   let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="Lektionentafel"><defs>${["a","d"].map(h=>`<pattern id="hat${h}" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><rect width="2.2" height="6" fill="${COL[h]}" opacity=".55"/></pattern>`).join("")}</defs>`;
@@ -965,24 +961,29 @@ function buildBoard(opt){
   let h=`<div class="yearhead"><div></div><div class="y">1. Lehrjahr</div><div class="y">2. Lehrjahr</div><div class="y">3. Lehrjahr</div></div>
   <div class="semhead"><div></div>${[1,2,3,4,5,6].map(s=>`<div>${s}. Semester<small>${s<5?260:100} Lektionen</small></div>`).join("")}</div>`;
   ["a","b","c","d"].forEach(k=>{
-    const items=LT.filter(t=>t.h===k&&(opt.fs||t.cat!=="fs")).sort((x,y)=>(x.s-y.s)||((x.cat==="fs")-(y.cat==="fs"))||(x.i-y.i));
+    const items=LT.filter(t=>t.h===k&&(!opt.show||opt.show(t))).sort((x,y)=>(x.s-y.s)||((x.cat==="fs")-(y.cat==="fs"))||(x.i-y.i));
     h+=`<div class="lane"><div class="lh"><b style="background:${COL[k]}">${k}</b><span>${esc(HKB[k].t)}</span></div><div class="cells">${items.map(cardHTML).join("")}</div></div>`;
   });
-  if(opt.uek){h+=`<div class="lane"><div class="lh"><b style="background:${UEKC}">üK</b><span>Überbetriebliche Kurse</span></div><div class="cells">${Object.entries(UEK).map(([n,u])=>`<a class="card uekc" data-id="uek${n}" href="#lernorte" style="grid-column:${u.s}/span 1;--hc:${UEKC}"><div class="ct">üK ${n} · ${esc(u.t)}</div><div class="cm"><span class="hkt">${u.hk}</span><span>${u.d}</span></div></a>`).join("")}</div></div>`;}
   if(opt.totals){h+=`<div class="totals"><div>Total Lektionen</div>${[0,1,2,3,4,5].map(i=>{const b=["a","b","c","d"].reduce((x,k)=>x+TAFEL[k][i],0),f=TAFEL.afs[i]+TAFEL.dfs[i];return `<div><b style="color:var(--ink)">${b+f}</b>${f?` <i>(davon ${f} FS)</i>`:""}</div>`}).join("")}</div>`;}
   wrap.innerHTML=h; return wrap;
 }
 function cardHTML(t){
   const span=t.s2?t.s2-t.s+1:1;
   return `<a class="card${isK(t)?" k":""}" data-id="${t.id}" href="#thema-${t.id}" style="grid-column:${t.s}/span ${span};${sty(t)}">
-  <div class="ct">${esc(t.t)}</div><div class="cm"><span class="hkt">${t.hk.join(", ")}</span><span>${t.L} L</span>${t.cat?`<span class="tag">${CAT[t.cat]}</span>`:""}${t.s2?`<span class="tag">${t.s}. oder ${t.s2}. Sem.</span>`:""}</div></a>`;
+  <div class="ct">${esc(t.t).replace("Argumentationstechniken","Argumentations&shy;techniken")}</div><div class="cm"><span class="hkt">${t.hk.join(", ")}</span><span>${t.L} L</span>${t.cat?`<span class="tag">${CAT[t.cat]}</span>`:""}${t.s2?`<span class="tag">${t.s}. oder ${t.s2}. Sem.</span>`:""}</div></a>`;
 }
 
 function renderUebersicht(m){
-  m.innerHTML=`<div class="kicker">Übersicht</div><h1>Lernthemen nach Semester und Handlungskompetenzbereich</h1>
-  <p class="sub">Jede Karte ist ein Lernthema mit Handlungskompetenzen und Lektionenzahl. Ein Klick öffnet die Detailseite mit Situation, Bezügen und Lerninhalten.</p>
+  m.innerHTML=`<div class="kicker">Lernthemen</div><h1>Lernthemen im Lehrplan BfS</h1>
+  <h2>Aufbau eines Lernthemas</h2>
+  <p class="sub">Lernthemen sind inhaltlich abgegrenzte Einheiten, die sich an beruflichen Situationen orientieren. Sie bündeln die Leistungsziele der Berufsfachschule. Die Lerninhalte (Wissensbausteine) legen fest, was in welcher Breite und Tiefe verbindlich zu vermitteln ist. Alle Lernthemen im Lehrplan BfS sind gleich aufgebaut:</p>
+  <figure class="scrollx" style="margin:14px 0 0;max-width:900px;background:var(--lt);border:1px solid #b9dad4;border-radius:12px;padding:14px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 995 808" role="img" aria-label="Aufbau eines Lernthemas am Beispiel Remittenden mit sechs Elementen: Titel und Lektionenzahl, berufliche Situation, Bezug zu Betrieb und üK, Bezug zu anderen Lernthemen, Leistungsziele mit verbindlichen Lerninhalten (Wissensbausteinen), Umsetzung mit Fremdsprachen und Kompetenznachweisen" style="display:block;width:100%;min-width:640px;height:auto" font-family="Arial, Liberation Sans, sans-serif"><rect width="995" height="808" fill="none"/><rect x="12" y="12" width="673" height="44" fill="#b9dad4"/><text x="22" y="41" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start" >2. Semester: Remittenden (d4)</text><text x="675" y="41" font-size="20" font-weight="700" fill="#1f2328" text-anchor="end" >20 Lektionen</text><path d="M697,15 h9 V53 h-9" fill="none" stroke="#2f6f67" stroke-width="2.5"/><line x1="706" y1="34.0" x2="717" y2="34.0" stroke="#2f6f67" stroke-width="2.5"/><circle cx="734" cy="34.0" r="17" fill="#2f6f67"/><text x="734" y="41.0" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" >1</text><text x="761" y="41.0" font-size="18.5" font-weight="700" fill="#2f6f67" text-anchor="start" >Titel und Lektionenzahl</text><rect x="12" y="68" width="120" height="64" fill="#dcefec" stroke="#8fc4bb" stroke-width="1.5"/><rect x="132" y="68" width="553" height="64" fill="#fff" stroke="#8fc4bb" stroke-width="1.5"/><text x="22" y="96" font-size="19" font-weight="700" fill="#1f2328" text-anchor="start" >Situation</text><text x="142" y="95" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >Ihre Regale platzen aus allen Nähten. Um Platz zu schaffen,</text><text x="142" y="119" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >suchen Sie ältere Titel heraus, um sie zu remittieren.</text><path d="M697,71 h9 V129 h-9" fill="none" stroke="#2f6f67" stroke-width="2.5"/><line x1="706" y1="100.0" x2="717" y2="100.0" stroke="#2f6f67" stroke-width="2.5"/><circle cx="734" cy="100.0" r="17" fill="#2f6f67"/><text x="734" y="107.0" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" >2</text><text x="761" y="95.0" font-size="18.5" font-weight="700" fill="#2f6f67" text-anchor="start" >Berufliche Situation:</text><text x="761" y="119.0" font-size="18.5" font-weight="400" fill="#1f2328" text-anchor="start" >Ausgangs- und Endpunkt</text><rect x="12" y="144" width="673" height="30" fill="#dcefec" stroke="#8fc4bb" stroke-width="1.5"/><text x="22" y="166" font-size="19" font-weight="700" fill="#1f2328" text-anchor="start" >Bezug Betrieb</text><rect x="12" y="174" width="673" height="108" fill="#fff" stroke="#8fc4bb" stroke-width="1.5"/><text x="24" y="198" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >•</text><text x="42" y="198" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >Remittendenfrist und Remittierbarkeit prüfen und Artikel zum</text><text x="42" y="222" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >Remittieren bereitstellen (S2)</text><text x="24" y="246" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >•</text><text x="42" y="246" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >Remittenden im Warenwirtschaftssystem erfassen und für den</text><text x="42" y="270" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >Rücktransport vorbereiten (S4) […]</text><rect x="12" y="282" width="673" height="30" fill="#dcefec" stroke="#8fc4bb" stroke-width="1.5"/><text x="22" y="304" font-size="19" font-weight="700" fill="#1f2328" text-anchor="start" >Bezug üK</text><rect x="12" y="312" width="673" height="32" fill="#fff" stroke="#8fc4bb" stroke-width="1.5"/><text x="24" y="335" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >keiner</text><path d="M697,147 h9 V341 h-9" fill="none" stroke="#2f6f67" stroke-width="2.5"/><line x1="706" y1="244.0" x2="717" y2="244.0" stroke="#2f6f67" stroke-width="2.5"/><circle cx="734" cy="244.0" r="17" fill="#2f6f67"/><text x="734" y="251.0" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" >3</text><text x="761" y="239.0" font-size="18.5" font-weight="700" fill="#2f6f67" text-anchor="start" >Bezug zu Betrieb und üK</text><text x="761" y="263.0" font-size="18.5" font-weight="400" fill="#1f2328" text-anchor="start" >(Lernortkooperation)</text><rect x="12" y="356" width="673" height="30" fill="#dcefec" stroke="#8fc4bb" stroke-width="1.5"/><text x="22" y="378" font-size="19" font-weight="700" fill="#1f2328" text-anchor="start" >Bezug zu anderen Lernthemen</text><rect x="12" y="386" width="673" height="60" fill="#fff" stroke="#8fc4bb" stroke-width="1.5"/><text x="24" y="410" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >•</text><text x="42" y="410" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >Bestellungen &amp; Akteure der Buchbranche – 1. Semester</text><text x="24" y="434" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >•</text><text x="42" y="434" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >Wareneingang – 2. Semester</text><path d="M697,359 h9 V443 h-9" fill="none" stroke="#2f6f67" stroke-width="2.5"/><line x1="706" y1="401.0" x2="717" y2="401.0" stroke="#2f6f67" stroke-width="2.5"/><circle cx="734" cy="401.0" r="17" fill="#2f6f67"/><text x="734" y="408.0" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" >4</text><text x="761" y="396.0" font-size="18.5" font-weight="700" fill="#2f6f67" text-anchor="start" >Bezug zu anderen</text><text x="761" y="420.0" font-size="18.5" font-weight="700" fill="#2f6f67" text-anchor="start" >Lernthemen</text><rect x="12" y="458" width="262" height="30" fill="#dcefec" stroke="#8fc4bb" stroke-width="1.5"/><rect x="274" y="458" width="411" height="30" fill="#dcefec" stroke="#8fc4bb" stroke-width="1.5"/><text x="22" y="480" font-size="19" font-weight="700" fill="#1f2328" text-anchor="start" >Leistungsziele BFS</text><text x="284" y="480" font-size="19" font-weight="700" fill="#1f2328" text-anchor="start" >Lerninhalte</text><rect x="12" y="488" width="262" height="180" fill="#fff" stroke="#8fc4bb" stroke-width="1.5"/><rect x="274" y="488" width="411" height="180" fill="#fff" stroke="#8fc4bb" stroke-width="1.5"/><text x="22" y="512" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >d4.4a Sie erläutern den</text><text x="22" y="536" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >Remittendenprozess, die</text><text x="22" y="560" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >Remittendenarten und die</text><text x="22" y="584" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >Regeln der gängigen</text><text x="22" y="608" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >Lieferanten. (K2)</text><text x="283" y="512" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >•</text><text x="298" y="512" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start" >Remittendenregelungen der einzelnen</text><text x="298" y="536" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start" >Lieferanten […]</text><text x="283" y="560" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >•</text><text x="298" y="560" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start" >Remittendenarten: defekte Lieferung,</text><text x="298" y="584" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start" >fehlende Lieferung, falsche Lieferung […]</text><text x="283" y="608" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >•</text><text x="298" y="608" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start" >Remittendenprozess: Zusammenstellung der</text><text x="298" y="632" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start" >Remittenden, Überprüfung auf Remittier-</text><text x="298" y="656" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start" >barkeit, Sortierung nach Lieferanten […]</text><rect x="12" y="668" width="673" height="32" fill="#fff" stroke="#8fc4bb" stroke-width="1.5"/><text x="22" y="691" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start" >[…] weitere Leistungsziele: d4.2a (K3), d4.4b (K2)</text><path d="M697,461 h9 V697 h-9" fill="none" stroke="#2f6f67" stroke-width="2.5"/><line x1="706" y1="579.0" x2="717" y2="579.0" stroke="#2f6f67" stroke-width="2.5"/><circle cx="734" cy="579.0" r="17" fill="#2f6f67"/><text x="734" y="586.0" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" >5</text><text x="761" y="538.0" font-size="18.5" font-weight="700" fill="#2f6f67" text-anchor="start" >Leistungsziele,</text><text x="761" y="562.0" font-size="18.5" font-weight="400" fill="#1f2328" text-anchor="start" >konkretisiert durch</text><text x="761" y="586.0" font-size="18.5" font-weight="400" fill="#1f2328" text-anchor="start" >verbindliche</text><text x="761" y="610.0" font-size="18.5" font-weight="700" fill="#2f6f67" text-anchor="start" >Lerninhalte</text><text x="761" y="634.0" font-size="18.5" font-weight="700" fill="#2f6f67" text-anchor="start" >(Wissensbausteine)</text><rect x="12" y="712" width="274" height="84" fill="#fff" stroke="#8fc4bb" stroke-width="1.5"/><text x="20" y="737" font-size="16.5" font-weight="700" fill="#1f2328" text-anchor="start" >Good practice inkl. Arbeitsform:</text><text x="20" y="761" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start" >Grafische Darstellungen</text><text x="20" y="785" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start" >Kreislauf Warenwirtschaft</text><rect x="286" y="712" width="206" height="84" fill="#fff" stroke="#8fc4bb" stroke-width="1.5"/><text x="294" y="737" font-size="16.5" font-weight="700" fill="#1f2328" text-anchor="start" >Bezug Fremdsprachen:</text><text x="294" y="761" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start" >keiner</text><rect x="492" y="712" width="193" height="84" fill="#fff" stroke="#8fc4bb" stroke-width="1.5"/><text x="500" y="737" font-size="16.5" font-weight="700" fill="#1f2328" text-anchor="start" >Kompetenznachweise:</text><text x="500" y="761" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start" >2</text><path d="M697,715 h9 V793 h-9" fill="none" stroke="#2f6f67" stroke-width="2.5"/><line x1="706" y1="754.0" x2="717" y2="754.0" stroke="#2f6f67" stroke-width="2.5"/><circle cx="734" cy="754.0" r="17" fill="#2f6f67"/><text x="734" y="761.0" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" >6</text><text x="761" y="737.0" font-size="18.5" font-weight="700" fill="#2f6f67" text-anchor="start" >Umsetzung,</text><text x="761" y="761.0" font-size="18.5" font-weight="700" fill="#2f6f67" text-anchor="start" >Fremdsprachen,</text><text x="761" y="785.0" font-size="18.5" font-weight="700" fill="#2f6f67" text-anchor="start" >Kompetenznachweise</text></svg></figure>
+  <p class="note" style="margin:8px 0 0">Aufbau am Beispiel des Lernthemas <a href="#thema-remittenden">Remittenden</a> (gekürzt; Quelle: Lehrplan BfS, 2026)</p>
+
+  <h2>Übersicht nach Semester und Handlungskompetenzbereich</h2>
+  <p class="sub">Jede Karte ist ein Lernthema mit Handlungskompetenzen und Lektionenzahl. Ein Klick öffnet die Detailseite mit beruflicher Situation, Bezügen, Leistungszielen und Lerninhalten (Wissensbausteinen).</p>
   <div class="legend">${["a","b","c","d"].map(h=>`<span><span class="sw" style="background:${COL[h]}"></span>${h} · ${esc(HKB[h].t)}</span>`).join("")}</div>
-  <div class="note kh"><i>Kursiv und schraffiert</i>: Lernthemen zu <i>Fremdsprachen</i> (Teil 2 des Lehrplans), <i>Literatur</i> und <i>Buchhaltung</i>. Sie sind nicht Gegenstand des Lehrmittels und werden zur Vollständigkeit gezeigt. Die Lektionen der Fremdsprachen gelten für beide Sprachen zusammen.</div>
+  <div class="note kh"><i>Kursiv und schraffiert</i>: Lernthemen zur <i>Literatur</i>, zur <i>doppelten Buchhaltung</i> und zu den <i>Fremdsprachen</i> (Teil 2 des Lehrplans BfS). Sie sind nicht Teil des Lehrmittels und werden zur Vollständigkeit gezeigt. Die Lektionen der Fremdsprachen gelten für beide Sprachen zusammen.</div>
   <div class="toolbar"><span>Kursive Lernthemen:</span>
    <label><input type="radio" name="kv" value="show" checked> anzeigen</label>
    <label><input type="radio" name="kv" value="mute"> abschwächen</label>
@@ -994,40 +995,30 @@ function renderUebersicht(m){
 
 // ---------- BEZÜGE ----------
 function renderBezuege(m){
-  const bb=EDGES.filter(e=>e.type!=="fs");
-  const n={all:bb.length,mut:bb.filter(e=>e.mutual).length,vert:bb.filter(e=>e.type==="vert").length,horiz:bb.filter(e=>e.type==="horiz").length,fs:EDGES.filter(e=>e.type==="fs").length,uek:UEDGES.length};
-  const deg=BFS.map(t=>[t,new Set([...OUT[t.id],...IN[t.id]].filter(x=>BY[x].cat!=="fs")).size]).sort((a,b)=>b[1]-a[1]).slice(0,5);
+  // Betrieb und üK stehen im Reiter Lernorte
+  const ED=EDGES;
+  const NB={};LT.forEach(t=>NB[t.id]=[]);ED.forEach(e=>{NB[e.a].push(e.b);NB[e.b].push(e.a);});
+  const TG={fs:"tFs",bh:"tBh",lit:"tLit"};
+  const vis=t=>!t.cat||$("#"+TG[t.cat]).checked;
   m.innerHTML=`<div class="kicker">Struktur</div><h1>Bezüge zwischen den Lernthemen</h1>
-  <p class="sub">Die Linien zeigen die im Lehrplan ausgewiesenen Bezüge. <b>Vertikale Kohärenz</b> meint den Aufbau innerhalb eines Handlungskompetenzbereichs über die Semester hinweg, <b>horizontale Kohärenz</b> die Verknüpfung zwischen Bereichen, mit den Fremdsprachen und mit den Lernorten. Ein Klick auf ein Lernthema hebt seine Bezüge hervor.</p>
+  <p class="sub">Die Linien zeigen die im Lehrplan BfS ausgewiesenen Bezüge zwischen den Lernthemen. <b>Vertikale Kohärenz</b> meint den Aufbau innerhalb eines Handlungskompetenzbereichs über die Semester, <b>horizontale Kohärenz</b> die Verbindungen zwischen Lernthemen desselben Semesters und zwischen den Handlungskompetenzbereichen, insbesondere mit den Fremdsprachen und der Literatur. Ein Klick auf ein Lernthema hebt seine Bezüge hervor. Die Bezüge zu Betrieb und üK sind unter <a href="#lernorte">Lernorte</a> ersichtlich.</p>
   <div class="legend">
-   <span><span class="ln" style="border-color:${DK.a}"></span>innerhalb HKB (vertikal, Farbe des HKB)</span>
-   <span><span class="ln" style="border-color:#222"></span>zwischen HKB (horizontal)</span>
-   <span><span class="ln" style="border-color:#8a8f96;border-top-style:dotted;border-top-width:3px"></span><i>Fremdsprachen</i></span>
-   <span><span class="ln" style="border-color:${UEKC};border-top-style:dashed"></span>üK</span>
-   <span><span class="ln" style="border-color:#999;border-top-width:2px;border-image:repeating-linear-gradient(90deg,#999 0 6px,transparent 6px 10px) 1"></span>einseitig genannt</span>
+   ${["a","b","c","d"].map(h=>`<span><span class="ln" style="border-color:${DK[h]}"></span>innerhalb HKB ${h}</span>`).join("")}
+   ${["zwischen HKB|#222|tLit","mit <i>Fremdsprachen</i>|#8a8f96;border-top-style:dotted;border-top-width:3px|tFs"].map(x=>{const [l,c,f]=x.split("|");return `<span data-for="${f}"><span class="ln" style="border-color:${c}"></span>${l}</span>`}).join("")}
+   <span><span class="ln" style="border-color:#777;border-top-style:dashed"></span>gestrichelt: nur in einem der beiden Lernthemen genannt</span>
   </div>
-  <div class="toolbar">
-   <label><input type="checkbox" id="tFs" checked> <i>Fremdsprachen</i> einblenden</label>
-   <label><input type="checkbox" id="tUek"> üK einblenden</label>
-   <label><input type="checkbox" id="tK"> kursive Lernthemen abschwächen</label>
+  <div class="toolbar"><span>Einblenden:</span>
+   <label><input type="checkbox" id="tFs"> <i>Fremdsprachen</i></label>
+   <label><input type="checkbox" id="tBh"> <i>Doppelte Buchhaltung</i></label>
+   <label><input type="checkbox" id="tLit"> <i>Literatur</i></label>
   </div>
   <div class="bzlayout"><div class="scrollx" id="bw"></div>
    <aside class="info" id="info"></aside></div>`;
-  const defaultInfo=`<h4>Kennzahlen</h4>
-   <div class="stat"><span>Bezüge Berufskunde (Paare)</span><b>${n.all}</b></div>
-   <div class="stat"><span>davon innerhalb HKB</span><b>${n.vert}</b></div>
-   <div class="stat"><span>davon zwischen HKB</span><b>${n.horiz}</b></div>
-   <div class="stat"><span>wechselseitig genannt</span><b>${n.mut}</b></div>
-   <div class="stat"><span>nur einseitig genannt</span><b>${n.all-n.mut}</b></div>
-   <div class="stat"><span><i>Bezüge zu Fremdsprachen</i></span><b>${n.fs}</b></div>
-   <div class="stat"><span>Bezüge zu üK</span><b>${n.uek}</b></div>
-   <h4 style="margin-top:14px">Am stärksten vernetzt</h4><ul>${deg.map(([t,d])=>`<li><a href="#thema-${t.id}">${esc(t.t)}</a> · ${d}</li>`).join("")}</ul>
-   <p class="empty" style="font-size:13px">Die Bezüge zwischen Bereichen entstehen vor allem über die Literatur-Lernthemen (Buchempfehlungen), über die Fremdsprachen und über die Lernorte.</p>`;
   const info=$("#info");
   let board,sel=null;
   function build(){
-    $("#bw").innerHTML=""; board=buildBoard({fs:$("#tFs").checked,uek:$("#tUek").checked});
-    board.classList.toggle("mutedK",$("#tK").checked);
+    $("#bw").innerHTML=""; board=buildBoard({show:vis});
+    m.querySelectorAll("[data-for]").forEach(x=>x.style.display=$("#"+x.dataset.for).checked?"":"none");
     $("#bw").appendChild(board);
     board.querySelectorAll(".card").forEach(c=>{
       c.addEventListener("mouseenter",()=>{if(!sel)focus(c.dataset.id)});
@@ -1036,7 +1027,7 @@ function renderBezuege(m){
     });
     requestAnimationFrame(draw);
   }
-  function edgesNow(){let E=EDGES.filter(e=>$("#tFs").checked||e.type!=="fs");if($("#tUek").checked)E=E.concat(UEDGES);return E;}
+  function edgesNow(){return ED.filter(e=>vis(BY[e.a])&&vis(BY[e.b]));}
   function draw(){
     board.querySelector("svg.links")?.remove();
     const R=board.getBoundingClientRect();
@@ -1048,10 +1039,9 @@ function renderBezuege(m){
       if(Math.abs(A.cx-B.cx)<20){const x=Math.max(A.r,B.r)-6,off=26+Math.abs(A.cy-B.cy)*.12;d=`M${A.r-6},${A.cy} C${x+off},${A.cy} ${x+off},${B.cy} ${B.r-6},${B.cy}`;}
       else{const L=A.cx<B.cx?A:B,Rr=A.cx<B.cx?B:A;const x1=L.r-2,x2=Rr.l+2,dx=(x2-x1)*.5;d=`M${x1},${L.cy} C${x1+dx},${L.cy} ${x2-dx},${Rr.cy} ${x2},${Rr.cy}`;}
       const p=document.createElementNS("http://www.w3.org/2000/svg","path");p.setAttribute("d",d);
-      const st=e.type==="vert"?DK[e.h]:e.type==="horiz"?"#222":e.type==="fs"?"#8a8f96":UEKC;
+      const st=e.type==="vert"?DK[e.h]:e.type==="horiz"?"#222":"#8a8f96";
       p.setAttribute("stroke",st);p.setAttribute("stroke-width",e.type==="fs"?2:1.6);
-      let da=e.type==="fs"?"1.5 4":e.type==="uek"?"7 4":"";if(!e.mutual&&e.type!=="fs")da="6 4";
-      if(e.type==="fs"){p.setAttribute("stroke-linecap","round");if(!e.mutual)da="1.5 4 6 4";}
+      const da=e.type==="fs"?"1.5 4":e.mutual?"":"6 4";if(e.type==="fs")p.setAttribute("stroke-linecap","round");
       if(da)p.setAttribute("stroke-dasharray",da);
       p.dataset.a=e.a;p.dataset.b=e.b;p.style.opacity=e.type==="vert"?.5:.42;p.dataset.o=p.style.opacity;
       svg.appendChild(p);});
@@ -1069,48 +1059,47 @@ function renderBezuege(m){
   function showInfo(id){
     info.classList.toggle("open",!!id);if(!id){info.innerHTML="";return;}
     const X=`<button class="x" title="Schliessen" onclick="this.parentNode.classList.remove('open');document.querySelector('.board .card.sel')?.click()">×</button>`;
-    if(id.startsWith("uek")){const nU=+id.slice(3),u=UEK[nU];const rel=LT.filter(t=>(t.uek||[]).includes(nU));
-      info.innerHTML=X+`<div class="kicker">üK ${nU} · ${u.s}. Semester · ${u.d}</div><h4>${esc(u.t)}</h4><p>HK ${u.hk}</p><b>Genannt in</b><div>${rel.map(t=>chip(t.id)).join("")}</div><p style="margin-top:10px"><a href="#lernorte">Zu den Lernorten →</a></p>`;return;}
-    const t=BY[id];const out=[...OUT[id]],inc=[...IN[id]].filter(x=>!OUT[id].has(x));
+    const t=BY[id];const nb=NB[id].filter(x=>vis(BY[x])).sort((x,y)=>BY[x].s-BY[y].s||BY[x].i-BY[y].i);
+    const grp=(l,a)=>a.length?`<b style="font-size:13px;display:block;margin-top:8px">${l}</b><div>${a.map(x=>chip(x,OUT[id].has(x)&&IN[id].has(x)?"":` <span class="sbadge" title="nur in einem der beiden Lernthemen genannt">${OUT[id].has(x)?"→":"←"}</span>`)).join("")}</div>`:"";
     info.innerHTML=X+`<div class="kicker">${semL(t)} · HKB ${t.h} · ${t.L} L${t.cat?` · <i>${CAT[t.cat]}</i>`:""}</div><h4 ${isK(t)?'style="font-style:italic"':""}>${esc(t.t)}</h4>
-    <b style="font-size:13px">Verweist auf</b><div>${out.length?out.map(x=>chip(x,IN[id].has(x)?"":' <span class="sbadge" title="nur einseitig">→</span>')).join(""):'<span class="empty">keine</span>'}</div>
-    ${inc.length?`<b style="font-size:13px;display:block;margin-top:8px">Wird zusätzlich genannt von</b><div>${inc.map(x=>chip(x)).join("")}</div>`:""}
-    ${(t.uek||[]).length?`<b style="font-size:13px;display:block;margin-top:8px">üK</b><div>${t.uek.map(uekChip).join("")}</div>`:""}
+    ${nb.length?grp("Bezug zu Lernthemen",nb.filter(x=>BY[x].cat!=="fs"))+grp("Bezug zu Fremdsprachen",nb.filter(x=>BY[x].cat==="fs")):'<p class="empty">Keine Bezüge unter den eingeblendeten Lernthemen.</p>'}
     <p style="margin-top:12px"><a href="#thema-${t.id}"><b>Detailseite öffnen →</b></a></p>
+    ${nb.some(x=>!(OUT[id].has(x)&&IN[id].has(x)))?'<p class="empty" style="font-size:12.5px">→ nur hier genannt · ← nur im anderen Lernthema genannt</p>':""}
     <p class="empty" style="font-size:12.5px">Erneuter Klick hebt die Auswahl auf.</p>`;
   }
-  ["tFs","tUek","tK"].forEach(i=>$("#"+i).addEventListener("change",()=>{sel=null;showInfo(null);build();}));
+  ["tFs","tBh","tLit"].forEach(i=>$("#"+i).addEventListener("change",()=>{sel=null;showInfo(null);build();}));
   build(); let rt;window.onresize=()=>{clearTimeout(rt);rt=setTimeout(()=>{if(document.body.contains(board))draw();},120);};
 }
 
 // ---------- LERNORTE ----------
 function renderLernorte(m){
-  // Betrieb timing stats
-  const cnt={vor:0,gleich:0,nach:0};BFS.forEach(t=>t.bet.forEach(b=>{const p=parseS(b);if(p.s.length)cnt[when(Math.min(...p.s),t.s)]++;}));
-  const tot=cnt.vor+cnt.gleich+cnt.nach;
-  m.innerHTML=`<div class="kicker">Lernortkooperation</div><h1>Bezüge zu üK und Betrieb</h1>
-  <p class="sub">Jedes Lernthema weist aus, woran der Unterricht im Betrieb und im überbetrieblichen Kurs anknüpft oder worauf er vorbereitet. Die Semesterangaben stammen aus dem Ausbildungsprogramm für die Lehrbetriebe.</p>
+  const LM=LT.filter(t=>!t.cat);
+  m.innerHTML=`<div class="kicker">Lernortkooperation</div><h1>Bezüge zu Betrieb und üK</h1>
+  <p class="sub">Jedes Lernthema weist aus, an welche Ausbildungsinhalte im Betrieb und im überbetrieblichen Kurs (üK) es anknüpft oder worauf es vorbereitet. Die Angaben stammen aus dem Ausbildungsprogramm für die Lehrbetriebe und aus dem üK-Programm. Gezeigt werden die Lernthemen, die Teil des Lehrmittels sind.</p>
+  <div class="abk"><b>Abkürzungen</b><dl>
+   <div><dt>BfS</dt><dd>Berufsfachschule</dd></div>
+   <div><dt>üK</dt><dd>überbetrieblicher Kurs</dd></div>
+   <div><dt>HKB</dt><dd>Handlungskompetenzbereich (a–d)</dd></div>
+   <div><dt>HK</dt><dd>Handlungskompetenz (z. B. a1)</dd></div>
+   <div><dt>S1–S6</dt><dd>1. bis 6. Semester</dd></div>
+   <div><dt>LD</dt><dd>Auftrag für die Lerndokumentation</dd></div></dl></div>
   <h2>Überbetriebliche Kurse</h2>
   <p class="sub">Unter jedem Kurs stehen die Lernthemen, die ihn als Bezug nennen. Die Markierung zeigt, ob das Lernthema an der Berufsfachschule vor, im gleichen Semester wie oder nach dem Kurs liegt.</p>
   <div class="scrollx"><div class="timeline"><div class="tl-axis">${[1,2,3,4,5,6].map(s=>`<div>${s}. Semester</div>`).join("")}</div>
   <div class="tl-row">${[1,2,3,4,5,6].map(s=>`<div style="display:flex;flex-direction:column;gap:10px">${Object.entries(UEK).filter(([n,u])=>u.s===s).map(([n,u])=>{
-    const rel=LT.filter(t=>(t.uek||[]).includes(+n)).sort((a,b)=>a.s-b.s);
+    const rel=LM.filter(t=>(t.uek||[]).includes(+n)).sort((a,b)=>a.s-b.s);
     return `<div class="uek"><h5>üK ${n} · ${esc(u.t)}</h5><div class="meta">HK ${u.hk} · ${u.d}</div><div class="rel">${rel.map(t=>{const w=t.s<u.s?"vor":t.s===u.s?"gleich":"nach";const lab={vor:"BfS vorher",gleich:"gleichzeitig",nach:"BfS danach"}[w];return `<a href="#thema-${t.id}" class="${isK(t)?"it":""}" style="${sty(t)}"><span>${esc(t.t)}</span><span class="when ${w}">${t.s2?t.s+"/"+t.s2:t.s}. Sem. · ${lab}</span></a>`}).join("")}</div></div>`}).join("")}</div>`).join("")}</div></div></div>
 
   <h2>Betrieb</h2>
-  <p class="sub">Anzahl der im Lehrplan genannten Ausbildungsinhalte des Betriebs pro Semester. Der eingerahmte Wert markiert das Semester, in dem das Lernthema an der Berufsfachschule unterrichtet wird. <span class="ldb">LD</span> kennzeichnet einen Auftrag für die Lerndokumentation.</p>
-  <div class="panel betbox" style="margin:10px 0 14px"><b>Zeitliche Lage der ${tot} Betriebsinhalte (Berufskunde) im Verhältnis zur Berufsfachschule</b>
-   <div class="barrow"><span style="width:${cnt.vor/tot*100}%;background:#5b8c4e"></span><span style="width:${cnt.gleich/tot*100}%;background:#6a5fb0"></span><span style="width:${cnt.nach/tot*100}%;background:#c2672f"></span></div>
-   <div class="legend" style="margin:4px 0 0"><span><span class="sw" style="background:#5b8c4e"></span>Betrieb vor BfS · ${cnt.vor}</span><span><span class="sw" style="background:#6a5fb0"></span>gleiches Semester · ${cnt.gleich}</span><span><span class="sw" style="background:#c2672f"></span>Betrieb nach BfS · ${cnt.nach}</span></div></div>
-  <div class="toolbar"><label><input type="checkbox" id="mxFs"> <i>Fremdsprachen</i> einblenden</label></div>
+  <p class="sub">Anzahl der im Lehrplan BfS genannten Ausbildungsinhalte des Betriebs pro Semester.</p>
+  <div class="legend"><span><span class="cnt" style="background:#cfc8bc;margin-right:6px">2</span>Anzahl Ausbildungsinhalte im Betrieb</span><span><span style="display:inline-block;width:26px;height:16px;border:2px solid var(--ink);border-radius:5px;vertical-align:-3px;margin-right:6px"></span>Semester, in dem das Lernthema an der BfS behandelt wird</span><span><span class="ldb" style="margin:0 6px 0 0">LD</span>Auftrag für die Lerndokumentation</span></div>
   <div class="scrollx" id="mx"></div>`;
-  const drawMx=()=>{const showFs=$("#mxFs").checked;let h=`<table class="mx"><tr><th style="text-align:left">Lernthema</th><th>BfS</th>${[1,2,3,4,5,6].map(s=>`<th>S${s}</th>`).join("")}<th>üK</th></tr>`;
+  let h=`<table class="mx"><tr><th style="text-align:left">Lernthema</th><th>BfS</th>${[1,2,3,4,5,6].map(s=>`<th>S${s}</th>`).join("")}<th>üK</th></tr>`;
     ["a","b","c","d"].forEach(k=>{h+=`<tr class="grp"><td colspan="9" style="color:${DK[k]};background:${LIG[k]}">HKB ${k} · ${esc(HKB[k].t)}</td></tr>`;
-      LT.filter(t=>t.h===k&&(showFs||t.cat!=="fs")).sort((a,b)=>(a.s-b.s)||((a.cat==="fs")-(b.cat==="fs"))).forEach(t=>{
+      LM.filter(t=>t.h===k).sort((a,b)=>a.s-b.s).forEach(t=>{
         const c=[0,0,0,0,0,0,0],ld=[0,0,0,0,0,0,0];t.bet.forEach(b=>{const p=parseS(b);if(p.s.length)c[Math.min(...p.s)]++;});(t.ld||[]).forEach(b=>{parseS(b).s.forEach(s=>ld[s]++);});
         h+=`<tr class="${isK(t)?"k":""}"><td class="t"><a href="#thema-${t.id}">${esc(t.t)}</a></td><td><span class="sbadge">${t.s2?t.s+"/"+t.s2:t.s}</span></td>${[1,2,3,4,5,6].map(s=>`<td class="${(s===t.s||s===t.s2)?"cur":""}">${c[s]?`<span class="cnt" style="background:${COL[k]};opacity:${.45+Math.min(c[s],5)*.11}">${c[s]}</span>`:""}${ld[s]?'<span class="ldb">LD</span>':""}</td>`).join("")}<td>${(t.uek||[]).map(u=>`<span class="sbadge uk" title="${esc(UEK[u].t)}">üK ${u}</span>`).join(" ")}</td></tr>`;});});
-    $("#mx").innerHTML=h+"</table>";};
-  $("#mxFs").addEventListener("change",drawMx);drawMx();
+  $("#mx").innerHTML=h+"</table>";
 }
 
 // ---------- DETAIL ----------
@@ -1128,7 +1117,7 @@ function renderDetail(m,t){
    <div class="crumb"><a href="#lernthemen" style="text-decoration:none">Lernthemen</a> › ${t.cat==="fs"?"Teil 2 Fremdsprachen › ":""}HKB ${t.h} · ${esc(HKB[t.h].t)}</div>
    <h1>${esc(t.t)}</h1>
    <div class="dmeta"><span>${t.s2?`${t.s}. oder ${t.s2}. Semester`:`${t.s}. Semester`}</span><span>${t.L} Lektionen${t.cat==="fs"?" (beide Sprachen)":""}</span><span>HK ${t.hk.join(", ")}</span><span>${typeof t.kn==="number"?t.kn+" Kompetenznachweise":esc(t.kn)}</span></div>
-   ${isK(t)?`<div class="excl"><span class="tag">${CAT[t.cat]}</span> Nicht Gegenstand des Lehrmittels${t.cat==="fs"?" · Lehrplan Teil 2 (Fremdsprachen)":""}.</div>`:""}
+   ${isK(t)?`<div class="excl"><span class="tag">${CAT[t.cat]}</span> Nicht Teil des Lehrmittels${t.cat==="fs"?" · Lehrplan BfS Teil 2 (Fremdsprachen)":""}.</div>`:""}
   </div>
   <div class="sem-strip" style="${sty(t)}">${[1,2,3,4,5,6].map(s=>{const here=LT.filter(x=>relSet.has(x.id)&&(x.s===s||x.s2===s));return `<div class="${(t.s===s||t.s2===s)?"cur":""}"><b>${s}. Sem.</b>${(t.s===s||t.s2===s)?'<span style="display:block;font-weight:600;color:var(--ink)">dieses Lernthema</span>':""}${here.map(x=>`<a href="#thema-${x.id}" title="${esc(x.t)}" style="text-decoration:none"><i style="background:${COL[x.h]}"></i></a>`).join("")}</div>`}).join("")}</div>
   <p class="empty" style="font-size:12px;color:var(--muted);margin:0">Punkte: verknüpfte Lernthemen pro Semester</p>
@@ -1139,20 +1128,20 @@ function renderDetail(m,t){
      <div class="legend" style="margin:10px 0 0;font-size:12px"><span><span class="sbadge vor">S</span> Betrieb vor BfS</span><span><span class="sbadge gleich">S</span> gleiches Semester</span><span><span class="sbadge nach">S</span> Betrieb nach BfS</span></div>
      </div><div class="panel uekbox"><h3>Bezug üK</h3><div>${(t.uek||[]).length?t.uek.map(uekChip).join(""):'<span class="empty" style="color:var(--muted)">keiner</span>'}</div></div></div>
    <div class="panel dsec"><h3>${t.cat==="fs"?"Bezug zu Lernthemen Berufskunde":"Bezug zu anderen Lernthemen"}</h3><div>${out.length?out.map(x=>chip(x)).join(""):'<span style="color:var(--muted)">keiner</span>'}</div>
-     ${t.relLit?`<p class="note" style="margin:8px 0 0">Im Lehrplan als «Literatur – 1. bis 6. Semester» ausgewiesen.</p>`:""}
+     ${t.relLit?`<p class="note" style="margin:8px 0 0">Im Lehrplan BfS als «Literatur – 1. bis 6. Semester» ausgewiesen.</p>`:""}
      ${inc.length?`<h3 style="margin-top:18px">Wird ausserdem genannt von</h3><div>${inc.map(x=>chip(x)).join("")}</div>`:""}
      ${t.cat!=="fs"?`<h3 style="margin-top:18px">Bezug Fremdsprachen</h3><div>${outFs.length?outFs.map(x=>chip(x)).join(""):'<span style="color:var(--muted)">keiner</span>'}</div>`:""}
    </div>
   </div>
-  <h2 style="margin-top:34px">Leistungsziele und Lerninhalte</h2>
-  ${t.cat==="fs"&&t.sp?`<p class="sub">Berufsspezifischer Spracherwerb (Niveau B1): ${t.sp[0]} L · Spracherhalt (Niveau A2): ${t.sp[1]} L – jeweils pro Sprache.</p>`:`<p class="sub">Die Lerninhalte sind verbindlich zu vermitteln.</p>`}
-  <div class="panel" style="padding:6px 14px"><table class="lz" style="${sty(t)}"><tr><th>Leistungsziele BFS</th><th>Lerninhalte</th></tr>
+  <h2 style="margin-top:34px">Leistungsziele und Lerninhalte (Wissensbausteine)</h2>
+  ${t.cat==="fs"&&t.sp?`<p class="sub">Berufsspezifischer Spracherwerb (Niveau B1): ${t.sp[0]} L · Spracherhalt (Niveau A2): ${t.sp[1]} L – jeweils pro Sprache.</p>`:`<p class="sub">Die Lerninhalte (Wissensbausteine) legen fest, was in welcher Breite und Tiefe verbindlich zu vermitteln ist.</p>`}
+  <div class="panel" style="padding:6px 14px"><table class="lz" style="${sty(t)}"><tr><th>Leistungsziele BfS</th><th>Lerninhalte (Wissensbausteine)</th></tr>
    ${t.inh.map(([codes,txt])=>`<tr><td class="c1">${codes.map(c=>`<div class="lzi"><code>${c}</code>${esc(LZ[c][0])}<span class="k">K${LZ[c][1]}</span></div>`).join("")}</td><td><ul>${txt.split("\n").map(liHTML).join("")}</ul></td></tr>`).join("")}
    ${t.cat==="fs"&&t.sp&&t.sp[2]?`<tr><td class="c1"><b>Spracherhalt (Niveau A2)</b></td><td><ul>${t.sp[2].split("; ").map(liHTML).join("")}</ul></td></tr>`:""}
   </table></div>
   ${t.note?`<div class="note strong">${esc(t.note)}</div>`:""}
   <div class="foot3">
-   <div class="panel"><h3>Good Practice inkl. Arbeitsform</h3>${t.gp?esc(t.gp):'<span style="color:var(--muted)">im Lehrplan offen</span>'}</div>
+   <div class="panel"><h3>Good Practice inkl. Arbeitsform</h3>${t.gp?esc(t.gp):'<span style="color:var(--muted)">im Lehrplan BfS offen</span>'}</div>
    <div class="panel"><h3>Handlungskompetenzen</h3>${t.hk.map(k=>`<div style="font-size:13.5px;margin-bottom:4px"><b style="color:${DK[k[0]]}">${k}</b> ${esc(HKB[k[0]].hk[k])}</div>`).join("")}</div>
    <div class="panel"><h3>Kompetenznachweise</h3>${typeof t.kn==="number"?`<div class="big">${t.kn}</div>`:`<div style="font-size:14px">${esc(t.kn)}; kann sich aus mehreren Prüfungen zusammensetzen, mind. ein Teil anwendungsorientiert zu den berufsspezifischen Sprachkompetenzen</div>`}</div>
   </div>
